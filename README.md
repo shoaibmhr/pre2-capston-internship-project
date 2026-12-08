@@ -1,6 +1,6 @@
 # News Intelligence Pipeline
 
-End-to-end AI/ML pipeline on news articles: scraping, cleaning, LLM summarization, embeddings, clustering, cluster labeling and a transformer text classifier.
+End-to-end AI/ML pipeline on news articles: scraping, cleaning, LLM summarization, embeddings, clustering, cluster labeling and a transformer text classifier. A technical report is in `Project_Report.pdf`.
 
 ## Results
 
@@ -64,8 +64,8 @@ Embeddings: sentence-transformers/all-MiniLM-L6-v2 (384-d) on "title. summary". 
 Cluster quality: silhouette (cosine) 0.0626, Davies-Bouldin 4.3688. Low silhouette is expected because news topics overlap.
 
 ### Labeling
-Labels were proposed by an LLM (`<FILL: model name>`) from sampled central and random articles, checked with a second independent sample, then reviewed manually (`Cluster_Data/label_overrides.json`):
-- 9 labels corrected, clusters 15 and 16 merged into "Pakistan Civic Affairs"
+Labels were proposed by an LLM (`openai/gpt-oss-120b` via the Groq API) from sampled central and random articles, checked with a second independent sample, then reviewed manually (`Cluster_Data/label_overrides.json`):
+- 11 labels set in `label_overrides.json` (8 LLM labels replaced, clusters 15 and 16 merged into "Pakistan Civic Affairs", clusters 10 and 14 confirmed)
 - cluster 9 (Public Health Concerns, 666 articles) marked unusable: mixed topics, excluded from training
 - final status: approved 7, reviewed 11, unusable 1
 
@@ -115,10 +115,50 @@ Notes:
 - API keys are never stored in files; set them as environment variables.
 - Everything is seeded with 42.
 
+## API key setup
+
+Only cluster labeling needs an API key. It uses an OpenAI-compatible endpoint (we used `openai/gpt-oss-120b` on Groq). Create a key at your provider, copy `.env.example` to `.env` and fill it in, or set the variables in the shell:
+
+```
+$env:LLM_API_KEY="your-key"
+$env:LLM_BASE_URL="<provider base url>"
+$env:LLM_MODEL="<model name>"
+```
+
+Keys are never stored in the repository. Summarization used a self-hosted Qwen2.5-7B-Instruct-AWQ model (vLLM on Kaggle GPU), so it needs no key.
+
+## Configuration
+
+Every stage reads its own `config.json` (paths, seed 42, thresholds). Main settings:
+
+| File | Main parameters |
+|---|---|
+| `Scraping/config.json` | RSS feeds, request timeout and retries, robots.txt, per-domain delays, publisher share and monthly caps |
+| `Data_Clean/config.json` | minimum content length, duplicate rules, boilerplate patterns, date window |
+| `Preprocessing/config.json` | summarization settings, embedding model, TF-IDF, PCA and UMAP, split ratios |
+| `Clustering/config.json` | KMeans k values, HDBSCAN sizes, unassigned quantile, cluster refinement, labeling sampling and LLM settings |
+| `Model/config.json` | model name, max length, epochs, batch size, learning rate, class weights, early stopping |
+
+## Data in this repository
+
+Full datasets are large, so GitHub only holds 200-row samples (`*_sample.csv`, random, seed 42, full text, no columns cut), for academic review only. They show how the data changes at each stage:
+
+| Stage | Sample |
+|---|---|
+| Raw scrape | `Scraper_Data/scrapped_data_sample.csv` |
+| Cleaned | `Clean_Data/clean_data_sample.csv` (plus removed and review samples) |
+| Summarized | `Processed_Data/processed_data_sample.csv` |
+| Clustered and labeled | `Cluster_Data/cluster_data_sample.csv` |
+| Train / val / test | `Train-Test_Data/*_sample.csv` |
+
+The complete datasets, model weights and checkpoints are in the submitted ZIP.
+
 ## Project structure
 
 ```
 Scraping/  Data_Clean/  Preprocessing/  Clustering/  Model/
 Scraper_Data/  Clean_Data/  Processed_Data/  Cluster_Data/  Train-Test_Data/
-Model_Result/  Experiments/  logs/  requirements.txt
+Model_Result/  Experiments/  logs/  requirements.txt  Project_Report.pdf
 ```
+
+Extra: `Summarization/` (pilot runs), `Validation/` (cleaning checks), `docs/` (feed and sitemap checks).
