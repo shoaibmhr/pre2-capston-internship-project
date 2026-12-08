@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "paths": {"data_dir": "Train-Test_Data", "out_dir": "Model_Result"},
+  "model": {"name": "roberta-base", "max_length": 192},
+  "train": {
+    "epochs": 4,
+    "batch_size": 32,
+    "eval_batch_size": 128,
+    "learning_rate": 2e-5,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "use_class_weights": true,
+    "early_stopping_patience": 2,
+    "fp16": true,
+    "num_workers": 2,
+    "save_fp16_weights": true
+  },
+  "test": {"top_confusions": 10, "max_misclassified_saved": 1000}
+}

@@ -1,0 +1,36 @@
+{
+  "1": {
+    "articles": 40,
+    "seconds": 49,
+    "requests": 40,
+    "retries": 0,
+    "http_429": 0,
+    "json_errors": 0,
+    "tokens": 0,
+    "empty": 40,
+    "pass_rate": 0.0,
+    "avg_sentences": 0.0,
+    "issues": {
+      "empty_or_missing": 40
+    },
+    "est_hours_full": 22.2,
+    "est_tokens_full_M": 0.0
+  },
+  "4": {
+    "articles": 40,
+    "seconds": 12,
+    "requests": 10,
+    "retries": 0,
+    "http_429": 0,
+    "json_errors": 0,
+    "tokens": 0,
+    "empty": 40,
+    "pass_rate": 0.0,
+    "avg_sentences": 0.0,
+    "issues": {
+      "empty_or_missing": 40
+    },
+    "est_hours_full": 5.4,
+    "est_tokens_full_M": 0.0
+  }
+}

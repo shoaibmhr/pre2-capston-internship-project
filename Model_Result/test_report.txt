@@ -1,0 +1,61 @@
+TEST REPORT | split: test (3288 articles) | model: roberta-base | best checkpoint: epoch 4
+
+Overall metrics:
+  accuracy            0.9097
+  precision_macro     0.9018
+  recall_macro        0.9035
+  f1_macro            0.9024
+  precision_weighted  0.9100
+  recall_weighted     0.9097
+  f1_weighted         0.9096
+
+Per-class report:
+                                 precision    recall  f1-score   support
+
+  Attacks and Violent Incidents      0.931     0.942     0.937       243
+        Celebrity Entertainment      0.953     0.923     0.938       351
+               Criminal Arrests      0.931     0.923     0.927       233
+           International Sports      0.954     0.944     0.949       177
+           Israel-Gaza Conflict      0.957     0.912     0.934       194
+         Pakistan Civic Affairs      0.849     0.821     0.835       246
+               Pakistan Cricket      0.900     0.966     0.932       149
+       Pakistan Economic Policy      0.897     0.908     0.903       250
+ Pakistan Education Initiatives      0.820     0.828     0.824        99
+     Pakistan Financial Markets      0.912     0.940     0.926       133
+    Pakistan Floods and Weather      0.921     0.902     0.912       143
+        Pakistan Foreign Policy      0.881     0.937     0.908       238
+Pakistan Politics and Judiciary      0.907     0.881     0.894       253
+           Saudi Arabia Affairs      0.913     0.909     0.911       208
+              Technology and AI      0.870     0.857     0.863        70
+               US Iran Tensions      0.931     0.962     0.946       209
+    Western Politics and Policy      0.804     0.804     0.804        92
+
+                       accuracy                          0.910      3288
+                      macro avg      0.902     0.904     0.902      3288
+                   weighted avg      0.910     0.910     0.910      3288
+
+Most frequent confusions (true -> predicted):
+  Pakistan Civic Affairs -> Pakistan Education Initiatives: 10 (4.1% of the class)
+  Pakistan Politics and Judiciary -> Pakistan Foreign Policy: 10 (4.0% of the class)
+  Pakistan Education Initiatives -> Pakistan Civic Affairs: 9 (9.1% of the class)
+  Pakistan Civic Affairs -> Pakistan Foreign Policy: 8 (3.2% of the class)
+  Pakistan Civic Affairs -> Pakistan Floods and Weather: 6 (2.4% of the class)
+  Pakistan Floods and Weather -> Pakistan Civic Affairs: 6 (4.2% of the class)
+  Pakistan Politics and Judiciary -> Pakistan Civic Affairs: 6 (2.4% of the class)
+  Celebrity Entertainment -> Pakistan Civic Affairs: 5 (1.4% of the class)
+  Criminal Arrests -> Attacks and Violent Incidents: 5 (2.1% of the class)
+  International Sports -> Pakistan Cricket: 5 (2.8% of the class)
+
+Accuracy by publisher (checks that the model does not only learn the source):
+  The Nation            0.897  (n=1056)
+  Express Tribune       0.928  (n=1030)
+  Arab News Pakistan    0.905  (n=1024)
+  Guardian              0.868  (n=68)
+  BBC                   0.929  (n=56)
+  Dawn                  0.941  (n=34)
+  Business Recorder     0.944  (n=18)
+  CS Monitor            1.000  (n=1)
+  ProPakistani          0.000  (n=1)
+
+Mean confidence: correct 0.964 | wrong 0.800
+Most confident mistakes are saved in misclassified.csv for error analysis.

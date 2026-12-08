@@ -1,0 +1,139 @@
+{
+  "run": {
+    "status": "finished",
+    "started_at": "2026-12-06T03:24:04+00:00",
+    "updated_at": "2026-12-06T04:41:25+00:00",
+    "pages_attempted_this_run": 6563,
+    "blocked_domains": [],
+    "selenium_pages_used": 0,
+    "discovery": {
+      "candidates_total": 249178,
+      "candidates_per_publisher": {
+        "Dawn": 209,
+        "Express Tribune": 50189,
+        "BBC": 446,
+        "Guardian": 623,
+        "Business Recorder": 100,
+        "The Nation": 34432,
+        "ProPakistani": 10,
+        "Arab News Pakistan": 163159,
+        "CS Monitor": 10
+      },
+      "candidates_per_method": {
+        "rss": 1531,
+        "sitemap": 247647
+      }
+    }
+  },
+  "articles_collected": 71038,
+  "pages_attempted_total": 84536,
+  "success_rate": 0.8403,
+  "articles_per_publisher": {
+    "Express Tribune": 28800,
+    "The Nation": 20401,
+    "Arab News Pakistan": 20205,
+    "Guardian": 656,
+    "BBC": 448,
+    "Dawn": 334,
+    "Business Recorder": 172,
+    "ProPakistani": 12,
+    "CS Monitor": 10
+  },
+  "publisher_share": {
+    "Express Tribune": 0.4054,
+    "The Nation": 0.2872,
+    "Arab News Pakistan": 0.2844,
+    "Guardian": 0.0092,
+    "BBC": 0.0063,
+    "Dawn": 0.0047,
+    "Business Recorder": 0.0024,
+    "ProPakistani": 0.0002,
+    "CS Monitor": 0.0001
+  },
+  "articles_per_month": {
+    "2024-12": 3652,
+    "2025-01": 3117,
+    "2025-02": 2616,
+    "2025-03": 3031,
+    "2025-04": 2880,
+    "2025-05": 2816,
+    "2025-06": 2624,
+    "2025-07": 2778,
+    "2025-08": 3232,
+    "2025-09": 2819,
+    "2025-10": 2901,
+    "2025-11": 2413,
+    "2025-12": 3002,
+    "2026-01": 2604,
+    "2026-02": 2867,
+    "2026-03": 2848,
+    "2026-04": 3022,
+    "2026-05": 3021,
+    "2026-06": 3197,
+    "2026-07": 2444,
+    "2026-08": 1929,
+    "2026-09": 1974,
+    "2026-10": 2904,
+    "2026-11": 3049,
+    "2026-12": 3298
+  },
+  "articles_per_discovery_method": {
+    "rss": 1282,
+    "sitemap": 69756
+  },
+  "missing_fields_among_collected": {
+    "title": 0,
+    "author": 2729,
+    "time": 0,
+    "description": 19763
+  },
+  "non_ok_outcomes": [
+    {
+      "status": "skipped",
+      "reason": "out_of_window",
+      "count": 8811
+    },
+    {
+      "status": "skipped",
+      "reason": "month_cap",
+      "count": 4608
+    },
+    {
+      "status": "failed",
+      "reason": "not_found",
+      "count": 76
+    },
+    {
+      "status": "failed",
+      "reason": "http_504",
+      "count": 1
+    },
+    {
+      "status": "failed",
+      "reason": "not_html",
+      "count": 1
+    },
+    {
+      "status": "failed",
+      "reason": "timeout",
+      "count": 1
+    }
+  ],
+  "avg_content_chars": 2471.9,
+  "configuration": {
+    "target_articles": 72000,
+    "window_start": "2024-12-01",
+    "window_end": "today",
+    "default_max_share": 0.35,
+    "max_share_per_publisher": {
+      "Express Tribune": 0.4,
+      "Arab News Pakistan": 0.28,
+      "The Nation": 0.28
+    },
+    "per_publisher_month_cap": 1500,
+    "workers_per_domain": 2,
+    "respect_robots_txt": true,
+    "rss_feeds": 56,
+    "sitemap_sources": 6
+  }
+}

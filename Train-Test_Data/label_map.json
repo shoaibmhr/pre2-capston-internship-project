@@ -1,0 +1,40 @@
+{
+  "label_to_id": {
+    "Attacks and Violent Incidents": 0,
+    "Celebrity Entertainment": 1,
+    "Criminal Arrests": 2,
+    "International Sports": 3,
+    "Israel-Gaza Conflict": 4,
+    "Pakistan Civic Affairs": 5,
+    "Pakistan Cricket": 6,
+    "Pakistan Economic Policy": 7,
+    "Pakistan Education Initiatives": 8,
+    "Pakistan Financial Markets": 9,
+    "Pakistan Floods and Weather": 10,
+    "Pakistan Foreign Policy": 11,
+    "Pakistan Politics and Judiciary": 12,
+    "Saudi Arabia Affairs": 13,
+    "Technology and AI": 14,
+    "US Iran Tensions": 15,
+    "Western Politics and Policy": 16
+  },
+  "id_to_label": {
+    "0": "Attacks and Violent Incidents",
+    "1": "Celebrity Entertainment",
+    "2": "Criminal Arrests",
+    "3": "International Sports",
+    "4": "Israel-Gaza Conflict",
+    "5": "Pakistan Civic Affairs",
+    "6": "Pakistan Cricket",
+    "7": "Pakistan Economic Policy",
+    "8": "Pakistan Education Initiatives",
+    "9": "Pakistan Financial Markets",
+    "10": "Pakistan Floods and Weather",
+    "11": "Pakistan Foreign Policy",
+    "12": "Pakistan Politics and Judiciary",
+    "13": "Saudi Arabia Affairs",
+    "14": "Technology and AI",
+    "15": "US Iran Tensions",
+    "16": "Western Politics and Policy"
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "run": {
+    "started_at": "2026-12-06T05:11:33+00:00",
+    "seconds": 115.0
+  },
+  "records_received": 71038,
+  "valid_records_remaining": 64848,
+  "records_in_review": 218,
+  "records_removed": 5972,
+  "row_reconciliation": {
+    "received": 71038,
+    "clean": 64848,
+    "review": 218,
+    "removed": 5972,
+    "balanced": true
+  },
+  "removal_rate": 0.0841,
+  "meets_50k_minimum": true,
+  "removed_by_reason": {
+    "listing_or_tag_page": 5737,
+    "duplicate_exact_content": 190,
+    "duplicate_lead_text": 31,
+    "corrupted_low_alpha_ratio": 6,
+    "invalid_title": 5,
+    "content_too_short": 3
+  },
+  "review_by_reason": {
+    "content_short_borderline": 117,
+    "duplicate_same_source_title": 101
+  },
+  "duplicates_identified": {
+    "exact_content": 190,
+    "same_opening_text": 31,
+    "same_source_title": 101,
+    "total": 322
+  },
+  "records_with_missing_fields_in_raw": {
+    "any_field": 21240,
+    "per_field": {
+      "title": 0,
+      "source": 0,
+      "origin": 0,
+      "content": 0,
+      "time": 0,
+      "author": 2729,
+      "description": 19763
+    }
+  },
+  "missing_value_handling": {
+    "author": "filled with 'Unknown'",
+    "description": "left empty",
+    "required_fields": "records removed if missing"
+  },
+  "cleaning_operations_performed": [
+    {
+      "operation": "encoding_mojibake_repaired",
+      "records_affected": 103,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "encoding_mojibake_repaired_locally",
+      "records_affected": 64,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "html_entities_decoded",
+      "records_affected": 1,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "html_tags_removed",
+      "records_affected": 2,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "invisible_chars_removed",
+      "records_affected": 1810,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "removed_missing_title",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_missing_origin",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_missing_content",
+      "records_affected": 0
+    },
+    {
+      "operation": "urls_percent_encoded",
+      "records_affected": 49,
+      "note": "spaces/non-ASCII characters in URL encoded"
+    },
+    {
+      "operation": "date_unparseable_set_to_empty",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_date_out_of_range",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_listing_or_tag_page",
+      "records_affected": 5737,
+      "note": "tag/topic URLs and pages made mostly of 'By <author> . <date>' headline lines"
+    },
+    {
+      "operation": "boilerplate_lines_removed_by_frequency",
+      "records_affected": 89452,
+      "note": "short lines repeated across many articles of one source"
+    },
+    {
+      "operation": "boilerplate_lines_removed_by_pattern",
+      "records_affected": 3642,
+      "note": "ads, share buttons, read-more, copyright lines"
+    },
+    {
+      "operation": "records_with_boilerplate_removed",
+      "records_affected": 29568
+    },
+    {
+      "operation": "leading_title_line_removed",
+      "records_affected": 26116,
+      "note": "first line of content only repeated the headline"
+    },
+    {
+      "operation": "removed_navigation_only_page",
+      "records_affected": 0,
+      "note": "topic/tag pages whose text is site menu and headline lists"
+    },
+    {
+      "operation": "review_content_short_borderline",
+      "records_affected": 117,
+      "note": "kept out of clean data, preserved in review_records.csv"
+    },
+    {
+      "operation": "removed_content_too_short",
+      "records_affected": 3
+    },
+    {
+      "operation": "removed_content_too_long",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_corrupted_low_alpha_ratio",
+      "records_affected": 6
+    },
+    {
+      "operation": "removed_corrupted_encoding",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_invalid_title",
+      "records_affected": 5
+    },
+    {
+      "operation": "removed_duplicate_exact_content",
+      "records_affected": 190
+    },
+    {
+      "operation": "removed_duplicate_lead_text",
+      "records_affected": 31,
+      "note": "same opening text, e.g. syndicated or wire copies"
+    },
+    {
+      "operation": "review_duplicate_same_source_title",
+      "records_affected": 101,
+      "note": "longest copy kept in clean data; others preserved in review_records.csv"
+    },
+    {
+      "operation": "author_filled_unknown",
+      "records_affected": 1313
+    },
+    {
+      "operation": "description_left_empty",
+      "records_affected": 13974,
+      "note": "not synthesised; pipeline uses title + summary"
+    },
+    {
+      "operation": "date_missing_after_cleaning",
+      "records_affected": 0
+    }
+  ],
+  "by_source": {
+    "Express Tribune": {
+      "received": 28800,
+      "remaining": 28724,
+      "share_of_clean": 0.4429
+    },
+    "The Nation": {
+      "received": 20401,
+      "remaining": 20132,
+      "share_of_clean": 0.3104
+    },
+    "Arab News Pakistan": {
+      "received": 20205,
+      "remaining": 14414,
+      "share_of_clean": 0.2223
+    },
+    "Guardian": {
+      "received": 656,
+      "remaining": 633,
+      "share_of_clean": 0.0098
+    },
+    "BBC": {
+      "received": 448,
+      "remaining": 438,
+      "share_of_clean": 0.0068
+    },
+    "Dawn": {
+      "received": 334,
+      "remaining": 317,
+      "share_of_clean": 0.0049
+    },
+    "Business Recorder": {
+      "received": 172,
+      "remaining": 168,
+      "share_of_clean": 0.0026
+    },
+    "ProPakistani": {
+      "received": 12,
+      "remaining": 12,
+      "share_of_clean": 0.0002
+    },
+    "CS Monitor": {
+      "received": 10,
+      "remaining": 10,
+      "share_of_clean": 0.0002
+    }
+  },
+  "removed_by_source_and_reason": {
+    "Arab News Pakistan": {
+      "listing_or_tag_page": 5737,
+      "content_too_short": 3,
+      "duplicate_exact_content": 3
+    },
+    "BBC": {
+      "duplicate_lead_text": 1
+    },
+    "Business Recorder": {
+      "corrupted_low_alpha_ratio": 3
+    },
+    "Dawn": {
+      "duplicate_exact_content": 14,
+      "duplicate_lead_text": 1
+    },
+    "Express Tribune": {
+      "duplicate_lead_text": 10,
+      "invalid_title": 5,
+      "duplicate_exact_content": 5,
+      "corrupted_low_alpha_ratio": 3
+    },
+    "Guardian": {
+      "duplicate_exact_content": 4
+    },
+    "The Nation": {
+      "duplicate_exact_content": 164,
+      "duplicate_lead_text": 19
+    }
+  },
+  "remaining_by_month": {
+    "2024-12": 3470,
+    "2025-01": 2950,
+    "2025-02": 2455,
+    "2025-03": 2863,
+    "2025-04": 2673,
+    "2025-05": 2633,
+    "2025-06": 2461,
+    "2025-07": 2612,
+    "2025-08": 3016,
+    "2025-09": 2590,
+    "2025-10": 2648,
+    "2025-11": 2177,
+    "2025-12": 2773,
+    "2026-01": 2406,
+    "2026-02": 2675,
+    "2026-03": 2687,
+    "2026-04": 2819,
+    "2026-05": 2754,
+    "2026-06": 2985,
+    "2026-07": 2149,
+    "2026-08": 1602,
+    "2026-09": 1920,
+    "2026-10": 2814,
+    "2026-11": 2944,
+    "2026-12": 1772
+  },
+  "content_chars": {
+    "min": 300,
+    "median": 2098.0,
+    "mean": 2575.0,
+    "max": 47117
+  },
+  "top_removed_repeated_lines": [
+    {
+      "source": "Express Tribune",
+      "documents": 28598,
+      "line": "For more information, please see our Comments FAQ"
+    },
+    {
+      "source": "Express Tribune",
+      "documents": 28598,
+      "line": "Comments are moderated and generally will be posted if they are on-topic and not abusive."
+    },
+    {
+      "source": "Express Tribune",
+      "documents": 25656,
+      "line": "COMMENTS"
+    },
+    {
+      "source": "Express Tribune",
+      "documents": 2504,
+      "line": "."
+    },
+    {
+      "source": "Express Tribune",
+      "documents": 1784,
+      "line": "COMMENTS (1)"
+    },
+    {
+      "source": "Express Tribune",
+      "documents": 516,
+      "line": "COMMENTS (2)"
+    },
+    {
+      "source": "BBC",
+      "documents": 326,
+      "line": "- Published"
+    },
+    {
+      "source": "Express Tribune",
+      "documents": 223,
+      "line": "COMMENTS (3)"
+    },
+    {
+      "source": "The Nation",
+      "documents": 153,
+      "line": "When manual cost allocation becomes a ... When manual cost allocation becomes a structural risk: ... by Umair Wahab Apri"
+    },
+    {
+      "source": "The Nation",
+      "documents": 153,
+      "line": "When Everyone Gets the Same Footage, the ... When Everyone Gets the Same Footage, the Story Belongs to ... by Syeda Noor"
+    },
+    {
+      "source": "The Nation",
+      "documents": 153,
+      "line": "The Province Debate: Timing Is the Trap The Province Debate: Timing Is the Trap by Tanveer Ahmed August 27, 2026"
+    },
+    {
+      "source": "The Nation",
+      "documents": 153,
+      "line": "The Federal Territory Trap: A Warning We ... The Federal Territory Trap: A Warning We Cannot Ignore by Tanweer Ahmed Sep"
+    },
+    {
+      "source": "Express Tribune",
+      "documents": 141,
+      "line": "COMMENTS (4)"
+    },
+    {
+      "source": "The Nation",
+      "documents": 132,
+      "line": "Six cancer hospitals to be built in Punjab Six cancer hospitals to be built in Punjab December 05, 2026"
+    },
+    {
+      "source": "The Nation",
+      "documents": 132,
+      "line": "German FM arrives in Pakistan on two-day visit today German FM arrives in Pakistan on two-day visit today December 05, 2"
+    },
+    {
+      "source": "BBC",
+      "documents": 120,
+      "line": "Related topics"
+    },
+    {
+      "source": "Business Recorder",
+      "documents": 110,
+      "line": "Copyright Business Recorder, 2026"
+    }
+  ],
+  "configuration": {
+    "validation": {
+      "min_title_chars": 4,
+      "min_title_letters": 3,
+      "min_content_chars": 300,
+      "review_min_content_chars": 150,
+      "max_content_chars": 100000,
+      "min_alpha_ratio": 0.55,
+      "max_replacement_chars": 3,
+      "required_fields": [
+        "title",
+        "origin",
+        "content"
+      ],
+      "source_domains": {
+        "Dawn": [
+          "dawn.com"
+        ],
+        "Express Tribune": [
+          "tribune.com.pk"
+        ],
+        "The Nation": [
+          "nation.com.pk"
+        ],
+        "Arab News Pakistan": [
+          "arabnews.pk"
+        ],
+        "Business Recorder": [
+          "brecorder.com"
+        ],
+        "ProPakistani": [
+          "propakistani.pk"
+        ],
+        "BBC": [
+          "bbc.co.uk",
+          "bbc.com"
+        ],
+        "Guardian": [
+          "theguardian.com"
+        ],
+        "CS Monitor": [
+          "csmonitor.com"
+        ]
+      }
+    },
+    "boilerplate": {
+      "nav_signatures": [
+        "Arab News PK\nEditions"
+      ],
+      "tag_page_title_max_chars": 25,
+      "max_line_chars_for_frequency": 150,
+      "repeated_line_min_docs": 100,
+      "repeated_line_min_share": 0.003,
+      "line_patterns": [
+        "^(advertisement|advertise with us|sponsored( content)?)$",
+        "^(follow|join)\\b.{0,80}\\b(twitter|facebook|instagram|whatsapp|youtube|telegram)\\b.{0,60}$",
+        "^(also read|read more|read also|related( stories| articles| posts)?|more from|recommended)\\s*[:\\-].{0,140}$",
+        "^(click|tap) here\\b.{0,100}$",
+        "^(copyright|\\u00a9).{0,100}$",
+        "^all rights reserved\\.?.{0,60}$",
+        "^(share|tweet|print|email|whatsapp|facebook|twitter|linkedin|pinterest|copy link)( this)?( article| story| page)?$",
+        "^(subscribe|sign up|download our app)\\b.{0,100}$",
+        "^published in dawn\\b.{0,60}$",
+        "^comments(?: \\(\\d+\\))?$",
+        "^all facts and information are the sole responsibility of the writer\\.?$",
+        "^get in touch$",
+        "^highlights$"
+      ]
+    },
+    "dedup": {
+      "lead_chars": 400,
+      "min_lead_chars": 200,
+      "title_min_chars": 25
+    },
+    "date": {
+      "window_start": "2024-12-01",
+      "output_format": "%Y-%m-%d"
+    },
+    "fill": {
+      "author": "Unknown"
+    },
+    "listing_pages": {
+      "url_contains": [
+        "/tag/"
+      ],
+      "byline_regex": "^By .{1,60} · \\d{1,2} \\w+ \\d{4}$",
+      "min_byline_lines": 5
+    }
+  }
+}

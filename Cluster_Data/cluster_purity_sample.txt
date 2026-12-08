@@ -1,0 +1,277 @@
+
+=== cluster C0 | 1297 articles | closest clusters: C11 (0.61), C10 (0.53), C4 (0.49)
+    - UK MPs demand government respond to ICJ Israel ruling
+    - Nobel Peace laureate defends international justice as it comes under US criticism
+    - Why Lebanese are enduring another wave of war and displacement
+    - After the Flood
+    - Israel seizes member of Lebanese Islamist group in raid
+    - How Sudan’s volunteer medics are helping war survivors cope with mental trauma
+    - How PR firms are whitewashing genocide in Gaza to rebrand Israel’s global image
+    - ‘Death follows us in every form’: in Gaza, even the sand now kills
+    - Israel defense minister warns Hamas leadership will have no immunity
+    - Gulf, Arab foreign ministers welcome US call for Israel to end Gaza hostilities
+    - Netanyahu arrives in Hungary in defiance of ICC arrest warrant: minister
+    - Pakistan condemns Israel’s ‘deliberate’ targeting of Gaza hospitals, calls for accountability
+    - US envoy visits distribution site in Gaza as humanitarian crisis worsens
+    - UN demands Israel prevent ‘genocide’ in Gaza
+    - One dead in Israeli strike on south Lebanon
+
+=== cluster C1 | 1682 articles | closest clusters: C8 (0.74), C4 (0.7), C5 (0.64)
+    - Pakistan government confirms talks with coalition allies on new constitutional amendment
+    - SACM terms Imran’s solitary confinement violation of human rights
+    - KP CM to form small cabinet if not allowed to meet Imran in jail: Gohar
+    - PTI vows to fight for political rights
+    - Nawaz wants 'architects' of Imran rule held accountable
+    - PPP Senator Rubina Khalid condemns 'internal saboteurs'
+    - Sanaullah blames Naqvi of mishandling new provinces issue
+    - LHC orders plan to curb dog-bite cases
+    - £190m case: IHC rejects live-streaming plea
+    - Bilawal says despite rifts, PPP to stand with federal govt
+    - Justice Mandokhail suggests to declare mining as formal industry
+    - 27th Amendment
+    - Pakistan police ‘water-cannoned’ Imran Khan’s sisters during sit-in outside prison — party
+    - Opposition leader — at last
+    - Senate panel voices grave concerns over high power tariffs, over-invoicing
+
+=== cluster C2 | 1391 articles | closest clusters: C4 (0.6), C8 (0.59), C3 (0.58)
+    - Syrians taste freedom at famous Damascus ice cream parlour
+    - Macron in Riyadh for official visit
+    - Riyadh to celebrate Saudi Arabia-Japan diplomatic relations with free cultural event
+    - Saudi crown prince, Bahrain’s king discuss ties and regional security
+    - UN Tourism’s 50th Anniversary and General Assembly: A bold agenda for AI, investment and the future 
+    - Has global jihadism failed, or is it simply changing shape?
+    - Saudi ministry and KAUST launch new initiative to promote local industry
+    - Saudi sports sector value to reach $22bn by 2030, driven by investments and global events
+    - Cultural program draws crowd in Diriyah
+    - Saudi minister receives Chinese ambassador
+    - UAE uses AI to guide oil production decisions, transform factories, ports
+    - Historic houses anchor Farasan Islands’ cultural legacy
+    - Italian designer discusses fashion innovation, sustainability at AlUla talks
+    - Modon inks multiple deals worth $2.35bn at Global Industry Summit
+    - Malaysian PM receives Prophet’s Mosque imam in Kuala Lumpur
+
+=== cluster C3 | 1663 articles | closest clusters: C4 (0.74), C8 (0.73), C13 (0.67)
+    - AIIB offered partnership in Punjab projects
+    - Dutch capital for key sectors sought
+    - QatarEnergy, Lucky Group abandon $150 million Pakistan LNG terminal project after years of delay
+    - Pakistan moves to transform olive sector into export-oriented industry
+    - At Islamabad talks, Pakistan and Turkiye pledge to take bilateral trade to $5 billion
+    - SCCI chief for pragmatic steps to enhance bilateral trade with CARs
+    - Rs141b BISP fraud exposed in audit
+    - Pakistan grants first-ever ferry service license for routes to Iran, GCC countries
+    - MG Motor Pakistan trains dealership teams for new hybrid vehicle rollout
+    - Pakistan urged to boost investment in early childhood development for sustainable growth
+    - Pakistan seeks tariff financing to curb electricity prices: energy minister
+    - DRAP Needs Reform
+    - CM Punjab highlights balanced development across Punjab
+    - Ishaq Dar chairs high-level meeting on IT and Telecom reforms
+    - Industry seeks long-term SME loans at 2%
+
+=== cluster C4 | 1583 articles | closest clusters: C3 (0.74), C1 (0.7), C8 (0.69)
+    - UAE president meets Trump envoy, discusses regional stability
+    - Pakistani astronaut to join China space station's Shenzhou-24 mission
+    - Kashmir Theater 2.0
+    - Pakistan condemns US stance on Gaza, reaffirms support for Palestine
+    - Bilawal, Gilani say dialogue essential for resolving differences
+    - PM Shehbaz welcomes Lebanon ceasefire, arrives in Türkiye for diplomacy forum
+    - Strong Pakistan essential for survival of Palestine: Envoy
+    - Pak, Turkiye two countries but one nation: CG Sangu
+    - Shehbaz Sharif orders immediate measures following India’s unilateral indus waters treaty suspension
+    - Pakistan, US to conduct joint operations against fake visa networks
+    - Jam Kamal reaffirms Pakistan’s commitment to strengthen ties with Rwanda
+    - UN chief urges US, Iran to engage in talks in good faith
+    - Pak Navy command & staff conference concludes
+    - Pakistan Day military parade held in Islamabad
+    - Pakistan FM hopeful for US-Iran deal, warns against prolonged war
+
+=== cluster C5 | 1556 articles | closest clusters: C10 (0.66), C1 (0.64), C8 (0.43)
+    - Armed suspect arrested after police encounter in SBA
+    - SIU arrests two for supplying drugs to students, teachers
+    - Armed cop held at airport
+    - PFA cracks down on adulteration in Chiniot
+    - Syrian and Iraqi forces seize drug shipment, arrest smugglers
+    - MAJOR GENERAL ABDUL MOEED, HI(M) DIRECTOR GENERALANTI NARCOTICS FORCE DIRECTOR GENERAL’S MESSAGE
+    - Diddy claims mental condition affected actions in bid to delay trial ahead of court date
+    - Domestic worker held over gold heist
+    - Three 'terrorists' arrested in separate raids
+    - SHC dismayed over police delay in finding 14-year old missing boy
+    - London police chief expects 'many more' complaints against Russell Brand
+    - Police recover 620 litre liquor
+    - Rickshaw driver booked in Okara for playing Naseebo Lal song
+    - ‘Exception not the rule’: criminal lawyers defend their record amid scrutiny of ‘rape myths’ in cour
+    - Ecuador on ‘maximum alert’ over alleged assassination plot
+
+=== cluster C6 | 993 articles | closest clusters: C7 (0.61), C8 (0.57), C4 (0.57)
+    - Pak eyeing Colombo, Dubai for CT
+    - Conway out of India ODI
+    - Tim Robinson stars as New Zealand outclass South Africa in Tri-Series
+    - Bangladesh get Das fitness boost for daunting Australia task
+    - Lawrence’s fifty leaves Pakistan facing record chase to level England series
+    - From Lahore to Times Square: PCB reveals PSL 11 plans, eight-team vision
+    - NetSol, Capital Police, LPC among winners in 9th PSCL
+    - Rehan Ahmed targets all-rounder role, eyes spot in Ashes squad
+    - Peshawar owner hints at 'major changes'
+    - Smog halts Quaid-e-Azam Trophy Silver final
+    - Arshad Nadeem qualifies for the World Athletics Championships javelin throw final
+    - Karachi Whites rout Sialkot to reach National T20 2026 Cup final
+    - ICC board grapples with cricket’s wide-ranging global issues
+    - Sensational Abid Ali scores unbeaten double century
+    - Australia clinch thriller to lead series after India’s late collapse
+
+=== cluster C7 | 1179 articles | closest clusters: C6 (0.61), C12 (0.22), C10 (0.19)
+    - Errani, Vavassori fight back to retain US Open mixed doubles crown
+    - Quartet shine as Total Chess World Championship Tour Pilot beginsf
+    - Messi’s last-second assist lifts Inter Miami over Atlas 2-1 in Leagues Cup
+    - Manchester United should be relegated. It would be good for football and good for the world
+    - Scheffler ‘couldn’t care less’ about being British Open favorite
+    - 4 factors that helped Al-Nassr to SPL glory
+    - England qualify for 2027 Women’s World Cup with cruise past Ukraine
+    - Messi had no role in Spain-Argentina 'Finalissima' cancellation
+    - Great Britain & Ireland complete emphatic victory at the 2025 Team Cup
+    - Joshua calls out rival Fury after knocking out Paul
+    - Sinner, Sabalenka make dominant starts
+    - Jannik Sinner faces Carlos Alcaraz at Wimbledon in a rematch of their epic French Open final
+    - Ronaldo, Modric struggle to defy time
+    - ‘Delighted’ to return to Abu Dhabi, says Team Cup director
+    - Sensational Barca destroy Dortmund
+
+=== cluster C8 | 2298 articles | closest clusters: C1 (0.74), C3 (0.73), C4 (0.69)
+    - Lahore traffic police announces plans for smooth traffic during tri-nation series
+    - Masks in schools made mandatory
+    - Karachi hospital HIV outbreak: SHC demands “comprehensive” report from the Sindh government in two w
+    - Bahawalpur DC reviews development, beautification work at Farid Gate
+    - Rawalpindi’s breakfast culture continues to impress foodies far and wide
+    - Minister chairs meeting on improving patient transfer services
+    - Police finalise Muharram security plan: CCPO
+    - KP CM directs to devise plan to improve healthcare facilities
+    - WUM hosts design contest to mark 75 years of Pakistan-China ties
+    - EBM launches Pakistan’s first AI-curated content for youth
+    - Passing-out parade of 61st Batch held in Karachi’s Pakistan Marine Academy
+    - How a Muslim woman from Sulu made history as a Philippine Air Force pilot
+    - KP opens new burns centre, dialysis unit at HMC
+    - Mohsin Naqvi pays surprise visit to NADRA Mega Center in Islamabad
+    - Street artists entertain with striking costumes in capital
+
+=== cluster C9 | 1750 articles | closest clusters: C11 (0.54), C3 (0.49), C1 (0.44)
+    - Number of registered missing people surges 70 percent in five years: Red Cross
+    - Trump nominee vows to press Seoul on its $350 billion pledge
+    - Edinburgh's tourist tax raises £14.3m in first three months
+    - TikTok’s Back in the Game! The Viral App Finally Returns to U.S. App Stores!
+    - Careful what you say about ICE – they’re monitoring mean tweets | Arwa Mahdawi
+    - Hollow Knight: Silksong release crashes Steam, Xbox, PlayStation, and Nintendo stores
+    - EU tech chief warns of reliance on US companies
+    - Blinken announces $200m in humanitarian aid for Sudan at UN Security Council
+    - Pope wraps up Uruguay visit and heads to most fraught stop of his tour in Milei’s Argentina
+    - Second martial law impeachment vote looms for S. Korean president
+    - AI’s shift toward proactive healthcare
+    - China's Tianwen-2 collects samples on asteroid 1 billion km away
+    - Polls point to Liberal lead a week before Canada vote
+    - China, EU agree to explore tariff cuts, ease trade barriers
+    - European Parliament approves long-delayed EU-US trade agreement
+
+=== cluster C10 | 1615 articles | closest clusters: C5 (0.66), C0 (0.53), C14 (0.51)
+    - Last surviving WW2 Victoria Cross recipient dies aged 105
+    - PIMS tragedy: Will 14 tiny lives finally force us to change?
+    - Train splits into two near Khanewal
+    - DG ISPR blames 'Fitna Hindustan' for Khuzdar school attack
+    - Four Police Personnel, Including CTD DSP, Martyred in Karak Gun Battle
+    - Brian Thompson's homes targeted by bomb threats after UnitedHealthcare CEO's murder
+    - Russian strikes kill mother, daughter in east Ukraine
+    - Newly-wed couple dies by suicide
+    - Kabul shakes as 5.8-magnitude earthquake hits eastern Afghanistan
+    - Ukraine’s funeral workers bearing the burden of war
+    - Venezuela swears in 5,600 troops after US military build-up
+    - Azad Kashmir faces shutdown as protests leave more than 20 dead
+    - At least 20 killed in incident at facility in Russia’s Ryazan region, 134 injured, RIA reports
+    - 30 people dead from effects of winter storm as more freezing cold pummels US
+    - Arab, regional leaders express condolences to Saudi Arabia over Aramco helicopter crash
+
+=== cluster C11 | 1398 articles | closest clusters: C4 (0.66), C0 (0.61), C9 (0.54)
+    - Putin gears up to host world leaders at lavish army parade
+    - Rights groups urge sanctions after top UN court finds Myanmar committed genocide against Rohingya
+    - US envoys Witkoff, Kushner to take part in Ukraine talks in Oslo: Norway
+    - Russia has thrust world into new ‘age of uncertainty’: UK spy chief
+    - Embattled Pentagon chief Hegseth to hold rare news conference
+    - Evolving World Order
+    - South Korea forms emergency economic teams amid Middle East crisis
+    - Iran, US trade blows as Hormuz impasse deepens
+    - Iran and US agree to halt attacks and renew talks, US official says
+    - Iran closes parts of Hormuz Strait for ‘safety’ measures during drill: state media
+    - Trump says US wants to make tanks, not T-shirts
+    - Trump lands in Beijing for high-stakes China visit
+    - Kim says North Korea open to talks if US abandons denuclearisation demand
+    - Trump strongly defends war with Iran even after midterms drubbing
+    - Taliban sends envoys to Germany to coordinate deportations
+
+=== cluster C12 | 2335 articles | closest clusters: C9 (0.28), C5 (0.26), C7 (0.22)
+    - Golden Globes to kickstart award ceremonies of 2025
+    - Kate McKinnon shares unexpected health detail in candid interview
+    - Kanye West’s X rant about Kim Kardashian sparks controversy as he’s spotted looking dazed with daugh
+    - 'House of the Dragon' star Ewan Mitchell says fans literally move out of his way in public
+    - Jeff Bezos and Lauren Sánchez conclude three-day wedding celebrations with final event in Venice
+    - Celestial events to light up February nights
+    - Why solo dining is a rising self-care trend
+    - Taylor Swift hangs out with Tom Cruise at Chiefs vs. Broncos game after Emmys 'SVU' parody cameo
+    - Merriam-Webster adds 1,400 new words reflecting internet culture, AI and everyday life
+    - Matthew McConaughey's daughter Vida, 15, looks just like mom Camila
+    - Stephen A. defends Skip Bayless amid Fox Sports misconduct allegations
+    - Connor Storrie and François Arnaud attend Saint Laurent Grammys after-party in LA
+    - Why did Prime Video cancel 'Ride or Die'? Buddy spy comedy now being shopped by Paramount
+    - ‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime
+    - Noah Kahan says he goes 'Hannah Montana mode' to stay grounded amid fame
+
+=== cluster C13 | 888 articles | closest clusters: C3 (0.67), C2 (0.42), C14 (0.41)
+    - Qatar plans to buy more US LNG as war disrupts exports
+    - Dollar drops after jobs report
+    - Gold price drops by Rs2,600 per tola
+    - Calculate your savings on April electricity bill following power tariff reductions
+    - Refineries warn of 'catastrophic effect'
+    - Gold prices rise by Rs 6,900 per tola
+    - Rupee sheds 19 paisas against dollar
+    - Qatar’s economy expands 2.9% in 2025 as non-hydrocarbon growth leads
+    - Oman insurance revenues climb 3.9% to $1.3bn in 2025
+    - Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow
+    - Iraqi daily oil exports in August highest since start of war: minister
+    - Flood-related disruptions push up inflation rate to 5.6pc in Sept
+    - Govt raises Rs275bn via 17-day T-bills
+    - Umrah fares soar as Ramazan begins
+    - Gold price soars by Rs4,000 per tola
+
+=== cluster C14 | 952 articles | closest clusters: C8 (0.66), C3 (0.61), C4 (0.57)
+    - PDMA issues flood alert in Punjab amid rising Indus River levels
+    - Managing rainfall through technology, bricks could reduce flooding in Gulf region
+    - Over 11 million Pakistanis face acute food insecurity amid erratic weather changes — FAO
+    - Landslides block Karakoram Highway after torrential rains, stranding travellers
+    - Asia-Pacific faces mounting water scarcity, UN warns
+    - Encroachments heighten threat of urban flooding
+    - Commissioner oeders drainage channels’ cleaning within 5 days
+    - Iconic alpine lake attracts adventure enthusiasts as boating creates magical charm
+    - NDMA issues rain, snowfall alert for KP, GB and AJK
+    - Glacier melt boosts water levels in rivers, reservoirs
+    - Sindh Must Prepare
+    - Death toll from Brazil floods rises to 46; 21 people still missing
+    - Noise pollution out of control in city
+    - Severe tropical cyclone hits Western Australia coast
+    - Heavy rain shuts down Istanbul, causing flooding and 3 deaths
+
+=== UNASSIGNED | 2509 articles (random sample)
+    - Brazilian lawmakers approve bill to cut Bolsonaro jail term
+    - World chess president hit with US fraud suit during $2.5m title match his company sponsors
+    - BISP Punjab holds live E-Kutchehri to address concerns
+    - Grand Theft Auto VI split the American right into moralisers v manosphere – but neither wants women 
+    - Burkina Faso cuts diplomatic ties with ex-ruler France
+    - Cambodian court refuses bail for jailed environmental activists
+    - In possible thaw, Trump and Minnesota governor talk after fatal shooting
+    - NCCIA Islamabad forms special teams to tackle cybercrime, protect women & children
+    - Rural women in Khairpur empower themselves through handicrafts
+    - CM Punjab Maryam Nawaz vows peaceful Punjab
+    - Deir Ezzor to regain landline services after 14-year interruption
+    - Minister reviews Afghan repatriation relief camp
+    - The world is failing Sudan's children
+    - Toyota deepens connections in F1 by sponsoring Haas team in 2026
+    - ADB approves $250m ‘Glaciers to Farms’ project to boost climate resilience
+    - Tuwaiq Sculpture 2026 set to host 25 artists
+    - Man, 28, denies killing politician Ann Widdecombe
+    - John Cena to attend Middle East Film & Comic Con in Abu Dhabi
+    - Govt to provide 116,000 e-bikes on easy installments under NEV policy
+    - BISP beneficiaries to get bank accounts

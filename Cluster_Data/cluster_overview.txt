@@ -1,0 +1,173 @@
+CLUSTER OVERVIEW - 25,089 articles, 19 clusters, 2,509 unassigned
+
+
+=== cluster C12 | 2,335 articles (9.3%) | Express Tribune 77%, Arab News Pakistan 8%, The Nation 6%, Guardian 5%
+    terms: film, new, fans, season, set, release, series, music, album, instagram
+    - Colleen Hoover returns to Instagram, removes It Ends with Us stars amid legal drama
+    - Bad Bunny, Brooklyn Beckham and Binface: 15 pop culture moments that defined 2026
+    - Nick Lachey supports Taylor Swift in Jason Kelce’s cat allergy debate
+    - Julianne Moore says she no longer wants to star in movies 'with explosions and guns'
+    - Maitland Ward attributes her career shift for newfound respect
+    - Bella Hadid joins Met Gala critics over Jeff Bezos and Lauren Sánchez's sponsorship
+
+=== cluster C1 | 1,682 articles (6.7%) | The Nation 51%, Express Tribune 38%, Arab News Pakistan 7%, Dawn 2%
+    terms: court, pti, khan, government, imran, pakistan, party, imran khan, high court, minister
+    - PTI demands facilities for Imran as per Jail Manual, SC judgment
+    - Grievance Lost
+    - Opposition leader in NA seeks SC review of May 9 trials
+    - PM constitutes committee to address opposition's charter of demands: Sanaullah
+    - Minister demands transparency over Imran's health
+    - PTI launches lawyers’ movement against proposed 27th Amendment
+
+=== cluster C3 | 1,663 articles (6.6%) | The Nation 43%, Express Tribune 33%, Arab News Pakistan 21%, Business Recorder 1%
+    terms: pakistan, billion, economic, minister, government, million, growth, investment, sector, development
+    - Pakistan deputy PM directs authorities to finalize investment proposals with ‘friendly countries’
+    - Pakistan targets $100b in annual exports by 2035 through trade reforms
+    - Pakistan to achieve around 4pc growth, claims finance minister
+    - Pakistan seeks US tariff access, taps Mideast funds as it re-engages global markets
+    - Pakistan invites investments from Saudi Arabia, China, US in $6 trillion minerals sector
+    - Pakistan reaffirms commitment to economic reforms in briefing with Moody’s
+
+=== cluster C10 | 1,615 articles (6.4%) | Arab News Pakistan 35%, The Nation 31%, Express Tribune 28%, Guardian 2%
+    terms: killed, injured, people, died, attack, incident, police, near, occurred, rescue
+    - Five killed, 10 hurt in ambush triggered by family feud
+    - At least 17 killed in spate of attacks in northwest Pakistan
+    - Militants kill 12 in northwest Pakistan checkpoint blast, two rescuers in follow-up attack
+    - 10 terrorists killed in two K-P engagements
+    - Blast claimed by Daesh kills four in northwest Pakistan
+    - Three injured as gunmen open fire on JUI-S provincial chief's vehicle in Hangu
+
+=== cluster C4 | 1,583 articles (6.3%) | The Nation 46%, Express Tribune 27%, Arab News Pakistan 25%, Dawn 1%
+    terms: pakistan, minister, cooperation, regional, india, prime minister, prime, sharif, peace, foreign
+    - Pakistan expands diplomatic outreach to ease regional tensions: FO
+    - Iran appreciates Pakistan's sincere mediation efforts to end conflict
+    - Pakistan, China pledge joint diplomatic efforts to stabilize Middle East
+    - Trump conveyed Pakistan's concerns over Iran-Israel war
+    - Pakistan earns global trust, respect: PM
+    - Pakistan PM to push for regional peace, highlight Palestine issue at UNGA session
+
+=== cluster C5 | 1,556 articles (6.2%) | The Nation 38%, Express Tribune 33%, Arab News Pakistan 24%, Guardian 2%
+    terms: police, arrested, case, court, suspects, investigation, arrest, registered, charges, accused
+    - Cops accused of 'kidnapping'
+    - Three arrested for blackmailing citizen
+    - Two held for human smuggling
+    - Suspect arrested after two years
+    - Suspects involved in online drug sales & street crimes arrested
+    - Two held in blackmailing cases
+
+=== cluster C11 | 1,398 articles (5.6%) | Arab News Pakistan 58%, Express Tribune 19%, The Nation 18%, Dawn 2%
+    terms: iran, trump, russia, ukraine, president, war, military, talks, russian, nuclear
+    - UAE says hoping for breakthrough yet ‘braced for the worst’ in Iran-US war
+    - Iran, US continue Doha talks as Tehran warns of wider war
+    - Trump says he wants ‘real deal’ with Iran as Tehran keeps diplomatic hopes alive
+    - Trump says he discussed Iran war in meeting with China’s Xi
+    - Trump says Iran directly reached out to US, wants to make a deal
+    - No talks with US until Washington complies with interim deal: Iran
+
+=== cluster C2 | 1,391 articles (5.5%) | Arab News Pakistan 92%, The Nation 4%, Express Tribune 2%, Dawn 1%
+    terms: saudi, arabia, saudi arabia, al, riyadh, 2030, bin, aims, prince, vision 2030
+    - Saudi Arabia leads global tourism dialogue as Riyadh hosts UN assembly
+    - Saudi delegation heads to US to strengthen ties in tech, AI
+    - Saudi Arabia considers increasing its investments in food security projects
+    - Saudi Arabia deepens economic ties with China and Japan through ministerial visits
+    - Islamic minister highlights Saudi Arabia’s role in promoting peace
+    - Saudi Arabia to host 2027 IASP World Conference
+
+=== cluster C0 | 1,297 articles (5.2%) | Arab News Pakistan 74%, Express Tribune 13%, The Nation 10%, BBC 1%
+    terms: israel, gaza, israeli, palestinian, palestinians, hamas, lebanon, ceasefire, aid, hezbollah
+    - Hamas ready to free 34 captives under ceasefire deal as Israel decides
+    - Israel hits Gaza with new airstrikes that kill at least 200 after truce talks stall
+    - Israeli onslaught kills 85 in Gaza as Trump visits Gulf
+    - UN condemns violence in Gaza and West Bank, urges Israel to resume aid deliveries
+    - Qatar says ‘we will need time’ for Gaza ceasefire
+    - Gaza Humanitarian Foundation says two of its US aid workers injured in Gaza
+
+=== cluster C7 | 1,179 articles (4.7%) | Arab News Pakistan 49%, Express Tribune 30%, The Nation 8%, Guardian 7%
+    terms: league, cup, win, match, world, victory, won, final, scored, team
+    - 5 talking points from opening round of 2026-27 Saudi pro League season
+    - Carlos Alcaraz, Aryna Sabalenka make triumphant start to Italian Open
+    - Lewandowski earns Barca win
+    - Barca beat Elche to recover from Clasico loss
+    - Lewandowski scores winner as Barcelona beat Alaves to move closer to the top in Spanish league
+    - Alcaraz wins thriller with Fritz at ATP Finals, Musetti downs De Minaur
+
+=== cluster C6 | 993 articles (4.0%) | The Nation 44%, Express Tribune 33%, Arab News Pakistan 21%, Dawn 1%
+    terms: pakistan, cricket, match, cup, series, team, matches, india, players, runs
+    - Pakistan brace for Sri Lanka challenge in must-win Asia Cup clash
+    - With Champions Trophy looming, Pakistan rest Afridi for South Africa tests
+    - Pakistan win toss, bat against India in key Champions Trophy clash
+    - Pakistan vs Bangladesh: PCB announces squad for T20I series in July, find out which names are missin
+    - Sahibzada hits T20I career best (80*) as Pakistan beat Sri Lanka in third fixture of Tri-nation seri
+    - Pakistan crush Sri Lanka 9-0 in U18 Asia Cup
+
+=== cluster C14 | 952 articles (3.8%) | The Nation 50%, Express Tribune 30%, Arab News Pakistan 16%, Dawn 2%
+    terms: water, flood, rain, punjab, floods, areas, pakistan, heavy, weather, climate
+    - Pakistan issues rain and flood alert for multiple regions from June 26–28
+    - Met Office predicts fresh rains in Pakistan’s northwest as Punjab death toll rises to 104
+    - Pakistan disaster authority warns of flooding risk as heavy rains forecast countrywide
+    - A Wake-up Call
+    - Fresh flood warnings issued in Punjab province as nationwide monsoon toll nears 800
+    - Bracing for the rains
+
+=== cluster C16 | 937 articles (3.7%) | The Nation 76%, Express Tribune 19%, Arab News Pakistan 4%, Dawn 1%
+    terms: punjab, commissioner, minister, police, public, polio, health, district, meeting, chief
+    - Development projects reviewed
+    - Provision of quality transport services govt’s aim: SACM KP
+    - KP govt moves to revive South Waziristan health facilities
+    - KP minister chairs meeting regarding rural cleanliness programme
+    - Faryal reviews ongoing development projects
+    - SACM KP attends meeting to review government depts’ uplift projects
+
+=== cluster C13 | 888 articles (3.5%) | Express Tribune 35%, The Nation 30%, Arab News Pakistan 29%, Business Recorder 4%
+    terms: prices, price, oil, increased, index, gold, points, market, percent, pakistan
+    - SBP's reserves up $6m to $16.38b
+    - POL prices jacked up by nearly Rs14 after brief respite
+    - Pakistan slashes petroleum prices by as much as Rs4 per liter
+    - Pakistan hikes petrol price by Rs12.9 as US-Iran tensions push up oil prices
+    - Gold price in Pakistan today - March 23, 2026
+    - Gold prices rise ahead of key US data
+
+=== cluster C15 | 700 articles (2.8%) | The Nation 55%, Express Tribune 28%, Arab News Pakistan 14%, Dawn 2%
+    terms: day, pakistan, event, festival, cultural, heritage, pilgrims, held, lahore, karachi
+    - Karachi admin finalises I-Day preparations at Mazar-e-Quaid
+    - Event promotes patriotism
+    - Pakistan issues hundreds of visas to Indian Sikhs to attend religious festival from June 10-19
+    - Punjab Culture Day to be celebrated at Alhamra from 18th
+    - Punjab arts council pays tribute to national heroes in Rawalpindi
+    - Pakistani art and culture festival opens in Dubai
+
+=== cluster C9 | 666 articles (2.7%) | Arab News Pakistan 31%, Express Tribune 21%, The Nation 19%, Guardian 14%
+    terms: health, new, uk, children, people, 000, social, year, students, like
+    - UN report warns of deepening hunger crisis in 16 global hotspots
+    - Global silent killers
+    - Aid funding cuts disrupt child vaccinations almost as much as pandemic, says UN
+    - Aid cut toll
+    - Christmas fears grow amid record flu hospitalisations in England for time of year
+    - Young people across Europe have been let down – I am offering to put their demands to those in power
+
+=== cluster C8 | 661 articles (2.6%) | The Nation 70%, Express Tribune 23%, Arab News Pakistan 4%, Dawn 1%
+    terms: education, students, university, schools, school, dr, academic, pakistan, sindh, importance
+    - Govt vows to enhance education: Dr. Khalid Maqbool
+    - Islamabad to host pioneering global summit on girls’ education in Muslim communities
+    - Initiative launched to educate children of prisoners
+    - 2-day Int’l conference on girls’ edu in Muslim communities begins in Islamabad tomorrow
+    - Pakistan hosts launch of research, digital training program for women across OIC member states
+    - CM Maryam launches country’s biggest Honhaar Scholarship scheme
+
+=== cluster C18 | 617 articles (2.5%) | Arab News Pakistan 38%, Express Tribune 24%, The Nation 18%, Guardian 12%
+    terms: trump, president, government, new, tariffs, election, billion, funding, eu, countries
+    - UN agencies tremble as Trump term nears
+    - Slashing foreign aid could be disastrous
+    - UN chief warns US funding cuts are making world ‘less healthy, less safe’
+    - WHO chief says reasons US gave for withdrawing ‘untrue’
+    - US senators approve $9 billion of Elon Musk’s federal cuts
+    - Trump attacks Musk subsidies in spending bill row
+
+=== cluster C17 | 467 articles (1.9%) | Express Tribune 40%, Arab News Pakistan 20%, The Nation 19%, BBC 9%
+    terms: ai, china, google, nvidia, openai, tech, huang, users, chinese, data
+    - Global AI companies investigating tens of thousands of security incidents: Report
+    - Tech companies issue urgent call for advanced security over AI threat
+    - AI’s COVID-19 Moment
+    - AI becomes more fundamental in government, market operations
+    - US government lifts restrictions on powerful AI models, Anthropic says
+    - No firm is immune if AI bubble bursts, Google CEO tells BBC

@@ -1,0 +1,56 @@
+2026-12-07 11:31:26,018 | INFO | device: cuda | amp: True | torch 2.11.0+cu130 | model: roberta-base
+2026-12-07 11:31:26,154 | INFO | HTTP Request: GET https://huggingface.co/api/models/roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-07 11:31:26,196 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,241 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/config.json "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,288 | INFO | HTTP Request: GET https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/config.json "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,288 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-07 11:31:26,340 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,393 | INFO | HTTP Request: GET https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,441 | INFO | HTTP Request: GET https://huggingface.co/api/models/roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-07 11:31:26,482 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-07 11:31:26,524 | INFO | HTTP Request: GET https://huggingface.co/api/models/roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-07 11:31:26,573 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,620 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/vocab.json "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,673 | INFO | HTTP Request: GET https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/vocab.json "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,768 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/merges.txt "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,817 | INFO | HTTP Request: GET https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/merges.txt "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,872 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/tokenizer.json "HTTP/1.1 200 OK"
+2026-12-07 11:31:26,934 | INFO | HTTP Request: GET https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/tokenizer.json "HTTP/1.1 200 OK"
+2026-12-07 11:31:27,022 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-07 11:31:27,066 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-07 11:31:27,108 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-12-07 11:31:27,503 | INFO | classes: 17 | train 15339 | val 3287
+2026-12-07 11:31:27,749 | INFO | HTTP Request: GET https://huggingface.co/api/models/roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-07 11:31:27,798 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base "HTTP/1.1 200 OK"
+2026-12-07 11:31:27,840 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-12-07 11:31:27,905 | INFO | HTTP Request: HEAD https://huggingface.co/roberta-base/resolve/e2da8e2f811d1448a5b465c236feacd80ffbac7b/model.safetensors "HTTP/1.1 302 Found"
+2026-12-07 11:31:27,953 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base/xet-read-token/e2da8e2f811d1448a5b465c236feacd80ffbac7b "HTTP/1.1 200 OK"
+2026-12-07 11:31:55,832 | INFO | epoch 1 | step 100/480 | train loss 2.7786
+2026-12-07 11:32:19,329 | INFO | epoch 1 | step 200/480 | train loss 2.0799
+2026-12-07 11:32:43,315 | INFO | epoch 1 | step 300/480 | train loss 1.6096
+2026-12-07 11:33:07,688 | INFO | epoch 1 | step 400/480 | train loss 1.3461
+2026-12-07 11:33:26,811 | INFO | epoch 1 | step 480/480 | train loss 1.2050
+2026-12-07 11:33:33,535 | INFO | EPOCH 1 | {'epoch': 1, 'train_loss': 1.205, 'val_loss': 0.4817, 'val_accuracy': 0.8567, 'val_f1_macro': 0.8476, 'seconds': 121.9}
+2026-12-07 11:33:34,037 | INFO | new best model (val macro-F1 0.8476) -> best_model.pt
+2026-12-07 11:33:58,633 | INFO | epoch 2 | step 100/480 | train loss 0.4039
+2026-12-07 11:34:23,208 | INFO | epoch 2 | step 200/480 | train loss 0.3704
+2026-12-07 11:34:47,945 | INFO | epoch 2 | step 300/480 | train loss 0.3649
+2026-12-07 11:35:12,775 | INFO | epoch 2 | step 400/480 | train loss 0.3593
+2026-12-07 11:35:32,400 | INFO | epoch 2 | step 480/480 | train loss 0.3514
+2026-12-07 11:35:39,420 | INFO | EPOCH 2 | {'epoch': 2, 'train_loss': 0.3514, 'val_loss': 0.4598, 'val_accuracy': 0.8747, 'val_f1_macro': 0.8678, 'seconds': 125.4}
+2026-12-07 11:35:40,004 | INFO | new best model (val macro-F1 0.8678) -> best_model.pt
+2026-12-07 11:36:04,744 | INFO | epoch 3 | step 100/480 | train loss 0.2343
+2026-12-07 11:36:29,816 | INFO | epoch 3 | step 200/480 | train loss 0.2263
+2026-12-07 11:36:55,073 | INFO | epoch 3 | step 300/480 | train loss 0.2188
+2026-12-07 11:37:20,248 | INFO | epoch 3 | step 400/480 | train loss 0.2140
+2026-12-07 11:37:40,273 | INFO | epoch 3 | step 480/480 | train loss 0.2091
+2026-12-07 11:37:47,471 | INFO | EPOCH 3 | {'epoch': 3, 'train_loss': 0.2091, 'val_loss': 0.4059, 'val_accuracy': 0.8807, 'val_f1_macro': 0.8711, 'seconds': 127.5}
+2026-12-07 11:37:48,054 | INFO | new best model (val macro-F1 0.8711) -> best_model.pt
+2026-12-07 11:38:13,226 | INFO | epoch 4 | step 100/480 | train loss 0.1274
+2026-12-07 11:38:38,650 | INFO | epoch 4 | step 200/480 | train loss 0.1329
+2026-12-07 11:39:03,700 | INFO | epoch 4 | step 300/480 | train loss 0.1326
+2026-12-07 11:39:28,835 | INFO | epoch 4 | step 400/480 | train loss 0.1299
+2026-12-07 11:39:48,979 | INFO | epoch 4 | step 480/480 | train loss 0.1258
+2026-12-07 11:39:56,295 | INFO | EPOCH 4 | {'epoch': 4, 'train_loss': 0.1258, 'val_loss': 0.3981, 'val_accuracy': 0.8947, 'val_f1_macro': 0.8879, 'seconds': 128.2}
+2026-12-07 11:39:56,905 | INFO | new best model (val macro-F1 0.8879) -> best_model.pt
+2026-12-07 11:39:56,906 | INFO | training finished in 505s | best val macro-F1 0.8879

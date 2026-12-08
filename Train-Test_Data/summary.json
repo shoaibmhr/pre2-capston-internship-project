@@ -1,0 +1,438 @@
+{
+  "created_at": "2026-12-07T09:04:05+00:00",
+  "config": {
+    "seed": 42,
+    "input_csv": "Cluster_Data/cluster_data.csv",
+    "out_dir": "Train-Test_Data",
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "label_column": "cluster_label",
+    "usable_column": "label_usable",
+    "cluster_column": "cluster_id",
+    "unassigned_cluster": "-1",
+    "drop_title_patterns": [
+      "removed: article"
+    ],
+    "min_summary_chars": 20,
+    "min_class_size": 300
+  },
+  "input": {
+    "file": "Cluster_Data/cluster_data.csv",
+    "md5": "5f96d428c37201fcaf51cf32f552545f"
+  },
+  "funnel": [
+    {
+      "step": "records in cluster_data.csv",
+      "records": 25089
+    },
+    {
+      "step": "after removing unassigned articles (cluster -1)",
+      "records": 22580
+    },
+    {
+      "step": "after removing clusters marked unusable in the label review",
+      "records": 21914
+    },
+    {
+      "step": "after removing empty / too short / placeholder articles",
+      "records": 21914
+    },
+    {
+      "step": "after removing classes smaller than 300",
+      "records": 21914
+    }
+  ],
+  "excluded": {
+    "unusable_clusters_removed_after_review": {
+      "Public Health Concerns": 666
+    },
+    "small_classes_removed": {},
+    "unassigned_articles_not_used": 2509
+  },
+  "classes": {
+    "count": 17,
+    "label_to_id": {
+      "Attacks and Violent Incidents": 0,
+      "Celebrity Entertainment": 1,
+      "Criminal Arrests": 2,
+      "International Sports": 3,
+      "Israel-Gaza Conflict": 4,
+      "Pakistan Civic Affairs": 5,
+      "Pakistan Cricket": 6,
+      "Pakistan Economic Policy": 7,
+      "Pakistan Education Initiatives": 8,
+      "Pakistan Financial Markets": 9,
+      "Pakistan Floods and Weather": 10,
+      "Pakistan Foreign Policy": 11,
+      "Pakistan Politics and Judiciary": 12,
+      "Saudi Arabia Affairs": 13,
+      "Technology and AI": 14,
+      "US Iran Tensions": 15,
+      "Western Politics and Policy": 16
+    },
+    "imbalance_ratio_largest_to_smallest": 5.0
+  },
+  "splits": {
+    "train": {
+      "rows": 15339,
+      "md5": "3391e4d463ca4c2df344cc9abac5423c",
+      "ratio": 0.7
+    },
+    "val": {
+      "rows": 3287,
+      "md5": "6540045d29e3c69cbe0c015ae6aca371",
+      "ratio": 0.15
+    },
+    "test": {
+      "rows": 3288,
+      "md5": "611a90f8c8c7ad88e47e06fd317f0916",
+      "ratio": 0.15
+    }
+  },
+  "class_distribution": {
+    "all": {
+      "Celebrity Entertainment": {
+        "count": 2335,
+        "share": 0.1066
+      },
+      "Pakistan Politics and Judiciary": {
+        "count": 1682,
+        "share": 0.0768
+      },
+      "Pakistan Economic Policy": {
+        "count": 1663,
+        "share": 0.0759
+      },
+      "Pakistan Civic Affairs": {
+        "count": 1637,
+        "share": 0.0747
+      },
+      "Attacks and Violent Incidents": {
+        "count": 1615,
+        "share": 0.0737
+      },
+      "Pakistan Foreign Policy": {
+        "count": 1583,
+        "share": 0.0722
+      },
+      "Criminal Arrests": {
+        "count": 1556,
+        "share": 0.071
+      },
+      "US Iran Tensions": {
+        "count": 1398,
+        "share": 0.0638
+      },
+      "Saudi Arabia Affairs": {
+        "count": 1391,
+        "share": 0.0635
+      },
+      "Israel-Gaza Conflict": {
+        "count": 1297,
+        "share": 0.0592
+      },
+      "International Sports": {
+        "count": 1179,
+        "share": 0.0538
+      },
+      "Pakistan Cricket": {
+        "count": 993,
+        "share": 0.0453
+      },
+      "Pakistan Floods and Weather": {
+        "count": 952,
+        "share": 0.0434
+      },
+      "Pakistan Financial Markets": {
+        "count": 888,
+        "share": 0.0405
+      },
+      "Pakistan Education Initiatives": {
+        "count": 661,
+        "share": 0.0302
+      },
+      "Western Politics and Policy": {
+        "count": 617,
+        "share": 0.0282
+      },
+      "Technology and AI": {
+        "count": 467,
+        "share": 0.0213
+      }
+    },
+    "train": {
+      "Celebrity Entertainment": {
+        "count": 1634,
+        "share": 0.1065
+      },
+      "Pakistan Politics and Judiciary": {
+        "count": 1177,
+        "share": 0.0767
+      },
+      "Pakistan Economic Policy": {
+        "count": 1164,
+        "share": 0.0759
+      },
+      "Pakistan Civic Affairs": {
+        "count": 1146,
+        "share": 0.0747
+      },
+      "Attacks and Violent Incidents": {
+        "count": 1130,
+        "share": 0.0737
+      },
+      "Pakistan Foreign Policy": {
+        "count": 1108,
+        "share": 0.0722
+      },
+      "Criminal Arrests": {
+        "count": 1089,
+        "share": 0.071
+      },
+      "US Iran Tensions": {
+        "count": 979,
+        "share": 0.0638
+      },
+      "Saudi Arabia Affairs": {
+        "count": 974,
+        "share": 0.0635
+      },
+      "Israel-Gaza Conflict": {
+        "count": 908,
+        "share": 0.0592
+      },
+      "International Sports": {
+        "count": 825,
+        "share": 0.0538
+      },
+      "Pakistan Cricket": {
+        "count": 695,
+        "share": 0.0453
+      },
+      "Pakistan Floods and Weather": {
+        "count": 666,
+        "share": 0.0434
+      },
+      "Pakistan Financial Markets": {
+        "count": 622,
+        "share": 0.0406
+      },
+      "Pakistan Education Initiatives": {
+        "count": 463,
+        "share": 0.0302
+      },
+      "Western Politics and Policy": {
+        "count": 432,
+        "share": 0.0282
+      },
+      "Technology and AI": {
+        "count": 327,
+        "share": 0.0213
+      }
+    },
+    "val": {
+      "Celebrity Entertainment": {
+        "count": 350,
+        "share": 0.1065
+      },
+      "Pakistan Politics and Judiciary": {
+        "count": 252,
+        "share": 0.0767
+      },
+      "Pakistan Economic Policy": {
+        "count": 249,
+        "share": 0.0758
+      },
+      "Pakistan Civic Affairs": {
+        "count": 245,
+        "share": 0.0745
+      },
+      "Attacks and Violent Incidents": {
+        "count": 242,
+        "share": 0.0736
+      },
+      "Pakistan Foreign Policy": {
+        "count": 237,
+        "share": 0.0721
+      },
+      "Criminal Arrests": {
+        "count": 234,
+        "share": 0.0712
+      },
+      "US Iran Tensions": {
+        "count": 210,
+        "share": 0.0639
+      },
+      "Saudi Arabia Affairs": {
+        "count": 209,
+        "share": 0.0636
+      },
+      "Israel-Gaza Conflict": {
+        "count": 195,
+        "share": 0.0593
+      },
+      "International Sports": {
+        "count": 177,
+        "share": 0.0538
+      },
+      "Pakistan Cricket": {
+        "count": 149,
+        "share": 0.0453
+      },
+      "Pakistan Floods and Weather": {
+        "count": 143,
+        "share": 0.0435
+      },
+      "Pakistan Financial Markets": {
+        "count": 133,
+        "share": 0.0405
+      },
+      "Pakistan Education Initiatives": {
+        "count": 99,
+        "share": 0.0301
+      },
+      "Western Politics and Policy": {
+        "count": 93,
+        "share": 0.0283
+      },
+      "Technology and AI": {
+        "count": 70,
+        "share": 0.0213
+      }
+    },
+    "test": {
+      "Celebrity Entertainment": {
+        "count": 351,
+        "share": 0.1068
+      },
+      "Pakistan Politics and Judiciary": {
+        "count": 253,
+        "share": 0.0769
+      },
+      "Pakistan Economic Policy": {
+        "count": 250,
+        "share": 0.076
+      },
+      "Pakistan Civic Affairs": {
+        "count": 246,
+        "share": 0.0748
+      },
+      "Attacks and Violent Incidents": {
+        "count": 243,
+        "share": 0.0739
+      },
+      "Pakistan Foreign Policy": {
+        "count": 238,
+        "share": 0.0724
+      },
+      "Criminal Arrests": {
+        "count": 233,
+        "share": 0.0709
+      },
+      "US Iran Tensions": {
+        "count": 209,
+        "share": 0.0636
+      },
+      "Saudi Arabia Affairs": {
+        "count": 208,
+        "share": 0.0633
+      },
+      "Israel-Gaza Conflict": {
+        "count": 194,
+        "share": 0.059
+      },
+      "International Sports": {
+        "count": 177,
+        "share": 0.0538
+      },
+      "Pakistan Cricket": {
+        "count": 149,
+        "share": 0.0453
+      },
+      "Pakistan Floods and Weather": {
+        "count": 143,
+        "share": 0.0435
+      },
+      "Pakistan Financial Markets": {
+        "count": 133,
+        "share": 0.0405
+      },
+      "Pakistan Education Initiatives": {
+        "count": 99,
+        "share": 0.0301
+      },
+      "Western Politics and Policy": {
+        "count": 92,
+        "share": 0.028
+      },
+      "Technology and AI": {
+        "count": 70,
+        "share": 0.0213
+      }
+    }
+  },
+  "source_distribution": {
+    "train": {
+      "Express Tribune": 4898,
+      "The Nation": 4858,
+      "Arab News Pakistan": 4740,
+      "Guardian": 322,
+      "Dawn": 207,
+      "BBC": 189,
+      "Business Recorder": 110,
+      "ProPakistani": 9,
+      "CS Monitor": 6
+    },
+    "val": {
+      "The Nation": 1101,
+      "Express Tribune": 1046,
+      "Arab News Pakistan": 954,
+      "Guardian": 70,
+      "BBC": 57,
+      "Dawn": 34,
+      "Business Recorder": 24,
+      "ProPakistani": 1
+    },
+    "test": {
+      "The Nation": 1056,
+      "Express Tribune": 1030,
+      "Arab News Pakistan": 1024,
+      "Guardian": 68,
+      "BBC": 56,
+      "Dawn": 34,
+      "Business Recorder": 18,
+      "ProPakistani": 1,
+      "CS Monitor": 1
+    }
+  },
+  "class_weights_train": {
+    "method": "n_samples / (n_classes * n_class_samples), computed on the training set only",
+    "weights": {
+      "Attacks and Violent Incidents": 0.7985,
+      "Celebrity Entertainment": 0.5522,
+      "Criminal Arrests": 0.8286,
+      "International Sports": 1.0937,
+      "Israel-Gaza Conflict": 0.9937,
+      "Pakistan Civic Affairs": 0.7873,
+      "Pakistan Cricket": 1.2983,
+      "Pakistan Economic Policy": 0.7752,
+      "Pakistan Education Initiatives": 1.9488,
+      "Pakistan Financial Markets": 1.4506,
+      "Pakistan Floods and Weather": 1.3548,
+      "Pakistan Foreign Policy": 0.8143,
+      "Pakistan Politics and Judiciary": 0.7666,
+      "Saudi Arabia Affairs": 0.9264,
+      "Technology and AI": 2.7593,
+      "US Iran Tensions": 0.9216,
+      "Western Politics and Policy": 2.0886
+    }
+  },
+  "method": "stratified by label, two-step sklearn train_test_split with fixed seed; article_id is unique and the three files do not overlap (checked)",
+  "caveats": [
+    "labels come from clustering of the same text representations that feed the classifier, so test accuracy shows how well the model reproduces the cluster definitions; it is not agreement with independent human categories",
+    "near-duplicate articles about the same event can fall in different splits"
+  ]
+}

@@ -1,0 +1,2138 @@
+
+===== requirements.txt =====
+requests
+beautifulsoup4
+lxml
+feedparser
+selenium
+webdriver-manager
+trafilatura
+pandas
+numpy
+scikit-learn
+sentence-transformers
+umap-learn
+hdbscan
+torch
+transformers
+matplotlib
+seaborn
+python-dotenv
+tqdm
+tenacity
+openai
+
+===== Scraping/config.json =====
+{
+  "seed": 42,
+  "paths": {
+    "output_csv": "Scraper_Data/scrapped_data.csv",
+    "summary_json": "Scraper_Data/summary.json",
+    "log_file": "logs/scraping.log",
+    "state_db": "logs/scrape_state.db",
+    "candidates": "logs/candidates.jsonl"
+  },
+  "fields": [
+    "title",
+    "source",
+    "origin",
+    "content",
+    "time",
+    "author",
+    "description"
+  ],
+  "request": {
+    "timeout_seconds": 20,
+    "max_retries": 3,
+    "backoff_seconds": 2,
+    "user_agent": "NewsPipelineStudentProject/1.0 (academic project; contact: shoaibmhr895@gmail.com)",
+    "respect_robots_txt": true,
+    "delay_between_requests_seconds": 1.0,
+    "domain_delay_seconds": {
+      "tribune.com.pk": 0.6,
+      "arabnews.pk": 0.6,
+      "nation.com.pk": 0.6
+    }
+  },
+  "rss_feeds": [
+    {
+      "publisher": "Dawn",
+      "name": "Home",
+      "url": "https://www.dawn.com/feeds/home"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Pakistan",
+      "url": "https://www.dawn.com/feeds/pakistan/"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Business",
+      "url": "https://www.dawn.com/feeds/business"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "World",
+      "url": "https://www.dawn.com/feeds/world/"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Magazines",
+      "url": "https://www.dawn.com/feeds/magazines/"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Newspaper Column",
+      "url": "https://www.dawn.com/feeds/newspaper/column"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Newspaper Editorial",
+      "url": "https://www.dawn.com/feeds/newspaper/editorial"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Newspaper Sport",
+      "url": "https://www.dawn.com/feeds/newspaper/sport"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Newspaper Lahore",
+      "url": "https://www.dawn.com/feeds/newspaper/lahore"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Home",
+      "url": "https://tribune.com.pk/feed/home"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Pakistan",
+      "url": "https://tribune.com.pk/feed/pakistan"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "News",
+      "url": "https://tribune.com.pk/feed/news"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Latest",
+      "url": "https://tribune.com.pk/category/latest/feed/"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Opinion",
+      "url": "https://tribune.com.pk/feed/opinion"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Politics",
+      "url": "https://tribune.com.pk/feed/politics"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Style",
+      "url": "https://tribune.com.pk/feed/style"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Jammu Kashmir",
+      "url": "https://tribune.com.pk/feed/pakistan/jammu-kashmir"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Top Stories",
+      "url": "https://feeds.bbci.co.uk/news/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "UK",
+      "url": "https://feeds.bbci.co.uk/news/uk/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Health",
+      "url": "https://feeds.bbci.co.uk/news/health/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Entertainment and Arts",
+      "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Education",
+      "url": "https://feeds.bbci.co.uk/news/education/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "UK Politics",
+      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Asia",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Middle East",
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Africa",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Europe",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "US and Canada",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Latin America",
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Sport Formula 1",
+      "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "International",
+      "url": "https://www.theguardian.com/international/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "World",
+      "url": "https://www.theguardian.com/world/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Europe",
+      "url": "https://www.theguardian.com/world/europe-news/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Americas",
+      "url": "https://www.theguardian.com/world/americas/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Asia",
+      "url": "https://www.theguardian.com/world/asia/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Middle East",
+      "url": "https://www.theguardian.com/world/middleeast/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Africa",
+      "url": "https://www.theguardian.com/world/africa/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Global Development",
+      "url": "https://www.theguardian.com/global-development/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "US Politics",
+      "url": "https://www.theguardian.com/us-news/us-politics/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Australia",
+      "url": "https://www.theguardian.com/australia-news/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Sport UK",
+      "url": "https://www.theguardian.com/uk/sport/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Cricket",
+      "url": "https://www.theguardian.com/sport/cricket/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Education",
+      "url": "https://www.theguardian.com/education/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Society",
+      "url": "https://www.theguardian.com/society/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Law",
+      "url": "https://www.theguardian.com/law/rss"
+    },
+    {
+      "publisher": 
+...[cut, 9722 chars total]
+
+===== Data_Clean/config.json =====
+{
+  "seed": 42,
+  "paths": {
+    "input_csv": "Scraper_Data/scrapped_data.csv",
+    "output_csv": "Clean_Data/clean_data.csv",
+    "removed_csv": "Clean_Data/removed_records.csv",
+    "review_csv": "Clean_Data/review_records.csv",
+    "summary_json": "Clean_Data/summary.json",
+    "log_file": "logs/cleaning.log"
+  },
+  "validation": {
+    "min_title_chars": 4,
+    "min_title_letters": 3,
+    "min_content_chars": 300,
+    "review_min_content_chars": 150,
+    "max_content_chars": 100000,
+    "min_alpha_ratio": 0.55,
+    "max_replacement_chars": 3,
+    "required_fields": [
+      "title",
+      "origin",
+      "content"
+    ],
+    "source_domains": {
+      "Dawn": [
+        "dawn.com"
+      ],
+      "Express Tribune": [
+        "tribune.com.pk"
+      ],
+      "The Nation": [
+        "nation.com.pk"
+      ],
+      "Arab News Pakistan": [
+        "arabnews.pk"
+      ],
+      "Business Recorder": [
+        "brecorder.com"
+      ],
+      "ProPakistani": [
+        "propakistani.pk"
+      ],
+      "BBC": [
+        "bbc.co.uk",
+        "bbc.com"
+      ],
+      "Guardian": [
+        "theguardian.com"
+      ],
+      "CS Monitor": [
+        "csmonitor.com"
+      ]
+    }
+  },
+  "boilerplate": {
+    "nav_signatures": [
+      "Arab News PK\nEditions"
+    ],
+    "tag_page_title_max_chars": 25,
+    "max_line_chars_for_frequency": 150,
+    "repeated_line_min_docs": 100,
+    "repeated_line_min_share": 0.003,
+    "line_patterns": [
+      "^(advertisement|advertise with us|sponsored( content)?)$",
+      "^(follow|join)\\b.{0,80}\\b(twitter|facebook|instagram|whatsapp|youtube|telegram)\\b.{0,60}$",
+      "^(also read|read more|read also|related( stories| articles| posts)?|more from|recommended)\\s*[:\\-].{0,140}$",
+      "^(click|tap) here\\b.{0,100}$",
+      "^(copyright|\\u00a9).{0,100}$",
+      "^all rights reserved\\.?.{0,60}$",
+      "^(share|tweet|print|email|whatsapp|facebook|twitter|linkedin|pinterest|copy link)( this)?( article| story| page)?$",
+      "^(subscribe|sign up|download our app)\\b.{0,100}$",
+      "^published in dawn\\b.{0,60}$",
+      "^comments(?: \\(\\d+\\))?$",
+      "^all facts and information\\b.{0,80}$",
+      "^get in touch$",
+      "^highlights$"
+    ]
+  },
+  "titles": {
+    "suffix_publishers": [
+      "Dawn",
+      "The Express Tribune",
+      "Express Tribune",
+      "Arab News PK",
+      "Arab News",
+      "The Nation",
+      "Business Recorder",
+      "ProPakistani",
+      "BBC News",
+      "The Guardian",
+      "The Christian Science Monitor"
+    ]
+  },
+  "dedup": {
+    "lead_chars": 400,
+    "min_lead_chars": 200,
+    "title_min_chars": 25
+  },
+  "date": {
+    "window_start": "2024-12-01",
+    "output_format": "%Y-%m-%d"
+  },
+  "fill": {
+    "author": "Unknown"
+  },
+  "listing_pages": {
+    "url_contains": [
+      "/tag/"
+    ],
+    "byline_regex": "^By .{1,60} · \\d{1,2} \\w+ \\d{4}$",
+    "min_byline_lines": 5
+  }
+}
+
+===== Preprocessing/config.json =====
+{
+  "seed": 42,
+  "paths": {
+    "input_csv": "Processed_Data/processed_data.csv",
+    "backup_before_features": "Processed_Data/processed_data_before_features.csv",
+    "features_dir": "Processed_Data/features",
+    "summary_json": "Preprocessing/summary.json",
+    "log_file": "logs/preprocessing.log"
+  },
+  "summarization": {
+    "note": "run once in the Kaggle notebook news_summarization_kaggle_final.ipynb, post-processed by finalize_summaries.py",
+    "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "serving": "vLLM (OpenAI-compatible endpoint) on Kaggle GPU T4 x2",
+    "prompt_version": "v2",
+    "max_sentences": 5,
+    "max_content_chars_sent_to_model": 4000,
+    "subset_caps": {
+      "The Nation": 8000,
+      "Express Tribune": 8000,
+      "Arab News Pakistan": 8000
+    }
+  },
+  "features": {
+    "variants": [
+      "title",
+      "summary",
+      "title_summary"
+    ],
+    "final_candidates": [
+      "title",
+      "summary",
+      "title_summary"
+    ],
+    "preferred_variant": "title_summary",
+    "switch_margin": 0.02,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "max_seq_length": 128,
+    "batch_size": 128,
+    "normalize_embeddings": true,
+    "reuse_cached_embeddings": true,
+    "tfidf": {
+      "max_features": 50000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "max_df": 0.5,
+      "sublinear_tf": true,
+      "stop_words": "english",
+      "svd_components": 100
+    },
+    "experiment": {
+      "k_values": [
+        10,
+        15,
+        20
+      ],
+      "n_init": 3,
+      "silhouette_sample": 5000,
+      "stability_seeds": [
+        42,
+        43
+      ]
+    },
+    "reduction": {
+      "pca_components": 50,
+      "umap": {
+        "enabled": true,
+        "n_components": 15,
+        "n_neighbors": 30,
+        "min_dist": 0.0,
+        "metric": "cosine"
+      }
+    },
+    "inspection": {
+      "k": 15,
+      "titles_per_cluster": 8
+    }
+  },
+  "split": {
+    "seed": 42,
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "min_class_size": 300,
+    "min_summary_chars": 20
+  }
+}
+
+===== Clustering/config.json =====
+{
+  "seed": 42,
+  "paths": {
+    "data": "Processed_Data/processed_data.csv",
+    "emb_full": "Processed_Data/features/embeddings_final.npy",
+    "emb_pca": "Processed_Data/features/embeddings_final_pca50.npy",
+    "emb_umap": "Processed_Data/features/embeddings_final_umap15.npy",
+    "out_dir": "Cluster_Data",
+    "log_file": "logs/clustering.log"
+  },
+  "kmeans": {
+    "k_values": [
+      10,
+      15,
+      20,
+      25
+    ],
+    "n_init": 10,
+    "final_k": 15
+  },
+  "hdbscan": {
+    "min_cluster_size": [
+      50,
+      100,
+      200
+    ],
+    "min_samples": 10
+  },
+  "unassigned_quantile": 0.1,
+  "evaluation": {
+    "silhouette_sample": 10000
+  },
+  "samples": {
+    "per_cluster": 12,
+    "top_terms": 12
+  },
+  "refinement": {
+    "split_clusters": {
+      "8": 3,
+      "9": 3
+    },
+    "n_init": 10
+  },
+  "labeling": {
+    "cluster_column": "cluster_id",
+    "sampling": {
+      "central_primary": 10,
+      "random_primary": 10,
+      "central_stability": 5,
+      "random_stability": 15,
+      "summary_chars": 350,
+      "seed": 42
+    },
+    "llm": {
+      "temperature": 0.2,
+      "reasoning_effort": "medium",
+      "max_tokens": 2500,
+      "min_seconds_between_calls": 2.5
+    },
+    "label_rules": {
+      "max_words": 6,
+      "stability_min_jaccard": 0.34,
+      "similar_label_jaccard": 0.67
+    }
+  }
+}
+
+===== Model/config.json =====
+{
+  "seed": 42,
+  "paths": {"data_dir": "Train-Test_Data", "out_dir": "Model_Result"},
+  "model": {"name": "distilroberta-base", "max_length": 192},
+  "train": {
+    "epochs": 4,
+    "batch_size": 32,
+    "eval_batch_size": 128,
+    "learning_rate": 2e-5,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "use_class_weights": true,
+    "early_stopping_patience": 2,
+    "fp16": true,
+    "num_workers": 2,
+    "save_fp16_weights": true
+  },
+  "test": {"top_confusions": 10, "max_misclassified_saved": 1000}
+}
+
+
+===== Scraper_Data/summary.json =====
+{
+  "run": {
+    "status": "finished",
+    "started_at": "2026-12-06T03:24:04+00:00",
+    "updated_at": "2026-12-06T04:41:25+00:00",
+    "pages_attempted_this_run": 6563,
+    "blocked_domains": [],
+    "selenium_pages_used": 0,
+    "discovery": {
+      "candidates_total": 249178,
+      "candidates_per_publisher": {
+        "Dawn": 209,
+        "Express Tribune": 50189,
+        "BBC": 446,
+        "Guardian": 623,
+        "Business Recorder": 100,
+        "The Nation": 34432,
+        "ProPakistani": 10,
+        "Arab News Pakistan": 163159,
+        "CS Monitor": 10
+      },
+      "candidates_per_method": {
+        "rss": 1531,
+        "sitemap": 247647
+      }
+    }
+  },
+  "articles_collected": 71038,
+  "pages_attempted_total": 84536,
+  "success_rate": 0.8403,
+  "articles_per_publisher": {
+    "Express Tribune": 28800,
+    "The Nation": 20401,
+    "Arab News Pakistan": 20205,
+    "Guardian": 656,
+    "BBC": 448,
+    "Dawn": 334,
+    "Business Recorder": 172,
+    "ProPakistani": 12,
+    "CS Monitor": 10
+  },
+  "publisher_share": {
+    "Express Tribune": 0.4054,
+    "The Nation": 0.2872,
+    "Arab News Pakistan": 0.2844,
+    "Guardian": 0.0092,
+    "BBC": 0.0063,
+    "Dawn": 0.0047,
+    "Business Recorder": 0.0024,
+    "ProPakistani": 0.0002,
+    "CS Monitor": 0.0001
+  },
+  "articles_per_month": {
+    "2024-12": 3652,
+    "2025-01": 3117,
+    "2025-02": 2616,
+    "2025-03": 3031,
+    "2025-04": 2880,
+    "2025-05": 2816,
+    "2025-06": 2624,
+    "2025-07": 2778,
+    "2025-08": 3232,
+    "2025-09": 2819,
+    "2025-10": 2901,
+    "2025-11": 2413,
+    "2025-12": 3002,
+    "2026-01": 2604,
+    "2026-02": 2867,
+    "2026-03": 2848,
+    "2026-04": 3022,
+    "2026-05": 3021,
+    "2026-06": 3197,
+    "2026-07": 2444,
+    "2026-08": 1929,
+    "2026-09": 1974,
+    "2026-10": 2904,
+    "2026-11": 3049,
+    "2026-12": 3298
+  },
+  "articles_per_discovery_method": {
+    "rss": 1282,
+    "sitemap": 69756
+  },
+  "missing_fields_among_collected": {
+    "title": 0,
+    "author": 2729,
+    "time": 0,
+    "description": 19763
+  },
+  "non_ok_outcomes": [
+    {
+      "status": "skipped",
+      "reason": "out_of_window",
+      "count": 8811
+    },
+    {
+      "status": "skipped",
+      "reason": "month_cap",
+      "count": 4608
+    },
+    {
+      "status": "failed",
+      "reason": "not_found",
+      "count": 76
+    },
+    {
+      "status": "failed",
+      "reason": "http_504",
+      "count": 1
+    },
+    {
+      "status": "failed",
+      "reason": "not_html",
+      "count": 1
+    },
+    {
+      "status": "failed",
+      "reason": "timeout",
+      "count": 1
+    }
+  ],
+  "avg_content_chars": 2471.9,
+  "configuration": {
+    "target_articles": 72000,
+    "window_start": "2024-12-01",
+    "window_end": "today",
+    "default_max_share": 0.35,
+    "max_share_per_publisher": {
+      "Express Tribune": 0.4,
+      "Arab News Pakistan": 0.28,
+      "The Nation": 0.28
+    },
+    "per_publisher_month_cap": 1500,
+    "workers_per_domain": 2,
+    "respect_robots_txt": true,
+    "rss_feeds": 56,
+    "sitemap_sources": 6
+  }
+}
+
+===== Clean_Data/summary.json =====
+{
+  "run": {
+    "started_at": "2026-12-06T05:19:50+00:00",
+    "seconds": 131.4
+  },
+  "records_received": 71038,
+  "valid_records_remaining": 64848,
+  "records_in_review": 218,
+  "records_removed": 5972,
+  "row_reconciliation": {
+    "received": 71038,
+    "clean": 64848,
+    "review": 218,
+    "removed": 5972,
+    "balanced": true
+  },
+  "removal_rate": 0.0841,
+  "meets_50k_minimum": true,
+  "removed_by_reason": {
+    "listing_or_tag_page": 5737,
+    "duplicate_exact_content": 190,
+    "duplicate_lead_text": 31,
+    "corrupted_low_alpha_ratio": 6,
+    "invalid_title": 5,
+    "content_too_short": 3
+  },
+  "review_by_reason": {
+    "content_short_borderline": 117,
+    "duplicate_same_source_title": 101
+  },
+  "duplicates_identified": {
+    "exact_content": 190,
+    "same_opening_text": 31,
+    "same_source_title": 101,
+    "total": 322
+  },
+  "records_with_missing_fields_in_raw": {
+    "any_field": 21240,
+    "per_field": {
+      "title": 0,
+      "source": 0,
+      "origin": 0,
+      "content": 0,
+      "time": 0,
+      "author": 2729,
+      "description": 19763
+    }
+  },
+  "missing_value_handling": {
+    "author": "filled with 'Unknown'",
+    "description": "left empty",
+    "required_fields": "records removed if missing"
+  },
+  "cleaning_operations_performed": [
+    {
+      "operation": "encoding_mojibake_repaired",
+      "records_affected": 103,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "encoding_mojibake_repaired_locally",
+      "records_affected": 64,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "html_entities_decoded",
+      "records_affected": 1,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "html_tags_removed",
+      "records_affected": 2,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "invisible_chars_removed",
+      "records_affected": 1810,
+      "note": "counted per text field occurrence"
+    },
+    {
+      "operation": "removed_missing_title",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_missing_origin",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_missing_content",
+      "records_affected": 0
+    },
+    {
+      "operation": "urls_percent_encoded",
+      "records_affected": 49,
+      "note": "spaces/non-ASCII characters in URL encoded"
+    },
+    {
+      "operation": "date_unparseable_set_to_empty",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_date_out_of_range",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_listing_or_tag_page",
+      "records_affected": 5737,
+      "note": "tag/topic URLs and pages made mostly of 'By <author> . <date>' headline lines"
+    },
+    {
+      "operation": "boilerplate_lines_removed_by_frequency",
+      "records_affected": 89452,
+      "note": "short lines repeated across many articles of one source"
+    },
+    {
+      "operation": "boilerplate_lines_removed_by_pattern",
+      "records_affected": 3669,
+      "note": "ads, share buttons, read-more, copyright lines"
+    },
+    {
+      "operation": "records_with_boilerplate_removed",
+      "records_affected": 29595
+    },
+    {
+      "operation": "leading_title_line_removed",
+      "records_affected": 26270,
+      "note": "first line of content only repeated the headline"
+    },
+    {
+      "operation": "removed_navigation_only_page",
+      "records_affected": 0,
+      "note": "topic/tag pages whose text is site menu and headline lists"
+    },
+    {
+      "operation": "review_content_short_borderline",
+      "records_affected": 117,
+      "note": "kept out of clean data, preserved in review_records.csv"
+    },
+    {
+      "operation": "removed_content_too_short",
+      "records_affected": 3
+    },
+    {
+      "operation": "removed_content_too_long",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_corrupted_low_alpha_ratio",
+      "records_affected": 6
+    },
+    {
+      "operation": "removed_corrupted_encoding",
+      "records_affected": 0
+    },
+    {
+      "operation": "removed_invalid_title",
+      "records_affected": 5
+    },
+    {
+      "operation": "removed_duplicate_exact_content",
+      "records_affected": 190
+    },
+    {
+      "operation": "removed_duplicate_lead_text",
+      "records_affected": 31,
+      "note": "same opening text, e.g. syndicated or wire copies"
+    },
+    {
+      "operation": "review_duplicate_same_source_title",
+      "records_affected": 101,
+      "note": "longest copy kept in clean data; others preserved in review_records.csv"
+    },
+    {
+      "operation": "author_filled_unknown",
+      "records_affected": 1313
+    },
+    {
+      "operation": "description_left_empty",
+      "records_affected": 13974,
+      "note": "not synthesised; pipeline uses title + summary"
+    },
+    {
+      "operation": "date_missing_after_cleaning",
+      "records_affected": 0
+    }
+  ],
+  "by_source": {
+    "Express Tribune": {
+      "received": 28800,
+      "remaining": 28724,
+      "share_of_clean": 0.4429
+    },
+    "The Nation": {
+      "received": 20401,
+      "remaining": 20132,
+      "share_of_clean": 0.3104
+    },
+    "Arab News Pakistan": {
+      "received": 20205,
+      "remaining": 14414,
+      "share_of_clean": 0.2223
+    },
+    "Guardian": {
+      "received": 656,
+      "remaining": 633,
+      "share_of_clean": 0.0098
+    },
+    "BBC": {
+      "received": 448,
+      "remaining": 438,
+      "share_of_clean": 0.0068
+    },
+    "Dawn": {
+      "received": 334,
+      "remaining": 317,
+      "share_of_clean": 0.0049
+    },
+    "Business Recorder": {
+      "received": 172,
+      "remaining": 168,
+      "share_of_clean": 0.0026
+    },
+    "ProPakistani": {
+      "received": 12,
+      "remaining": 12,
+      "share_of_clean": 0.0002
+    },
+    "CS Monitor": {
+      "received": 10,
+      "remaining": 10,
+      "share_of_clean": 0.0002
+    }
+  },
+  "removed_by_source_and_reason": {
+    "Arab News Pakistan": {
+      "listing_or_tag_page": 5737,
+      "content_too_short": 3,
+      "duplicate_exact_content": 3
+    },
+    "BBC": {
+      "duplicate_lead_text": 1
+    },
+    "Business Recorder": {
+      "corrupted_low_alpha_ratio": 3
+    },
+    "Dawn": {
+      "duplicate_exact_content": 14,
+      "duplicate_lead_text": 1
+    },
+    "Express Tribune": {
+      "duplicate_lead_text": 10,
+      "invalid_title": 5,
+      "duplicate_exact_content": 5,
+      "corrupted_low_alpha_ratio": 3
+    },
+    "Guardian": {
+      "duplicate_exact_content": 4
+    },
+    "The Nation": {
+      "duplicate_exact_content": 164,
+      "duplicate_lead_text": 19
+    }
+  },
+  "remaining_by_month": {
+    "2024-12": 3470,
+    "2025-01": 2950,
+    "2025-02": 2455,
+    "2025-03": 2863,
+    "2025-04": 2673,
+    "2025-05": 2633,
+    "2025-06": 2461,
+    "2025-07": 2612,
+    "2025-08": 3016,
+    "2025-09": 2590,
+    "2025-10": 2648,
+    "2025-11": 2177,
+    "2025-12": 2773,
+    "2026-01": 2406,
+    "2026-02": 2675,
+    "2026-03": 2687,
+    "2026-0
+...[cut, 12192 chars total]
+
+===== Preprocessing/summary.json =====
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "quantization": "awq",
+  "serving": "vLLM (local OpenAI-compatible server on Kaggle GPUs)",
+  "prompt_version": "v2",
+  "temperature": 0.2,
+  "max_content_chars_sent_to_model": 4000,
+  "max_sentences": 5,
+  "articles_total": 25089,
+  "articles_summarized": 25089,
+  "articles_without_summary": 0,
+  "complete": true,
+  "articles_with_any_flag": 352,
+  "pass_rate_pct": 98.6,
+  "avg_sentences": 3.89,
+  "total_tokens": 19894435,
+  "flag_counts": {
+    "unsupported_sentence_removed": 114,
+    "copied_from_article": 97,
+    "truncated_to_5_sentences": 66,
+    "entities_not_in_article": 76
+  },
+  "by_source": {
+    "The Nation": 8000,
+    "Express Tribune": 7812,
+    "Arab News Pakistan": 7699,
+    "Guardian": 633,
+    "BBC": 438,
+    "Dawn": 317,
+    "Business Recorder": 168,
+    "ProPakistani": 12,
+    "CS Monitor": 10
+  },
+  "before_postprocessing": {
+    "articles_with_any_flag": 352,
+    "pass_rate_pct": 98.6,
+    "flag_counts": {
+      "unsupported_sentence_removed": 114,
+      "copied_from_article": 97,
+      "too_many_sentences": 66,
+      "entities_not_in_article": 76
+    },
+    "summaries_over_5_sentences": 66
+  },
+  "post_processing": {
+    "rule": "summaries longer than 5 sentences are cut to their first 5 sentences",
+    "truncated_summaries": 66,
+    "untouched_copy": "Processed_Data/processed_data_before_postprocessing.csv"
+  },
+  "subset_selection": {
+    "clean_records_available": 64848,
+    "selected": 25089,
+    "method": "cap of 8000 articles for each of The Nation, Express Tribune and Arab News Pakistan, spread evenly over months (seed 42); all articles of the 6 smaller sources kept",
+    "reason": "time limit of the project; full run of 64,848 articles would take 9-12 hours on the available GPUs"
+  },
+  "provider": {
+    "type": "self-hosted open-weight model served with vLLM (OpenAI-compatible endpoint) on Kaggle GPU T4 x2",
+    "api_key_used": false,
+    "deviation_from_prd": "PRD asks for API access to an open-source LLM from a provider; the model was served locally instead"
+  },
+  "retry_statistics_from_notebook_log": {
+    "pass_A_strict_prompt": {
+      "flagged": 507,
+      "replaced": 345
+    },
+    "pass_B_round_1_feedback": {
+      "flagged": 863,
+      "replaced": 674
+    },
+    "pass_B_round_2_feedback": {
+      "flagged": 191,
+      "replaced": 1
+    },
+    "pass_C_unsupported_sentence_removed": 114
+  },
+  "pilot_200_articles": {
+    "prompt_v1_pass_rate_pct": 91.0,
+    "prompt_v2_pass_rate_pct": 94.5,
+    "pilot_of_final_run_pass_rate_pct": 93.5,
+    "speed_articles_per_second": 1.83
+  },
+  "feature_engineering": {
+    "started_at": "2026-12-06T16:16:05+00:00",
+    "seconds": 2347.1,
+    "records": 25089,
+    "inputs": {
+      "fields": [
+        "title",
+        "summary"
+      ],
+      "source_file": "Processed_Data/processed_data_before_features.csv"
+    },
+    "text_normalisation": "Unicode NFC, whitespace collapsed; no stop-word removal or stemming for embeddings (the transformer needs full sentences); TF-IDF baseline lowercases and removes English stop words",
+    "combined_text_rule": "title (trailing punctuation removed) + '. ' + summary",
+    "tfidf_baseline": {
+      "config": {
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.5,
+        "sublinear_tf": true,
+        "stop_words": "english",
+        "svd_components": 100
+      },
+      "vocabulary_size": 50000,
+      "svd_components": 100,
+      "svd_explained_variance": 0.0826,
+      "by_k": {
+        "10": {
+          "silhouette_cosine": 0.1052,
+          "davies_bouldin": 3.7206,
+          "stability_ari": 0.768,
+          "smallest_cluster_share": 0.0435,
+          "largest_cluster_share": 0.2118
+        },
+        "15": {
+          "silhouette_cosine": 0.1202,
+          "davies_bouldin": 3.4702,
+          "stability_ari": 0.5416,
+          "smallest_cluster_share": 0.0224,
+          "largest_cluster_share": 0.1383
+        },
+        "20": {
+          "silhouette_cosine": 0.1297,
+          "davies_bouldin": 3.1807,
+          "stability_ari": 0.4878,
+          "smallest_cluster_share": 0.0203,
+          "largest_cluster_share": 0.1136
+        }
+      },
+      "mean_silhouette": 0.1184,
+      "mean_davies_bouldin": 3.4572,
+      "mean_stability_ari": 0.5991
+    },
+    "embedding_model": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "max_seq_length": 128,
+      "normalised": true,
+      "dimensions": 384
+    },
+    "variant_comparison": {
+      "title": {
+        "by_k": {
+          "10": {
+            "silhouette_cosine": 0.0521,
+            "davies_bouldin": 4.6042,
+            "stability_ari": 0.7151,
+            "smallest_cluster_share": 0.0535,
+            "largest_cluster_share": 0.1517
+          },
+          "15": {
+            "silhouette_cosine": 0.0425,
+            "davies_bouldin": 4.7895,
+            "stability_ari": 0.6325,
+            "smallest_cluster_share": 0.0369,
+            "largest_cluster_share": 0.1007
+          },
+          "20": {
+            "silhouette_cosine": 0.041,
+            "davies_bouldin": 4.7562,
+            "stability_ari": 0.6665,
+            "smallest_cluster_share": 0.0239,
+            "largest_cluster_share": 0.0774
+          }
+        },
+        "mean_silhouette": 0.0452,
+        "mean_davies_bouldin": 4.7166,
+        "mean_stability_ari": 0.6714
+      },
+      "summary": {
+        "by_k": {
+          "10": {
+            "silhouette_cosine": 0.0551,
+            "davies_bouldin": 4.0548,
+            "stability_ari": 0.7235,
+            "smallest_cluster_share": 0.0632,
+            "largest_cluster_share": 0.1511
+          },
+          "15": {
+            "silhouette_cosine": 0.0503,
+            "davies_bouldin": 4.0154,
+            "stability_ari": 0.6099,
+            "smallest_cluster_share": 0.0367,
+            "largest_cluster_share": 0.1317
+          },
+          "20": {
+            "silhouette_cosine": 0.0506,
+            "davies_bouldin": 4.1478,
+            "stability_ari": 0.7552,
+            "smallest_cluster_share": 0.0321,
+            "largest_cluster_share": 0.0797
+          }
+        },
+        "mean_silhouette": 0.052,
+        "mean_davies_bouldin": 4.0727,
+        "mean_stability_ari": 0.6962
+      },
+      "title_summary": {
+        "by_k": {
+          "10": {
+            "silhouette_cosine": 0.0509,
+            "davies_bouldin": 4.0973,
+            "stability_ari": 0.7763,
+            "smallest_cluster_share": 0.06,
+            "largest_cluster_share": 0.1747
+          },
+          "15": {
+            "silhouette_cosine": 0.048,
+            "davies_bouldin": 4.2528,
+            "stability_ari": 0.748,
+            "smallest_cluster_share": 0.0365,
+            "largest_cluster_share": 0.1091
+          },
+          "20": {
+            "silhouette_cosine": 0.0456,
+            "davies_bouldin": 4.1159,
+            "stability_ari": 0.756,
+            "smallest_cluster_share": 0.021
+...[cut, 11628 chars total]
+
+===== Cluster_Data/summary.json =====
+{
+  "started_at": "2026-12-06T17:09:45+00:00",
+  "seconds": 107.8,
+  "records": 25089,
+  "seed": 42,
+  "inputs": {
+    "kmeans": "PCA-50 of the title+summary sentence embeddings",
+    "hdbscan": "UMAP-15 of the same embeddings",
+    "evaluation_space": "full 384-d embeddings, cosine distance (noise excluded)"
+  },
+  "experiments": {
+    "kmeans": {
+      "10": {
+        "n_clusters": 10,
+        "noise_share": 0.0,
+        "silhouette_cosine": 0.0506,
+        "davies_bouldin": 4.0959,
+        "smallest_cluster_share": 0.0597,
+        "largest_cluster_share": 0.1747
+      },
+      "15": {
+        "n_clusters": 15,
+        "noise_share": 0.0,
+        "silhouette_cosine": 0.0486,
+        "davies_bouldin": 4.2518,
+        "smallest_cluster_share": 0.0382,
+        "largest_cluster_share": 0.1065
+      },
+      "20": {
+        "n_clusters": 20,
+        "noise_share": 0.0,
+        "silhouette_cosine": 0.0474,
+        "davies_bouldin": 4.1861,
+        "smallest_cluster_share": 0.0216,
+        "largest_cluster_share": 0.0812
+      },
+      "25": {
+        "n_clusters": 25,
+        "noise_share": 0.0,
+        "silhouette_cosine": 0.0494,
+        "davies_bouldin": 4.1732,
+        "smallest_cluster_share": 0.0195,
+        "largest_cluster_share": 0.0602
+      }
+    },
+    "hdbscan": {
+      "50": {
+        "n_clusters": 83,
+        "noise_share": 0.3405,
+        "silhouette_cosine": 0.0634,
+        "davies_bouldin": 3.1925,
+        "smallest_cluster_share": 0.003,
+        "largest_cluster_share": 0.1029
+      },
+      "100": {
+        "n_clusters": 4,
+        "noise_share": 0.0,
+        "silhouette_cosine": -0.0119,
+        "davies_bouldin": 3.19,
+        "smallest_cluster_share": 0.0057,
+        "largest_cluster_share": 0.8872
+      },
+      "200": {
+        "n_clusters": 2,
+        "noise_share": 0.0,
+        "silhouette_cosine": 0.0601,
+        "davies_bouldin": 4.2662,
+        "smallest_cluster_share": 0.0992,
+        "largest_cluster_share": 0.9008
+      }
+    }
+  },
+  "final_model": {
+    "algorithm": "KMeans k=15 + hierarchical split of two catch-all clusters",
+    "k": 19,
+    "n_init": 10,
+    "evaluation": {
+      "n_clusters": 19,
+      "noise_share": 0.1,
+      "silhouette_cosine": 0.0626,
+      "davies_bouldin": 4.3688,
+      "smallest_cluster_share": 0.0207,
+      "largest_cluster_share": 0.1034
+    },
+    "why": "full coverage of the articles, interpretable and balanced clusters; the choice of k is based on the k sweep, the cluster size distribution and the manual inspection of sampled titles, not on silhouette alone"
+  },
+  "unassigned_handling": {
+    "rule": "assignment confidence = 1 - d1/d2 (nearest vs second nearest centroid); the lowest 10% are marked cluster_id = -1 and are not used as training data",
+    "threshold": 0.0178,
+    "unassigned_articles": 2509
+  },
+  "density_based_comparison": {
+    "best_min_cluster_size": 50,
+    "note": "HDBSCAN labels are kept in cluster_data.csv (hdbscan_cluster, -1 = noise) for comparison"
+  },
+  "cluster_sizes": {
+    "12": 2335,
+    "1": 1682,
+    "3": 1663,
+    "10": 1615,
+    "4": 1583,
+    "5": 1556,
+    "11": 1398,
+    "2": 1391,
+    "0": 1297,
+    "7": 1179,
+    "6": 993,
+    "14": 952,
+    "16": 937,
+    "13": 888,
+    "15": 700,
+    "9": 666,
+    "8": 661,
+    "18": 617,
+    "17": 467
+  },
+  "sources_by_cluster": {
+    "12": {
+      "Express Tribune": 0.767,
+      "Arab News Pakistan": 0.083,
+      "The Nation": 0.057,
+      "Guardian": 0.054
+    },
+    "1": {
+      "The Nation": 0.51,
+      "Express Tribune": 0.384,
+      "Arab News Pakistan": 0.073,
+      "Dawn": 0.019
+    },
+    "3": {
+      "The Nation": 0.431,
+      "Express Tribune": 0.334,
+      "Arab News Pakistan": 0.21,
+      "Business Recorder": 0.014
+    },
+    "10": {
+      "Arab News Pakistan": 0.353,
+      "The Nation": 0.312,
+      "Express Tribune": 0.275,
+      "Guardian": 0.024
+    },
+    "4": {
+      "The Nation": 0.464,
+      "Express Tribune": 0.268,
+      "Arab News Pakistan": 0.246,
+      "Dawn": 0.014
+    },
+    "5": {
+      "The Nation": 0.385,
+      "Express Tribune": 0.33,
+      "Arab News Pakistan": 0.24,
+      "Guardian": 0.023
+    },
+    "11": {
+      "Arab News Pakistan": 0.579,
+      "Express Tribune": 0.189,
+      "The Nation": 0.18,
+      "Dawn": 0.02
+    },
+    "2": {
+      "Arab News Pakistan": 0.918,
+      "The Nation": 0.044,
+      "Express Tribune": 0.025,
+      "Dawn": 0.007
+    },
+    "0": {
+      "Arab News Pakistan": 0.738,
+      "Express Tribune": 0.132,
+      "The Nation": 0.103,
+      "BBC": 0.012
+    },
+    "7": {
+      "Arab News Pakistan": 0.487,
+      "Express Tribune": 0.297,
+      "The Nation": 0.079,
+      "Guardian": 0.07
+    },
+    "6": {
+      "The Nation": 0.442,
+      "Express Tribune": 0.327,
+      "Arab News Pakistan": 0.208,
+      "Dawn": 0.012
+    },
+    "14": {
+      "The Nation": 0.497,
+      "Express Tribune": 0.301,
+      "Arab News Pakistan": 0.162,
+      "Dawn": 0.017
+    },
+    "16": {
+      "The Nation": 0.755,
+      "Express Tribune": 0.189,
+      "Arab News Pakistan": 0.038,
+      "Dawn": 0.009
+    },
+    "13": {
+      "Express Tribune": 0.348,
+      "The Nation": 0.297,
+      "Arab News Pakistan": 0.288,
+      "Business Recorder": 0.035
+    },
+    "15": {
+      "The Nation": 0.554,
+      "Express Tribune": 0.276,
+      "Arab News Pakistan": 0.136,
+      "Dawn": 0.024
+    },
+    "9": {
+      "Arab News Pakistan": 0.312,
+      "Express Tribune": 0.21,
+      "The Nation": 0.188,
+      "Guardian": 0.137
+    },
+    "8": {
+      "The Nation": 0.7,
+      "Express Tribune": 0.23,
+      "Arab News Pakistan": 0.041,
+      "Dawn": 0.014
+    },
+    "18": {
+      "Arab News Pakistan": 0.379,
+      "Express Tribune": 0.241,
+      "The Nation": 0.178,
+      "Guardian": 0.117
+    },
+    "17": {
+      "Express Tribune": 0.398,
+      "Arab News Pakistan": 0.199,
+      "The Nation": 0.188,
+      "BBC": 0.088
+    }
+  },
+  "caveats": [
+    "silhouette values on sentence embeddings of news text are low because topics overlap; manual inspection is part of the evaluation",
+    "cluster labels are added by label_cluster.py (run it after this step)"
+  ],
+  "refinement": {
+    "refined_at": "2026-12-07T12:38:06+00:00",
+    "seconds": 23.1,
+    "reason": "manual purity check (15 random titles per cluster) found no single topic in two clusters: C8 (local and civic news of Pakistan) and C9 (world news, technology, health and society); the other 13 clusters were coherent",
+    "method": "KMeans inside each of these clusters on the PCA-50 embeddings (split_clusters in config.json); other clusters unchanged",
+    "split": {
+      "8": [
+        {
+          "new_cluster_id": 8,
+          "size": 661
+        },
+        {
+          "new_cluster_id": 15,
+          "size": 700
+        },
+        {
+          "new_cluster_id": 16,
+          "size": 937
+        }
+      ],
+      "9": [
+        {
+          "new_cluster_id": 9,
+          "size": 666
+        },
+        {
+          "new_cluster_id": 17,
+          "size": 467
+        
+...[cut, 59058 chars total]
+
+===== Train-Test_Data/summary.json =====
+{
+  "created_at": "2026-12-07T09:04:05+00:00",
+  "config": {
+    "seed": 42,
+    "input_csv": "Cluster_Data/cluster_data.csv",
+    "out_dir": "Train-Test_Data",
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "label_column": "cluster_label",
+    "usable_column": "label_usable",
+    "cluster_column": "cluster_id",
+    "unassigned_cluster": "-1",
+    "drop_title_patterns": [
+      "removed: article"
+    ],
+    "min_summary_chars": 20,
+    "min_class_size": 300
+  },
+  "input": {
+    "file": "Cluster_Data/cluster_data.csv",
+    "md5": "5f96d428c37201fcaf51cf32f552545f"
+  },
+  "funnel": [
+    {
+      "step": "records in cluster_data.csv",
+      "records": 25089
+    },
+    {
+      "step": "after removing unassigned articles (cluster -1)",
+      "records": 22580
+    },
+    {
+      "step": "after removing clusters marked unusable in the label review",
+      "records": 21914
+    },
+    {
+      "step": "after removing empty / too short / placeholder articles",
+      "records": 21914
+    },
+    {
+      "step": "after removing classes smaller than 300",
+      "records": 21914
+    }
+  ],
+  "excluded": {
+    "unusable_clusters_removed_after_review": {
+      "Public Health Concerns": 666
+    },
+    "small_classes_removed": {},
+    "unassigned_articles_not_used": 2509
+  },
+  "classes": {
+    "count": 17,
+    "label_to_id": {
+      "Attacks and Violent Incidents": 0,
+      "Celebrity Entertainment": 1,
+      "Criminal Arrests": 2,
+      "International Sports": 3,
+      "Israel-Gaza Conflict": 4,
+      "Pakistan Civic Affairs": 5,
+      "Pakistan Cricket": 6,
+      "Pakistan Economic Policy": 7,
+      "Pakistan Education Initiatives": 8,
+      "Pakistan Financial Markets": 9,
+      "Pakistan Floods and Weather": 10,
+      "Pakistan Foreign Policy": 11,
+      "Pakistan Politics and Judiciary": 12,
+      "Saudi Arabia Affairs": 13,
+      "Technology and AI": 14,
+      "US Iran Tensions": 15,
+      "Western Politics and Policy": 16
+    },
+    "imbalance_ratio_largest_to_smallest": 5.0
+  },
+  "splits": {
+    "train": {
+      "rows": 15339,
+      "md5": "3391e4d463ca4c2df344cc9abac5423c",
+      "ratio": 0.7
+    },
+    "val": {
+      "rows": 3287,
+      "md5": "6540045d29e3c69cbe0c015ae6aca371",
+      "ratio": 0.15
+    },
+    "test": {
+      "rows": 3288,
+      "md5": "611a90f8c8c7ad88e47e06fd317f0916",
+      "ratio": 0.15
+    }
+  },
+  "class_distribution": {
+    "all": {
+      "Celebrity Entertainment": {
+        "count": 2335,
+        "share": 0.1066
+      },
+      "Pakistan Politics and Judiciary": {
+        "count": 1682,
+        "share": 0.0768
+      },
+      "Pakistan Economic Policy": {
+        "count": 1663,
+        "share": 0.0759
+      },
+      "Pakistan Civic Affairs": {
+        "count": 1637,
+        "share": 0.0747
+      },
+      "Attacks and Violent Incidents": {
+        "count": 1615,
+        "share": 0.0737
+      },
+      "Pakistan Foreign Policy": {
+        "count": 1583,
+        "share": 0.0722
+      },
+      "Criminal Arrests": {
+        "count": 1556,
+        "share": 0.071
+      },
+      "US Iran Tensions": {
+        "count": 1398,
+        "share": 0.0638
+      },
+      "Saudi Arabia Affairs": {
+        "count": 1391,
+        "share": 0.0635
+      },
+      "Israel-Gaza Conflict": {
+        "count": 1297,
+        "share": 0.0592
+      },
+      "International Sports": {
+        "count": 1179,
+        "share": 0.0538
+      },
+      "Pakistan Cricket": {
+        "count": 993,
+        "share": 0.0453
+      },
+      "Pakistan Floods and Weather": {
+        "count": 952,
+        "share": 0.0434
+      },
+      "Pakistan Financial Markets": {
+        "count": 888,
+        "share": 0.0405
+      },
+      "Pakistan Education Initiatives": {
+        "count": 661,
+        "share": 0.0302
+      },
+      "Western Politics and Policy": {
+        "count": 617,
+        "share": 0.0282
+      },
+      "Technology and AI": {
+        "count": 467,
+        "share": 0.0213
+      }
+    },
+    "train": {
+      "Celebrity Entertainment": {
+        "count": 1634,
+        "share": 0.1065
+      },
+      "Pakistan Politics and Judiciary": {
+        "count": 1177,
+        "share": 0.0767
+      },
+      "Pakistan Economic Policy": {
+        "count": 1164,
+        "share": 0.0759
+      },
+      "Pakistan Civic Affairs": {
+        "count": 1146,
+        "share": 0.0747
+      },
+      "Attacks and Violent Incidents": {
+        "count": 1130,
+        "share": 0.0737
+      },
+      "Pakistan Foreign Policy": {
+        "count": 1108,
+        "share": 0.0722
+      },
+      "Criminal Arrests": {
+        "count": 1089,
+        "share": 0.071
+      },
+      "US Iran Tensions": {
+        "count": 979,
+        "share": 0.0638
+      },
+      "Saudi Arabia Affairs": {
+        "count": 974,
+        "share": 0.0635
+      },
+      "Israel-Gaza Conflict": {
+        "count": 908,
+        "share": 0.0592
+      },
+      "International Sports": {
+        "count": 825,
+        "share": 0.0538
+      },
+      "Pakistan Cricket": {
+        "count": 695,
+        "share": 0.0453
+      },
+      "Pakistan Floods and Weather": {
+        "count": 666,
+        "share": 0.0434
+      },
+      "Pakistan Financial Markets": {
+        "count": 622,
+        "share": 0.0406
+      },
+      "Pakistan Education Initiatives": {
+        "count": 463,
+        "share": 0.0302
+      },
+      "Western Politics and Policy": {
+        "count": 432,
+        "share": 0.0282
+      },
+      "Technology and AI": {
+        "count": 327,
+        "share": 0.0213
+      }
+    },
+    "val": {
+      "Celebrity Entertainment": {
+        "count": 350,
+        "share": 0.1065
+      },
+      "Pakistan Politics and Judiciary": {
+        "count": 252,
+        "share": 0.0767
+      },
+      "Pakistan Economic Policy": {
+        "count": 249,
+        "share": 0.0758
+      },
+      "Pakistan Civic Affairs": {
+        "count": 245,
+        "share": 0.0745
+      },
+      "Attacks and Violent Incidents": {
+        "count": 242,
+        "share": 0.0736
+      },
+      "Pakistan Foreign Policy": {
+        "count": 237,
+        "share": 0.0721
+      },
+      "Criminal Arrests": {
+        "count": 234,
+        "share": 0.0712
+      },
+      "US Iran Tensions": {
+        "count": 210,
+        "share": 0.0639
+      },
+      "Saudi Arabia Affairs": {
+        "count": 209,
+        "share": 0.0636
+      },
+      "Israel-Gaza Conflict": {
+        "count": 195,
+        "share": 0.0593
+      },
+      "International Sports": {
+        "count": 177,
+        "share": 0.0538
+      },
+      "Pakistan Cricket": {
+        "count": 149,
+        "share": 0.0453
+      },
+      "Pakistan Floods and Weather": {
+        "count": 143,
+        "share": 0.0435
+      },
+      "Pakistan Financial Markets": {
+        "count": 133,
+        "share": 0.0405
+      },
+      "Pakistan Education Initiatives": {
+        "count": 99,
+        "share": 0.0301
+      },
+      "Western Politics and Policy": {
+        "count": 93,
+        "share": 0.0283
+      },
+      "Technology and AI
+...[cut, 10681 chars total]
+
+===== Model_Result/train_history.json =====
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.205,
+      "val_loss": 0.4817,
+      "val_accuracy": 0.8567,
+      "val_f1_macro": 0.8476,
+      "seconds": 121.9
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3514,
+      "val_loss": 0.4598,
+      "val_accuracy": 0.8747,
+      "val_f1_macro": 0.8678,
+      "seconds": 125.4
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2091,
+      "val_loss": 0.4059,
+      "val_accuracy": 0.8807,
+      "val_f1_macro": 0.8711,
+      "seconds": 127.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1258,
+      "val_loss": 0.3981,
+      "val_accuracy": 0.8947,
+      "val_f1_macro": 0.8879,
+      "seconds": 128.2
+    }
+  ],
+  "best_val_f1_macro": 0.8879,
+  "epochs_run": 4,
+  "seconds": 505.2,
+  "device": "cuda",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "data_dir": "Train-Test_Data",
+      "out_dir": "Model_Result"
+    },
+    "model": {
+      "name": "roberta-base",
+      "max_length": 192
+    },
+    "train": {
+      "epochs": 4,
+      "batch_size": 32,
+      "eval_batch_size": 128,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "use_class_weights": true,
+      "early_stopping_patience": 2,
+      "fp16": true,
+      "num_workers": 2,
+      "save_fp16_weights": true
+    },
+    "test": {
+      "top_confusions": 10,
+      "max_misclassified_saved": 1000
+    }
+  }
+}
+
+===== Model_Result/test_report.txt =====
+TEST REPORT | split: test (3288 articles) | model: roberta-base | best checkpoint: epoch 4
+
+Overall metrics:
+  accuracy            0.9097
+  precision_macro     0.9018
+  recall_macro        0.9035
+  f1_macro            0.9024
+  precision_weighted  0.9100
+  recall_weighted     0.9097
+  f1_weighted         0.9096
+
+Per-class report:
+                                 precision    recall  f1-score   support
+
+  Attacks and Violent Incidents      0.931     0.942     0.937       243
+        Celebrity Entertainment      0.953     0.923     0.938       351
+               Criminal Arrests      0.931     0.923     0.927       233
+           International Sports      0.954     0.944     0.949       177
+           Israel-Gaza Conflict      0.957     0.912     0.934       194
+         Pakistan Civic Affairs      0.849     0.821     0.835       246
+               Pakistan Cricket      0.900     0.966     0.932       149
+       Pakistan Economic Policy      0.897     0.908     0.903       250
+ Pakistan Education Initiatives      0.820     0.828     0.824        99
+     Pakistan Financial Markets      0.912     0.940     0.926       133
+    Pakistan Floods and Weather      0.921     0.902     0.912       143
+        Pakistan Foreign Policy      0.881     0.937     0.908       238
+Pakistan Politics and Judiciary      0.907     0.881     0.894       253
+           Saudi Arabia Affairs      0.913     0.909     0.911       208
+              Technology and AI      0.870     0.857     0.863        70
+               US Iran Tensions      0.931     0.962     0.946       209
+    Western Politics and Policy      0.804     0.804     0.804        92
+
+                       accuracy                          0.910      3288
+                      macro avg      0.902     0.904     0.902      3288
+                   weighted avg      0.910     0.910     0.910      3288
+
+Most frequent confusions (true -> predicted):
+  Pakistan Civic Affairs -> Pakistan Education Initiatives: 10 (4.1% of the class)
+  Pakistan Politics and Judiciary -> Pakistan Foreign Policy: 10 (4.0% of the class)
+  Pakistan Education Initiatives -> Pakistan Civic Affairs: 9 (9.1% of the class)
+  Pakistan Civic Affairs -> Pakistan Foreign Policy: 8 (3.2% of the class)
+  Pakistan Civic Affairs -> Pakistan Floods and Weather: 6 (2.4% of the class)
+  Pakistan Floods and Weather -> Pakistan Civic Affairs: 6 (4.2% of the class)
+  Pakistan Politics and Judiciary -> Pakistan Civic Affairs: 6 (2.4% of the class)
+  Celebrity Entertainment -> Pakistan Civic Affairs: 5 (1.4% of the class)
+  Criminal Arrests -> Attacks and Violent Incidents: 5 (2.1% of the class)
+  International Sports -> Pakistan Cricket: 5 (2.8% of the class)
+
+Accuracy by publisher (checks that the model does not only learn the source):
+  The Nation            0.897  (n=1056)
+  Express Tribune       0.928  (n=1030)
+  Arab News Pakistan    0.905  (n=1024)
+  Guardian              0.868  (n=68)
+  BBC                   0.929  (n=56)
+  Dawn                  0.941  (n=34)
+  Business Recorder     0.944  (n=18)
+  CS Monitor            1.000  (n=1)
+  ProPakistani          0.000  (n=1)
+
+Mean confidence: correct 0.964 | wrong 0.800
+Most confident mistakes are saved in misclassified.csv for error analysis.
+
+
+===== Experiments/Exp1_distilroberta_4epochs/test_report.txt =====
+(missing)
+
+===== Experiments/Exp2_8epochs/test_report.txt =====
+TEST REPORT | split: test (3288 articles) | model: distilroberta-base | best checkpoint: epoch 7
+
+Overall metrics:
+  accuracy            0.9082
+  precision_macro     0.9003
+  recall_macro        0.9002
+  f1_macro            0.8998
+  precision_weighted  0.9092
+  recall_weighted     0.9082
+  f1_weighted         0.9082
+
+Per-class report:
+                                 precision    recall  f1-score   support
+
+  Attacks and Violent Incidents      0.910     0.955     0.932       243
+        Celebrity Entertainment      0.955     0.917     0.936       351
+               Criminal Arrests      0.926     0.910     0.918       233
+           International Sports      0.949     0.955     0.952       177
+           Israel-Gaza Conflict      0.938     0.943     0.941       194
+         Pakistan Civic Affairs      0.815     0.858     0.836       246
+               Pakistan Cricket      0.917     0.960     0.938       149
+       Pakistan Economic Policy      0.860     0.908     0.883       250
+ Pakistan Education Initiatives      0.798     0.798     0.798        99
+     Pakistan Financial Markets      0.894     0.955     0.924       133
+    Pakistan Floods and Weather      0.949     0.916     0.932       143
+        Pakistan Foreign Policy      0.914     0.941     0.928       238
+Pakistan Politics and Judiciary      0.923     0.858     0.889       253
+           Saudi Arabia Affairs      0.959     0.889     0.923       208
+              Technology and AI      0.857     0.857     0.857        70
+               US Iran Tensions      0.947     0.933     0.940       209
+    Western Politics and Policy      0.793     0.750     0.771        92
+
+                       accuracy                          0.908      3288
+                      macro avg      0.900     0.900     0.900      3288
+                   weighted avg      0.909     0.908     0.908      3288
+
+Most frequent confusions (true -> predicted):
+  Pakistan Education Initiatives -> Pakistan Civic Affairs: 13 (13.1% of the class)
+  Pakistan Civic Affairs -> Pakistan Economic Policy: 10 (4.1% of the class)
+  Pakistan Politics and Judiciary -> Pakistan Civic Affairs: 9 (3.6% of the class)
+  Pakistan Civic Affairs -> Pakistan Education Initiatives: 8 (3.2% of the class)
+  Criminal Arrests -> Attacks and Violent Incidents: 7 (3.0% of the class)
+  Pakistan Foreign Policy -> Pakistan Economic Policy: 7 (2.9% of the class)
+  Pakistan Politics and Judiciary -> Pakistan Foreign Policy: 7 (2.8% of the class)
+  Celebrity Entertainment -> Pakistan Civic Affairs: 6 (1.7% of the class)
+  Pakistan Economic Policy -> Pakistan Financial Markets: 6 (2.4% of the class)
+  Western Politics and Policy -> Pakistan Economic Policy: 6 (6.5% of the class)
+
+Accuracy by publisher (checks that the model does not only learn the source):
+  The Nation            0.889  (n=1056)
+  Express Tribune       0.922  (n=1030)
+  Arab News Pakistan    0.914  (n=1024)
+  Guardian              0.853  (n=68)
+  BBC                   0.929  (n=56)
+  Dawn                  0.941  (n=34)
+  Business Recorder     1.000  (n=18)
+  CS Monitor            1.000  (n=1)
+  ProPakistani          0.000  (n=1)
+
+Mean confidence: correct 0.983 | wrong 0.858
+Most confident mistakes are saved in misclassified.csv for error analysis.
+
+
+===== Experiments/Exp3_roberta_base/train_history.json =====
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.205,
+      "val_loss": 0.4817,
+      "val_accuracy": 0.8567,
+      "val_f1_macro": 0.8476,
+      "seconds": 121.9
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3514,
+      "val_loss": 0.4598,
+      "val_accuracy": 0.8747,
+      "val_f1_macro": 0.8678,
+      "seconds": 125.4
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2091,
+      "val_loss": 0.4059,
+      "val_accuracy": 0.8807,
+      "val_f1_macro": 0.8711,
+      "seconds": 127.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1258,
+      "val_loss": 0.3981,
+      "val_accuracy": 0.8947,
+      "val_f1_macro": 0.8879,
+      "seconds": 128.2
+    }
+  ],
+  "best_val_f1_macro": 0.8879,
+  "epochs_run": 4,
+  "seconds": 505.2,
+  "device": "cuda",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "data_dir": "Train-Test_Data",
+      "out_dir": "Model_Result"
+    },
+    "model": {
+      "name": "roberta-base",
+      "max_length": 192
+    },
+    "train": {
+      "epochs": 4,
+      "batch_size": 32,
+      "eval_batch_size": 128,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "use_class_weights": true,
+      "early_stopping_patience": 2,
+      "fp16": true,
+      "num_workers": 2,
+      "save_fp16_weights": true
+    },
+    "test": {
+      "top_confusions": 10,
+      "max_misclassified_saved": 1000
+    }
+  }
+}
+
+===== command-line options per stage =====
+-- Scraping/main.py
+ap.add_argument("--config", default=None)
+ap.add_argument("--phase", choices=["discover", "scrape", "all"], default="all")
+ap.add_argument("--limit", type=int, default=0, help="max page attempts this run (smoke test)")
+ap.add_argument("--retry-failed", action="store_true")
+-- Data_Clean/main.py
+ap.add_argument("--config", default=None)
+-- Preprocessing/main.py
+parser.add_argument("--config", type=Path, default=None, help="Path to config.json")
+-- Clustering/main.py
+
+-- Clustering/cluster.py
+
+-- Clustering/label_cluster.py
+self.base_url = os.environ.get("LLM_BASE_URL", llm["default_base_url"]).rstrip("/")
+self.model = os.environ.get("LLM_MODEL", llm["default_model"])
+self.key = os.environ.get("LLM_API_KEY") or os.environ.get("GROQ_API_KEY")
+ap.add_argument("--config", type=Path, default=None, help="Clustering/config.json (optional 'labeling' section)")
+ap.add_argument("--dry-run", action="store_true", help="show the prompt of the first cluster, no API call")
+-- Clustering/refine_clusters.py
+
+-- Preprocessing/split.py
+
+-- Model/main.py
+ap.add_argument("command", choices=["train", "test", "all", "predict"])
+ap.add_argument("--config", type=Path, default=HERE / "config.json")
+ap.add_argument("--data-dir", type=Path, default=None)
+ap.add_argument("--out-dir", type=Path, default=None)
+ap.add_argument("--title", default="")
+ap.add_argument("--summary", default="")
+rows Scraper_Data/scrapped_data.csv: ~924063 lines (multi-line text may inflate)
+rows Clean_Data/clean_data.csv: ~750252 lines (multi-line text may inflate)
+rows Clean_Data/removed_records.csv: ~5972 lines (multi-line text may inflate)
+rows Clean_Data/review_records.csv: ~1011 lines (multi-line text may inflate)
+rows Processed_Data/processed_data.csv: ~306600 lines (multi-line text may inflate)
+rows Processed_Data/processed_data_before_features.csv: ~306600 lines (multi-line text may inflate)
+rows Processed_Data/processed_data_before_postprocessing.csv: ~306600 lines (multi-line text may inflate)
+rows Cluster_Data/cluster_data.csv: ~25135 lines (multi-line text may inflate)
+rows Cluster_Data/cluster_data_before_labeling.csv: ~25135 lines (multi-line text may inflate)
+rows Cluster_Data/cluster_data_k15.csv: ~25135 lines (multi-line text may inflate)
+rows Train-Test_Data/test.csv: ~3288 lines (multi-line text may inflate)
+rows Train-Test_Data/train.csv: ~15339 lines (multi-line text may inflate)
+rows Train-Test_Data/val.csv: ~3287 lines (multi-line text may inflate)

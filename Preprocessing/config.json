@@ -1,0 +1,91 @@
+{
+  "seed": 42,
+  "paths": {
+    "input_csv": "Processed_Data/processed_data.csv",
+    "backup_before_features": "Processed_Data/processed_data_before_features.csv",
+    "features_dir": "Processed_Data/features",
+    "summary_json": "Preprocessing/summary.json",
+    "log_file": "logs/preprocessing.log"
+  },
+  "summarization": {
+    "note": "run once in the Kaggle notebook news_summarization_kaggle_final.ipynb, post-processed by finalize_summaries.py",
+    "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "serving": "vLLM (OpenAI-compatible endpoint) on Kaggle GPU T4 x2",
+    "prompt_version": "v2",
+    "max_sentences": 5,
+    "max_content_chars_sent_to_model": 4000,
+    "subset_caps": {
+      "The Nation": 8000,
+      "Express Tribune": 8000,
+      "Arab News Pakistan": 8000
+    }
+  },
+  "features": {
+    "variants": [
+      "title",
+      "summary",
+      "title_summary"
+    ],
+    "final_candidates": [
+      "title",
+      "summary",
+      "title_summary"
+    ],
+    "preferred_variant": "title_summary",
+    "switch_margin": 0.02,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "max_seq_length": 128,
+    "batch_size": 128,
+    "normalize_embeddings": true,
+    "reuse_cached_embeddings": true,
+    "tfidf": {
+      "max_features": 50000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "max_df": 0.5,
+      "sublinear_tf": true,
+      "stop_words": "english",
+      "svd_components": 100
+    },
+    "experiment": {
+      "k_values": [
+        10,
+        15,
+        20
+      ],
+      "n_init": 3,
+      "silhouette_sample": 5000,
+      "stability_seeds": [
+        42,
+        43
+      ]
+    },
+    "reduction": {
+      "pca_components": 50,
+      "umap": {
+        "enabled": true,
+        "n_components": 15,
+        "n_neighbors": 30,
+        "min_dist": 0.0,
+        "metric": "cosine"
+      }
+    },
+    "inspection": {
+      "k": 15,
+      "titles_per_cluster": 8
+    }
+  },
+  "split": {
+    "seed": 42,
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "min_class_size": 300,
+    "min_summary_chars": 20
+  }
+}

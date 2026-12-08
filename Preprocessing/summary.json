@@ -1,0 +1,340 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+  "quantization": "awq",
+  "serving": "vLLM (local OpenAI-compatible server on Kaggle GPUs)",
+  "prompt_version": "v2",
+  "temperature": 0.2,
+  "max_content_chars_sent_to_model": 4000,
+  "max_sentences": 5,
+  "articles_total": 25089,
+  "articles_summarized": 25089,
+  "articles_without_summary": 0,
+  "complete": true,
+  "articles_with_any_flag": 352,
+  "pass_rate_pct": 98.6,
+  "avg_sentences": 3.89,
+  "total_tokens": 19894435,
+  "flag_counts": {
+    "unsupported_sentence_removed": 114,
+    "copied_from_article": 97,
+    "truncated_to_5_sentences": 66,
+    "entities_not_in_article": 76
+  },
+  "by_source": {
+    "The Nation": 8000,
+    "Express Tribune": 7812,
+    "Arab News Pakistan": 7699,
+    "Guardian": 633,
+    "BBC": 438,
+    "Dawn": 317,
+    "Business Recorder": 168,
+    "ProPakistani": 12,
+    "CS Monitor": 10
+  },
+  "before_postprocessing": {
+    "articles_with_any_flag": 352,
+    "pass_rate_pct": 98.6,
+    "flag_counts": {
+      "unsupported_sentence_removed": 114,
+      "copied_from_article": 97,
+      "too_many_sentences": 66,
+      "entities_not_in_article": 76
+    },
+    "summaries_over_5_sentences": 66
+  },
+  "post_processing": {
+    "rule": "summaries longer than 5 sentences are cut to their first 5 sentences",
+    "truncated_summaries": 66,
+    "untouched_copy": "Processed_Data/processed_data_before_postprocessing.csv"
+  },
+  "subset_selection": {
+    "clean_records_available": 64848,
+    "selected": 25089,
+    "method": "cap of 8000 articles for each of The Nation, Express Tribune and Arab News Pakistan, spread evenly over months (seed 42); all articles of the 6 smaller sources kept",
+    "reason": "time limit of the project; full run of 64,848 articles would take 9-12 hours on the available GPUs"
+  },
+  "provider": {
+    "type": "self-hosted open-weight model served with vLLM (OpenAI-compatible endpoint) on Kaggle GPU T4 x2",
+    "api_key_used": false,
+    "deviation_from_prd": "PRD asks for API access to an open-source LLM from a provider; the model was served locally instead"
+  },
+  "retry_statistics_from_notebook_log": {
+    "pass_A_strict_prompt": {
+      "flagged": 507,
+      "replaced": 345
+    },
+    "pass_B_round_1_feedback": {
+      "flagged": 863,
+      "replaced": 674
+    },
+    "pass_B_round_2_feedback": {
+      "flagged": 191,
+      "replaced": 1
+    },
+    "pass_C_unsupported_sentence_removed": 114
+  },
+  "pilot_200_articles": {
+    "prompt_v1_pass_rate_pct": 91.0,
+    "prompt_v2_pass_rate_pct": 94.5,
+    "pilot_of_final_run_pass_rate_pct": 93.5,
+    "speed_articles_per_second": 1.83
+  },
+  "feature_engineering": {
+    "started_at": "2026-12-06T16:16:05+00:00",
+    "seconds": 2347.1,
+    "records": 25089,
+    "inputs": {
+      "fields": [
+        "title",
+        "summary"
+      ],
+      "source_file": "Processed_Data/processed_data_before_features.csv"
+    },
+    "text_normalisation": "Unicode NFC, whitespace collapsed; no stop-word removal or stemming for embeddings (the transformer needs full sentences); TF-IDF baseline lowercases and removes English stop words",
+    "combined_text_rule": "title (trailing punctuation removed) + '. ' + summary",
+    "tfidf_baseline": {
+      "config": {
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.5,
+        "sublinear_tf": true,
+        "stop_words": "english",
+        "svd_components": 100
+      },
+      "vocabulary_size": 50000,
+      "svd_components": 100,
+      "svd_explained_variance": 0.0826,
+      "by_k": {
+        "10": {
+          "silhouette_cosine": 0.1052,
+          "davies_bouldin": 3.7206,
+          "stability_ari": 0.768,
+          "smallest_cluster_share": 0.0435,
+          "largest_cluster_share": 0.2118
+        },
+        "15": {
+          "silhouette_cosine": 0.1202,
+          "davies_bouldin": 3.4702,
+          "stability_ari": 0.5416,
+          "smallest_cluster_share": 0.0224,
+          "largest_cluster_share": 0.1383
+        },
+        "20": {
+          "silhouette_cosine": 0.1297,
+          "davies_bouldin": 3.1807,
+          "stability_ari": 0.4878,
+          "smallest_cluster_share": 0.0203,
+          "largest_cluster_share": 0.1136
+        }
+      },
+      "mean_silhouette": 0.1184,
+      "mean_davies_bouldin": 3.4572,
+      "mean_stability_ari": 0.5991
+    },
+    "embedding_model": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "max_seq_length": 128,
+      "normalised": true,
+      "dimensions": 384
+    },
+    "variant_comparison": {
+      "title": {
+        "by_k": {
+          "10": {
+            "silhouette_cosine": 0.0521,
+            "davies_bouldin": 4.6042,
+            "stability_ari": 0.7151,
+            "smallest_cluster_share": 0.0535,
+            "largest_cluster_share": 0.1517
+          },
+          "15": {
+            "silhouette_cosine": 0.0425,
+            "davies_bouldin": 4.7895,
+            "stability_ari": 0.6325,
+            "smallest_cluster_share": 0.0369,
+            "largest_cluster_share": 0.1007
+          },
+          "20": {
+            "silhouette_cosine": 0.041,
+            "davies_bouldin": 4.7562,
+            "stability_ari": 0.6665,
+            "smallest_cluster_share": 0.0239,
+            "largest_cluster_share": 0.0774
+          }
+        },
+        "mean_silhouette": 0.0452,
+        "mean_davies_bouldin": 4.7166,
+        "mean_stability_ari": 0.6714
+      },
+      "summary": {
+        "by_k": {
+          "10": {
+            "silhouette_cosine": 0.0551,
+            "davies_bouldin": 4.0548,
+            "stability_ari": 0.7235,
+            "smallest_cluster_share": 0.0632,
+            "largest_cluster_share": 0.1511
+          },
+          "15": {
+            "silhouette_cosine": 0.0503,
+            "davies_bouldin": 4.0154,
+            "stability_ari": 0.6099,
+            "smallest_cluster_share": 0.0367,
+            "largest_cluster_share": 0.1317
+          },
+          "20": {
+            "silhouette_cosine": 0.0506,
+            "davies_bouldin": 4.1478,
+            "stability_ari": 0.7552,
+            "smallest_cluster_share": 0.0321,
+            "largest_cluster_share": 0.0797
+          }
+        },
+        "mean_silhouette": 0.052,
+        "mean_davies_bouldin": 4.0727,
+        "mean_stability_ari": 0.6962
+      },
+      "title_summary": {
+        "by_k": {
+          "10": {
+            "silhouette_cosine": 0.0509,
+            "davies_bouldin": 4.0973,
+            "stability_ari": 0.7763,
+            "smallest_cluster_share": 0.06,
+            "largest_cluster_share": 0.1747
+          },
+          "15": {
+            "silhouette_cosine": 0.048,
+            "davies_bouldin": 4.2528,
+            "stability_ari": 0.748,
+            "smallest_cluster_share": 0.0365,
+            "largest_cluster_share": 0.1091
+          },
+          "20": {
+            "silhouette_cosine": 0.0456,
+            "davies_bouldin": 4.1159,
+            "stability_ari": 0.756,
+            "smallest_cluster_share": 0.0215,
+            "largest_cluster_share": 0.0898
+          }
+        },
+        "mean_silhouette": 0.0482,
+        "mean_davies_bouldin": 4.1553,
+        "mean_stability_ari": 0.7601
+      }
+    },
+    "selected_variant": "title_summary",
+    "selection_rule": "highest mean silhouette over the tested k among the candidate variants; 'title_summary' was kept because it matches the classifier input (title + summary) and 'summary' was ahead by only 0.0038 (below the margin 0.02)",
+    "justification": "Selected 'title_summary'. Mean silhouette over k=[10, 15, 20]: title: 0.0452, summary: 0.052, title_summary: 0.0482; TF-IDF+SVD baseline: 0.1184. Rule: highest mean silhouette over the tested k among the candidate variants; 'title_summary' was kept because it matches the classifier input (title + summary) and 'summary' was ahead by only 0.0038 (below the margin 0.02). Sentence embeddings are the main representation because the PRD asks for representations that capture meaning rather than word occurrence. Silhouette values from different vector spaces are only indicative, so the choice should also be checked against cluster stability (ARI between two seeds) and the manual inspection sample (inspection file).",
+    "dimensionality_reduction": {
+      "raw": {
+        "dimensions": 384,
+        "mean_silhouette": 0.0482
+      },
+      "pca": {
+        "dimensions": 50,
+        "explained_variance": 0.5685,
+        "by_k": {
+          "10": {
+            "silhouette_cosine": 0.0508,
+            "davies_bouldin": 4.0961,
+            "stability_ari": 0.997,
+            "smallest_cluster_share": 0.0596,
+            "largest_cluster_share": 0.1745
+          },
+          "15": {
+            "silhouette_cosine": 0.0478,
+            "davies_bouldin": 4.2773,
+            "stability_ari": 0.7492,
+            "smallest_cluster_share": 0.0412,
+            "largest_cluster_share": 0.111
+          },
+          "20": {
+            "silhouette_cosine": 0.0465,
+            "davies_bouldin": 4.1861,
+            "stability_ari": 0.7781,
+            "smallest_cluster_share": 0.0216,
+            "largest_cluster_share": 0.0812
+          }
+        },
+        "mean_silhouette": 0.0484,
+        "mean_davies_bouldin": 4.1865,
+        "mean_stability_ari": 0.8414
+      },
+      "umap": {
+        "dimensions": 15,
+        "parameters": {
+          "enabled": true,
+          "n_components": 15,
+          "n_neighbors": 30,
+          "min_dist": 0.0,
+          "metric": "cosine"
+        },
+        "by_k": {
+          "10": {
+            "silhouette_cosine": 0.0255,
+            "davies_bouldin": 4.5663,
+            "stability_ari": 0.9754,
+            "smallest_cluster_share": 0.0136,
+            "largest_cluster_share": 0.1745
+          },
+          "15": {
+            "silhouette_cosine": 0.0331,
+            "davies_bouldin": 4.6335,
+            "stability_ari": 0.7901,
+            "smallest_cluster_share": 0.0136,
+            "largest_cluster_share": 0.1096
+          },
+          "20": {
+            "silhouette_cosine": 0.0297,
+            "davies_bouldin": 4.5899,
+            "stability_ari": 0.7026,
+            "smallest_cluster_share": 0.0104,
+            "largest_cluster_share": 0.0903
+          }
+        },
+        "mean_silhouette": 0.0294,
+        "mean_davies_bouldin": 4.5966,
+        "mean_stability_ari": 0.8227
+      }
+    },
+    "publisher_bias_check": {
+      "weighted_mean_largest_source_share_in_cluster": 0.5331,
+      "largest_source_share_overall": 0.3189,
+      "note": "if the first value is far above the second, clusters follow the publisher rather than the topic"
+    },
+    "stored_features": {
+      "final_embeddings": "Processed_Data/features/embeddings_final.npy",
+      "shape": [
+        25089,
+        384
+      ],
+      "norm_min": 1.0,
+      "norm_max": 1.0,
+      "reduced_pca": "Processed_Data/features/embeddings_final_pca50.npy",
+      "reduced_umap": "Processed_Data/features/embeddings_final_umap15.npy",
+      "row_to_article": "Processed_Data/features/article_ids.csv",
+      "experiment_files": "Processed_Data/features/experiments"
+    },
+    "processed_data_columns_added": [
+      "text_for_embedding",
+      "feature_row",
+      "feature_file",
+      "feature_dim"
+    ],
+    "reproducibility": {
+      "seed": 42,
+      "python": "3.13.7",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2"
+    },
+    "caveats": [
+      "silhouette values are computed on a random sample and are not comparable across different vector spaces",
+      "KMeans with the tested k is used only to compare representations; the final clustering is done in the next stage"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "labels": {
+    "1": "Pakistan Politics and Judiciary",
+    "2": "Saudi Arabia Affairs",
+    "4": "Pakistan Foreign Policy",
+    "7": "International Sports",
+    "13": "Pakistan Financial Markets",
+    "15": "Pakistan Civic Affairs",
+    "16": "Pakistan Civic Affairs",
+    "17": "Technology and AI",
+    "18": "Western Politics and Policy",
+    "10": "Attacks and Violent Incidents",
+    "14": "Pakistan Floods and Weather"
+  },
+  "unusable": [
+    9
+  ],
+  "notes": {
+    "1": "LLM label too narrow: random titles cover NFC, ECP, parliament and SC verdicts, not only amendments",
+    "2": "Saudi-only cluster (Arab News 92 percent): includes Hajj, festivals and aviation, not only Vision 2030; publisher effect noted in report",
+    "4": "Titles cover mediation, Afghanistan talks, Russia and US counterterrorism; second check label was Pakistan Foreign Policy",
+    "7": "Cluster mixes football, tennis and MMA",
+    "9": "Mixed topics: health stories mixed with games, France smoking ban, South Africa and unrelated items; excluded from training",
+    "13": "Rupee, PSX, petrol and reserves, not only gold",
+    "15": "Merged with 16: both are civic and public-service news (events, awareness campaigns, hospitals, traffic) split from one larger cluster; likely confusable",
+    "16": "Merged with 15 (same label on purpose)",
+    "17": "Covers AI, Microsoft outage, Tesla recall, Meta and antitrust, not only regulation",
+    "18": "Politics and policy news from US, UK, France and Colombia",
+    "10": "LLM label limited to terrorism; titles also cover family feuds, ambushes and other violent incidents",
+    "14": "Rain, floods and weather alerts; second check label confirms the topic"
+  }
+}

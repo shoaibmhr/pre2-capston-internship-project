@@ -1,0 +1,210 @@
+{
+  "results": [
+    {
+      "check": "raw != clean+review+removed",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "clean ids not in raw",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "duplicate article_id",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "duplicate origin (url)",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "ids of review_records.csv also in clean",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "ids of removed_records.csv also in clean",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "empty title",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "empty source",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "empty origin",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "empty content",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "empty time",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "origin not http(s) url",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "tag pages in clean",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content with >=5 By-X-date lines",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "footer left: Dawn footer",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "footer left: Tribune COMMENTS",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "footer left: BBC Get in touch",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "footer left: Tribune disclaimer",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "footer left: HIGHLIGHTS",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "unparseable time",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "time in future",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "dup content (exact)",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "dup lead 400 chars",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "dup (source,title)",
+      "count": 154,
+      "status": "CHECK"
+    },
+    {
+      "check": "titles repeated across rows (extra rows)",
+      "count": 218,
+      "status": "CHECK"
+    },
+    {
+      "check": "content has html tags",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "title has html tags",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content has html entities",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "title has html entities",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content has mojibake",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "title has mojibake",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content has replacement char",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "title has replacement char",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content has control chars",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content has zero-width",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content has script/js text",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content has 3+ newlines",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content has double spaces",
+      "count": 0,
+      "status": "OK"
+    },
+    {
+      "check": "content starts with title (repeated)",
+      "count": 70,
+      "status": "CHECK"
+    },
+    {
+      "check": "alpha ratio < 0.6",
+      "count": 2,
+      "status": "CHECK"
+    },
+    {
+      "check": "content mostly Arabic/Urdu script (>0.2)",
+      "count": 6,
+      "status": "CHECK"
+    }
+  ],
+  "failed": 5
+}

@@ -1,0 +1,113 @@
+{
+  "seed": 42,
+  "paths": {
+    "input_csv": "Scraper_Data/scrapped_data.csv",
+    "output_csv": "Clean_Data/clean_data.csv",
+    "removed_csv": "Clean_Data/removed_records.csv",
+    "review_csv": "Clean_Data/review_records.csv",
+    "summary_json": "Clean_Data/summary.json",
+    "log_file": "logs/cleaning.log"
+  },
+  "validation": {
+    "min_title_chars": 4,
+    "min_title_letters": 3,
+    "min_content_chars": 300,
+    "review_min_content_chars": 150,
+    "max_content_chars": 100000,
+    "min_alpha_ratio": 0.55,
+    "max_replacement_chars": 3,
+    "required_fields": [
+      "title",
+      "origin",
+      "content"
+    ],
+    "source_domains": {
+      "Dawn": [
+        "dawn.com"
+      ],
+      "Express Tribune": [
+        "tribune.com.pk"
+      ],
+      "The Nation": [
+        "nation.com.pk"
+      ],
+      "Arab News Pakistan": [
+        "arabnews.pk"
+      ],
+      "Business Recorder": [
+        "brecorder.com"
+      ],
+      "ProPakistani": [
+        "propakistani.pk"
+      ],
+      "BBC": [
+        "bbc.co.uk",
+        "bbc.com"
+      ],
+      "Guardian": [
+        "theguardian.com"
+      ],
+      "CS Monitor": [
+        "csmonitor.com"
+      ]
+    }
+  },
+  "boilerplate": {
+    "nav_signatures": [
+      "Arab News PK\nEditions"
+    ],
+    "tag_page_title_max_chars": 25,
+    "max_line_chars_for_frequency": 150,
+    "repeated_line_min_docs": 100,
+    "repeated_line_min_share": 0.003,
+    "line_patterns": [
+      "^(advertisement|advertise with us|sponsored( content)?)$",
+      "^(follow|join)\\b.{0,80}\\b(twitter|facebook|instagram|whatsapp|youtube|telegram)\\b.{0,60}$",
+      "^(also read|read more|read also|related( stories| articles| posts)?|more from|recommended)\\s*[:\\-].{0,140}$",
+      "^(click|tap) here\\b.{0,100}$",
+      "^(copyright|\\u00a9).{0,100}$",
+      "^all rights reserved\\.?.{0,60}$",
+      "^(share|tweet|print|email|whatsapp|facebook|twitter|linkedin|pinterest|copy link)( this)?( article| story| page)?$",
+      "^(subscribe|sign up|download our app)\\b.{0,100}$",
+      "^published in dawn\\b.{0,60}$",
+      "^comments(?: \\(\\d+\\))?$",
+      "^all facts and information\\b.{0,80}$",
+      "^get in touch$",
+      "^highlights$"
+    ]
+  },
+  "titles": {
+    "suffix_publishers": [
+      "Dawn",
+      "The Express Tribune",
+      "Express Tribune",
+      "Arab News PK",
+      "Arab News",
+      "The Nation",
+      "Business Recorder",
+      "ProPakistani",
+      "BBC News",
+      "The Guardian",
+      "The Christian Science Monitor"
+    ]
+  },
+  "dedup": {
+    "lead_chars": 400,
+    "min_lead_chars": 200,
+    "title_min_chars": 25
+  },
+  "date": {
+    "window_start": "2024-12-01",
+    "output_format": "%Y-%m-%d"
+  },
+  "fill": {
+    "author": "Unknown"
+  },
+  "listing_pages": {
+    "url_contains": [
+      "/tag/"
+    ],
+    "byline_regex": "^By .{1,60} · \\d{1,2} \\w+ \\d{4}$",
+    "min_byline_lines": 5
+  }
+}

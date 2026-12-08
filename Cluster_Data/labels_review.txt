@@ -1,0 +1,417 @@
+CLUSTER LABEL REVIEW | 19 clusters | model openai/gpt-oss-120b | 2026-12-07T12:39:00+00:00
+Review each label. To change a label or reject a cluster edit Cluster_Data/label_overrides.json, e.g.
+  {"labels": {"9": "Health and Society"}, "unusable": [18], "notes": {"18": "mixed topics"}}
+then run the script again (answers are cached, so no new API calls are needed).
+
+ id   size status        label                              flags
+  0   1297 approved      Israel-Gaza Conflict               
+  1   1682 reviewed      Pakistan Politics and Judiciary    
+  2   1391 reviewed      Saudi Arabia Affairs               
+  3   1663 approved      Pakistan Economic Policy           
+  4   1583 reviewed      Pakistan Foreign Policy            unstable_label
+  5   1556 approved      Criminal Arrests                   
+  6    993 approved      Pakistan Cricket                   
+  7   1179 reviewed      International Sports               unstable_label
+  8    661 approved      Pakistan Education Initiatives     
+  9    666 unusable      Public Health Concerns             mixed_topics
+ 10   1615 reviewed      Attacks and Violent Incidents      unstable_label
+ 11   1398 approved      US Iran Tensions                   
+ 12   2335 approved      Celebrity Entertainment            
+ 13    888 reviewed      Pakistan Financial Markets         mixed_topics, unstable_label
+ 14    952 reviewed      Pakistan Floods and Weather        unstable_label
+ 15    700 reviewed      Pakistan Civic Affairs             similar_to_cluster_16
+ 16    937 reviewed      Pakistan Civic Affairs             similar_to_cluster_15
+ 17    467 reviewed      Technology and AI                  mixed_topics, unstable_label
+ 18    617 reviewed      Western Politics and Policy        unstable_label
+
+==== cluster 0 | 1297 articles (5.2%) | sources: Arab News Pakistan 74%, Express Tribune 13%, The Nation 10% ====
+label      : Israel-Gaza Conflict  [llm]   second check: Israel-Palestine Conflict (similarity 0.5)
+description: Articles covering the ongoing war between Israel and Hamas in Gaza, including battles, ceasefire talks, and humanitarian impacts.
+subtopics  : Military Operations, Ceasefire Negotiations, Humanitarian Crisis
+status     : approved   flags: -
+most central titles:
+   - [Arab News Pakistan] Palestinians accuse Israel of ‘ethnic cleansing’ as 70 killed in West Bank
+   - [Express Tribune] Israel faces backlash over Gaza plan
+   - [Arab News Pakistan] Gaza ‘land of desperation’ after 50 days of total siege: UN
+   - [Express Tribune] Hamas ready to free 34 captives under ceasefire deal as Israel decides
+   - [The Nation] Egypt presents new ceasefire, prisoner swap proposal
+   - [Arab News Pakistan] Hamas says it accepts a new Gaza ceasefire proposal but Israel makes a counter-offer
+random titles:
+   - [Express Tribune] Syria destroys millions of captagon pills
+   - [Arab News Pakistan] Hamas to elect first leader since Sinwar killed by Israel
+   - [Arab News Pakistan] Palestinian teen reunites with family after month in Israeli jail
+   - [Arab News Pakistan] The unending war of others
+   - [Arab News Pakistan] Lebanon army begins taking over southern ‘pilot zones’: US
+   - [Arab News Pakistan] At least 4 countries pull out of 2026 Eurovision contest as Israel’s participation sows discord
+
+==== cluster 1 | 1682 articles (6.7%) | sources: The Nation 51%, Express Tribune 38%, Arab News Pakistan 7% ====
+label      : Pakistan Politics and Judiciary  [manual_override]   second check: Pakistan Constitutional Politics (similarity 0.5)
+description: Articles focusing on debates, protests, and legal actions surrounding proposed constitutional amendments and related political‑judicial issues in Pakistan.
+subtopics  : 27th Amendment Opposition, Judiciary Independence, Parliamentary Procedures
+status     : reviewed   flags: -
+note       : LLM label too narrow: random titles cover NFC, ECP, parliament and SC verdicts, not only amendments
+most central titles:
+   - [Express Tribune] IHC says judiciary needs no political crutches
+   - [Express Tribune] PTI terms 27th Amendment attempt to undermine Constitution
+   - [The Nation] Barrister Saif calls for overturning 26th amendment to ensure fair trial for Imran Khan
+   - [Express Tribune] Sana dismisses 27th Amend rumours
+   - [The Nation] PTI launches lawyers’ movement against proposed 27th Amendment
+   - [Express Tribune] Bid to erode provincial autonomy rejected
+random titles:
+   - [Express Tribune] NFC meeting cancelled without reason: Afridi
+   - [The Nation] SC verdict reshapes parliamentary landscape
+   - [Business Recorder] Zardari summons joint Parliament session
+   - [Express Tribune] ECP accepts PPP's intra-party polls; issues certificate
+   - [The Nation] Sahiwal RPO visits Okara, gets briefing on crime control measures
+   - [Express Tribune] IWT dispute moves forward without India
+
+==== cluster 2 | 1391 articles (5.5%) | sources: Arab News Pakistan 92%, The Nation 4%, Express Tribune 3% ====
+label      : Saudi Arabia Affairs  [manual_override]   second check: Vision 2030 Initiatives (similarity 0.75)
+description: Articles highlight diverse projects and events in Saudi Arabia that support the Vision 2030 diversification agenda, including tourism, aviation, culture, and trade.
+subtopics  : Tourism Growth, Aviation Expansion, Cultural & Entertainment Events
+status     : reviewed   flags: -
+note       : Saudi-only cluster (Arab News 92 percent): includes Hajj, festivals and aviation, not only Vision 2030; publisher effect noted in report
+most central titles:
+   - [Arab News Pakistan] The Family Office to host global investment summit in Saudi Arabia
+   - [Arab News Pakistan] Saudia airline receives 27m passengers during 2025
+   - [Arab News Pakistan] Riyadh’s science oasis hosts global researchers
+   - [Arab News Pakistan] Saudi Arabia leads global tourism dialogue as Riyadh hosts UN assembly
+   - [Arab News Pakistan] Saudi aviation’s changing landscape: Riyadh Air and Saudi shape new era
+   - [Arab News Pakistan] Saudi Arabia to host fourth International Conference on Lexicography in October
+random titles:
+   - [Arab News Pakistan] Passengers in Saudi airports surge 46% since launch of Vision 2030
+   - [Arab News Pakistan] The must-see acts at Soundstorm 2024: Riyadh music festival boasts superstar acts
+   - [Arab News Pakistan] Sheikh Saleh bin Humaid to deliver Arafah sermon during Hajj 2025
+   - [Arab News Pakistan] Busy time at Buraidah Dates Carnival
+   - [Arab News Pakistan] Hotel group Accor beats profit expectations in 2025
+   - [The Nation] Over 4 million perform Umrah in Saudi Arabia in second quarter of 2026
+
+==== cluster 3 | 1663 articles (6.6%) | sources: The Nation 43%, Express Tribune 33%, Arab News Pakistan 21% ====
+label      : Pakistan Economic Policy  [llm]   second check: Pakistan Economic Reforms (similarity 0.5)
+description: Articles covering Pakistan's economic reforms, financing initiatives, IMF conditions, and sectoral development programs.
+subtopics  : IMF Programs, SME Financing, Digital Economy
+status     : approved   flags: -
+most central titles:
+   - [Arab News Pakistan] Pakistan says ADB has approved $130 million loan for improving its energy sector
+   - [Arab News Pakistan] Pakistan software houses seek 10-year tax stability for IT sector ahead of budget
+   - [The Nation] Experts for enabling financial ecosystem to accelerate industrial energy transition
+   - [The Nation] IMF sets 11 new conditions for Pakistan to unlock $1.2bn tranche
+   - [The Nation] Pakistan cannot break cycle of IMF programmes sans sustained rise in exports: Kayani
+   - [Express Tribune] Hard work for inclusive growth begins
+random titles:
+   - [The Nation] Punjab launches free solar panel scheme through digital balloting
+   - [Arab News Pakistan] 200,000 Afghans left Pakistan since deportation drive renewed in April
+   - [Express Tribune] Govt gives in to IMF demand to liberalise trade
+   - [Express Tribune] New Bangladesh PM Tarique Rehman names cabinet after election win
+   - [Arab News Pakistan] Pakistan mobile banking users jump to 137 million as cashless push gathers pace
+   - [Express Tribune] Punjab offers 10-year tax break to investors
+
+==== cluster 4 | 1583 articles (6.3%) | sources: The Nation 46%, Express Tribune 27%, Arab News Pakistan 25% ====
+label      : Pakistan Foreign Policy  [manual_override]   second check: Pakistan Foreign Policy (similarity 0.2)
+description: Articles covering Pakistan's diplomatic outreach, mediation efforts, and foreign‑policy initiatives in regional and international conflicts.
+subtopics  : Middle East peace, Afghanistan negotiations, UN engagements
+status     : reviewed   flags: unstable_label
+note       : Titles cover mediation, Afghanistan talks, Russia and US counterterrorism; second check label was Pakistan Foreign Policy
+most central titles:
+   - [The Nation] Sardar Masood, Hafiz Naeem discuss key challenges in Pak foreign relations
+   - [The Nation] Iran appreciates Pakistan's sincere mediation efforts to end conflict
+   - [The Nation] Peacemakers
+   - [Arab News Pakistan] Pakistan PM to push for regional peace, highlight Palestine issue at UNGA session
+   - [The Nation] PM Shehbaz urges Afghanistan to address Pakistan’s concerns for lasting ceasefire
+   - [Express Tribune] China renews support for Pak peace efforts
+random titles:
+   - [Arab News Pakistan] Pakistan says it has received no request to join Gaza stabilization force
+   - [Express Tribune] Pakistan, Taliban clash at Moscow talks
+   - [Express Tribune] Pakistan, US discuss counterterrorism
+   - [The Nation] Russian Embassy officials call on advisor to Senate chairman, briefed about upcoming ISC session
+   - [Arab News Pakistan] UAE president meets Trump envoy, discusses regional stability
+   - [The Nation] CM Maryam lauds successful anti-terror operation in Balochistan
+
+==== cluster 5 | 1556 articles (6.2%) | sources: The Nation 38%, Express Tribune 33%, Arab News Pakistan 24% ====
+label      : Criminal Arrests  [llm]   second check: Criminal Arrests (similarity 1.0)
+description: News articles reporting police arrests and criminal cases, primarily in Pakistan.
+subtopics  : Cyber Harassment, Drug Trafficking, Violent Crimes
+status     : approved   flags: -
+most central titles:
+   - [Express Tribune] Two arrested for online harassment, blackmail
+   - [The Nation] Three arrested for blackmailing citizen
+   - [The Nation] Man arrested for attempting to assault 9-year-old girl
+   - [Express Tribune] Overseas job fraud suspect arrested
+   - [Express Tribune] Suspect in foreigner's rape case remanded
+   - [The Nation] SIU arrests two for supplying drugs to students, teachers
+random titles:
+   - [The Nation] CNF seizes illegal liquor, narcotics worth Rs78m
+   - [Arab News Pakistan] Man convicted in terrorism trial over the 2022 stabbing of author Salman Rushdie
+   - [Express Tribune] Man accused of assaulting wife
+   - [Arab News Pakistan] Lebanon to extradite son of late Muslim cleric Al-Qaradawi to UAE, PM’s office says
+   - [Express Tribune] Kin of Somali hostages seek govt action
+   - [Guardian] ‘My family would kill me if they saw it’: the ‘harmless’ images that can be deadly for women in Pakistan
+
+==== cluster 6 | 993 articles (4.0%) | sources: The Nation 44%, Express Tribune 33%, Arab News Pakistan 21% ====
+label      : Pakistan Cricket  [llm]   second check: Pakistan Cricket (similarity 1.0)
+description: News articles focusing on Pakistan's cricket team, its matches, players, and related tournaments.
+subtopics  : International Tours, Player Performances, Tournament Preparations
+status     : approved   flags: -
+most central titles:
+   - [Express Tribune] Pakistan's Test revival begins
+   - [Arab News Pakistan] With Champions Trophy looming, Pakistan rest Afridi for South Africa tests
+   - [Express Tribune] Shaheens seize Rising Stars glory in super over
+   - [The Nation] Kamran’s late onslaught propels Pakistan to 329 against South Africa
+   - [The Nation] Imran Dogar registers tournament’s first double century
+   - [The Nation] Babar Azam eyes T20I world record as Pakistan face Proteas in key series opener
+random titles:
+   - [The Nation] Defending champ Awais reaches Asian Six-Red C’ship pre-QFs with 75-point break
+   - [Express Tribune] Why jersey number 18 is special for Virat Kohli?
+   - [The Nation] Karachi Women’s Basketball team trials announced
+   - [The Nation] POA to support sports infrastructure for women athletes: Sultan Shah
+   - [Arab News Pakistan] Squads locked in for DP World ILT20 Development Tournament in Dubai
+   - [Express Tribune] Babar's T20I future hangs in balance
+
+==== cluster 7 | 1179 articles (4.7%) | sources: Arab News Pakistan 49%, Express Tribune 30%, The Nation 8% ====
+label      : International Sports  [manual_override]   second check: Football Matches (similarity 0.25)
+description: Recent news covering football (soccer) match results, player milestones and competition updates across domestic leagues and international tournaments.
+subtopics  : Domestic League Games, European Competitions, International Fixtures
+status     : reviewed   flags: unstable_label
+note       : Cluster mixes football, tennis and MMA
+most central titles:
+   - [The Nation] Atletico cruise to 3-0 home win over Rayo Vallecano
+   - [Arab News Pakistan] Cilic sends fourth seed Draper crashing out of Wimbledon
+   - [Arab News Pakistan] Villarreal up to second in La Liga after 4-0 win over Rayo Vallecano
+   - [Arab News Pakistan] Lens return top of Ligue 1 with win over Rennes
+   - [Arab News Pakistan] Sporting Lisbon thrash Bodo/Glimt to reach Champions League quarters
+   - [Express Tribune] Medvedev to face Jodar in Shanghai semis
+random titles:
+   - [Arab News Pakistan] Djed Spence becomes first Muslim footballer to play for England national team
+   - [Arab News Pakistan] Nemkov and Cyborg crowned PFL world champions in Lyon
+   - [Arab News Pakistan] 3 dead, 81 injured after stand collapses at Algerian soccer match
+   - [The Nation] Haaland inspires Man City as Liverpool suffer first league defeat
+   - [Arab News Pakistan] Raphinha earns 10-man Barca tight first leg win at Benfica
+   - [Guardian] England qualify for 2027 Women’s World Cup with cruise past Ukraine
+
+==== cluster 8 | 661 articles (2.6%) | sources: The Nation 70%, Express Tribune 23%, Arab News Pakistan 4% ====
+label      : Pakistan Education Initiatives  [llm]   second check: Education Initiatives (similarity 0.67)
+description: News covering government and institutional programs, training, and reforms aimed at improving education and skill development in Pakistan.
+subtopics  : Vocational Training, School Programs, Digital Learning
+status     : approved   flags: -
+most central titles:
+   - [Express Tribune] Training project for minorities unveiled
+   - [The Nation] FHC Mardan prestigious educational institution with glorious history: Minister
+   - [The Nation] Daanish Schools providing quality education: Sikandar
+   - [The Nation] Ten-day training programme held in Islamabad to strengthen midwives’ skills
+   - [Express Tribune] Teaching kids to outsmart the online Wild West
+   - [The Nation] KP CS opens Phase-II of Daycare Centre at Civil Secretariat
+random titles:
+   - [The Nation] Gandhara Hindko Board shifts to digital printing after funding cuts
+   - [The Nation] Punjab minister rules out three-day school holiday
+   - [The Nation] Chevening scholarships make a difference in Pakistan: British envoy
+   - [The Nation] Ghufran Alam elected President of Karachi University Teachers’ Society
+   - [The Nation] AIOU highlights Prophet PBUH’s teachings on Kindness and Welfare
+   - [Express Tribune] Educational gaps
+
+==== cluster 9 | 666 articles (2.7%) | sources: Arab News Pakistan 31%, Express Tribune 21%, The Nation 19% ====
+label      : Public Health Concerns  [llm]   second check: Public Health Crises (similarity 0.5)
+description: A collection of articles mainly about disease outbreaks, vaccination, antimicrobial resistance and other health‑related issues, mixed with unrelated topics.
+subtopics  : Infectious Disease Outbreaks, Vaccination & Immunisation, Health Policy
+status     : unusable   flags: mixed_topics
+note       : Mixed topics: health stories mixed with games, France smoking ban, South Africa and unrelated items; excluded from training
+most central titles:
+   - [BBC] Game companies told to do more to protect children from loot boxes
+   - [Express Tribune] WHO warns against drug-resistant superbugs
+   - [Express Tribune] Stop Killing Games confirms over 1.29 million signatures for EU citizens’ initiative
+   - [Guardian] ‘They’re struggling for oxygen’: children pay the price as countries allow measles to surge again
+   - [Guardian] Removed: article
+   - [BBC] 'Horrible spike' in flu warning as hospital admissions surge
+random titles:
+   - [Express Tribune] Expert recommends infection remedies
+   - [Arab News Pakistan] South Africa exit from DRC to be completed this month
+   - [Arab News Pakistan] France to ban smoking outdoors in most places: minister
+   - [The Nation] Martin Luther King’s Importance
+   - [Arab News Pakistan] Catalonia closes park after swine fever outbreak
+   - [Arab News Pakistan] A new name for PCOS, the most common cause of infertility
+
+==== cluster 10 | 1615 articles (6.4%) | sources: Arab News Pakistan 35%, The Nation 31%, Express Tribune 27% ====
+label      : Attacks and Violent Incidents  [manual_override]   second check: Pakistan Security Incidents (similarity 0.0)
+description: News items reporting bombings, shootings, explosions and other violent attacks in various countries.
+subtopics  : Bombings, Shootings, Explosions
+status     : reviewed   flags: unstable_label
+note       : LLM label limited to terrorism; titles also cover family feuds, ambushes and other violent incidents
+most central titles:
+   - [The Nation] Two children burnt to death in Angola Mountain blaze
+   - [Business Recorder] Eight, including 3 foreigners, dead in terrorist attack on Reko Diq camp as rescue operation concludes
+   - [Express Tribune] Seven dead as blast hits Kabul restaurant
+   - [Express Tribune] Three injured as gunmen open fire on JUI-S provincial chief's vehicle in Hangu
+   - [The Nation] Two kids killed in cylinder blast in Charsadda
+   - [Arab News Pakistan] One dead after debris from intercepted attack hits Abu Dhabi gas site
+random titles:
+   - [Arab News Pakistan] Indian ship sinks in Red Sea off Yemen after attack
+   - [Arab News Pakistan] Six killed in Colombia armed attack
+   - [The Nation] Over a dozen wounded in North Waziristan suicide bomb attack
+   - [Express Tribune] Medics reportedly spent hours trying to save Ozzy Osbourne before his death at home aged 76
+   - [The Nation] Missing tourist family identified after flash floods at Babusar Top
+   - [Arab News Pakistan] UN rights chief says air strike on hospital in Myanmar could amount to war crime, calls for investigation
+
+==== cluster 11 | 1398 articles (5.6%) | sources: Arab News Pakistan 58%, Express Tribune 19%, The Nation 18% ====
+label      : US Iran Tensions  [llm]   second check: Iran‑US Conflict (similarity 0.5)
+description: Articles focusing on diplomatic talks, military actions, and geopolitical fallout surrounding the conflict between the United States and Iran.
+subtopics  : Diplomatic negotiations, Military strikes, International reactions
+status     : approved   flags: -
+most central titles:
+   - [The Nation] US vice president rules out 'forever war' in Iran, says Trump will accomplish objectives
+   - [Arab News Pakistan] Kremlin says won’t share ‘specifics’ of Putin, Trump phone call on Iran war
+   - [The Nation] Trump says Iran directly reached out to US, wants to make a deal
+   - [Arab News Pakistan] Kremlin denies cutting intelligence sharing with Iran, calls for political and diplomatic settlement
+   - [The Nation] Trump says one never knows where US-Iran negotiations will lead
+   - [Arab News Pakistan] Trump says NATO’s refusal to help on Iran is “very foolish mistake”
+random titles:
+   - [Arab News Pakistan] Iran media says Tehran ‘not yet’ taken final decision on US peace deal
+   - [The Nation] Musk’s SpaceX faces new Starship setback
+   - [Arab News Pakistan] How Iran and the Hormuz crisis pose a strategic test for NATO
+   - [Arab News Pakistan] US State Department offers $10 million reward for leader of Iraqi armed group
+   - [Arab News Pakistan] Syria, Kurdish forces race to save integration deal ahead of deadline
+   - [Arab News Pakistan] India braces for economic, geopolitical impact of Trump’s new tariffs
+
+==== cluster 12 | 2335 articles (9.3%) | sources: Express Tribune 77%, Arab News Pakistan 8%, The Nation 6% ====
+label      : Celebrity Entertainment  [llm]   second check: Celebrity Entertainment News (similarity 0.67)
+description: Recent news covering celebrities' personal milestones, project announcements, and industry happenings.
+subtopics  : Relationships & Weddings, Film & TV Projects, Music Collaborations
+status     : approved   flags: -
+most central titles:
+   - [Express Tribune] Jason Segel pops the question and Kayla Radomski said “Forever Yes”
+   - [Express Tribune] Rihanna makes James Corden wait 8 years before finally joining him for duet in 'Smurfs'
+   - [Express Tribune] Sharon Stone on Another Simple Favor: 'I Loved Being Cast and Removed'
+   - [Express Tribune] 'Love Is Blind' stars Jax Guelli and Scott Stewart make relationship official after split
+   - [Express Tribune] Choreographer Paul Roberts, known for work with One Direction and Harry Styles, dies aged 52
+   - [Express Tribune] Margot Robbie discusses kissing scenes with Jacob Elordi in 'Wuthering Heights'
+random titles:
+   - [Express Tribune] The Epstein Files Exposed Nothing New, Fueling Conspiracy Theories and Disappointment
+   - [Express Tribune] The Fifth Wheel: Nikki Glaser, Brenda Song and Fortune Feimster join Kim Kardashian in Netflix comedy
+   - [Express Tribune] Ariana Grande gets emotional as ‘Eternal Sunshine’ tour ends and says goodbye to touring
+   - [Express Tribune] Aaron Taylor-Johnson leads Robert Eggers’ 'Werwulf' as Lily-Rose Depp eyes possible reunion in cast
+   - [Express Tribune] Zayn Malik and Louis Tomlinson’s Netflix docuseries uncertain after alleged physical altercation
+   - [Express Tribune] Apple to replace iPhone Duo devices over reported screen problems
+
+==== cluster 13 | 888 articles (3.5%) | sources: Express Tribune 35%, The Nation 30%, Arab News Pakistan 29% ====
+label      : Pakistan Financial Markets  [manual_override]   second check: Pakistan Economy (similarity 0.0)
+description: Articles reporting on the rise and fall of gold prices in Pakistan and international markets.
+subtopics  : Local Gold Rates, Global Gold Trends, Precious Metals Market
+status     : reviewed   flags: mixed_topics, unstable_label
+note       : Rupee, PSX, petrol and reserves, not only gold
+most central titles:
+   - [The Nation] Rupee sheds 19 paisa against dollar
+   - [Express Tribune] Gold prices decline by Rs4,400 in local market
+   - [The Nation] Gold prices drop in global and local markets after two-day pause
+   - [Business Recorder] Petrol price hiked by Rs2, HSD’s cut by Re1
+   - [The Nation] Rupee gains 12 paisas against dollar
+   - [Dawn] Profit-taking drags PSX into red
+random titles:
+   - [The Nation] PSX continues with bearish trend, loses 941 more points
+   - [Express Tribune] Foreign reserves rise by $23m
+   - [The Nation] PSX turns bearish, loses 5,405 points
+   - [Arab News Pakistan] Oman trade surplus steady at $4bn despite drop in oil, gas exports
+   - [Business Recorder] Palm oil posts weekly loss on sluggish demand
+   - [The Nation] Goods transporters announce fare hike after diesel price increase
+
+==== cluster 14 | 952 articles (3.8%) | sources: The Nation 50%, Express Tribune 30%, Arab News Pakistan 16% ====
+label      : Pakistan Floods and Weather  [manual_override]   second check: Pakistan Flood Crisis (similarity 0.2)
+description: News articles covering heavy monsoon rains, flooding events, alerts and disaster response across Pakistan.
+subtopics  : Flood Alerts, Disaster Management, River Levels
+status     : reviewed   flags: unstable_label
+note       : Rain, floods and weather alerts; second check label confirms the topic
+most central titles:
+   - [The Nation] A Wake-up Call
+   - [Express Tribune] Torrential rains trigger flooding across Pakistan, dam levels near capacity
+   - [Express Tribune] Rains trigger widespread flooding
+   - [Arab News Pakistan] Pakistan disaster authority warns of flooding risk as heavy rains forecast countrywide
+   - [Arab News Pakistan] Pakistan issues rain and flood alert for multiple regions from June 26–28
+   - [The Nation] NDMA issues heavy rains, fresh flood alert for several regions
+random titles:
+   - [The Nation] ATH declares emergency after severe weather in region
+   - [Arab News Pakistan] Series of Ethiopia earthquakes trigger evacuations
+   - [The Nation] 55 probationary officers deployed in flood-affected districts
+   - [The Nation] Meeting briefed on projects being implemented under KP-FRP
+   - [The Nation] Normalcy restored in Murree after heavy snowfall
+   - [The Nation] Public resources to be spent only on welfare of masses: Barakwal
+
+==== cluster 15 | 700 articles (2.8%) | sources: The Nation 55%, Express Tribune 28%, Arab News Pakistan 14% ====
+label      : Pakistan Civic Affairs  [manual_override]   second check: Pakistan Public Events (similarity 1.0)
+description: News articles covering a range of public gatherings, festivals, awareness fairs, and commemorations across the country.
+subtopics  : Religious Celebrations, Health Awareness Fairs, Cultural Festivals
+status     : reviewed   flags: similar_to_cluster_16
+note       : Merged with 16: both are civic and public-service news (events, awareness campaigns, hospitals, traffic) split from one larger cluster; likely confusable
+most central titles:
+   - [The Nation] Extensive arrangements made for Iftar gatherings at shrines: Auqaf Secretary
+   - [Express Tribune] NADRA organises Pak ID awareness programme
+   - [The Nation] Family planning fair held at Quaid-e-Azam Park
+   - [The Nation] 200 livestock distributed among needy women in Kot Addu
+   - [The Nation] Breast cancer awareness seminar held at KMC under Pink October
+   - [Express Tribune] Golra Railway Station offers serene retreat
+random titles:
+   - [Arab News Pakistan] New initiative boosts pilgrims’ Hajj experience
+   - [The Nation] Commissioner control room releases details of Muharram processions
+   - [Dawn] EPICURIOUS: BUN APPÉTIT
+   - [Business Recorder] 55th martyrdom anniversary: Tributes paid to Maj Muhammad Akram Shaheed
+   - [The Nation] BISP celebrates success in operation Bunyan-um-Marsoos
+   - [The Nation] Islamabad expo centre project launched ahead of 2027 SCO Summit
+
+==== cluster 16 | 937 articles (3.7%) | sources: The Nation 75%, Express Tribune 19%, Arab News Pakistan 4% ====
+label      : Pakistan Civic Affairs  [manual_override]   second check: Public Health Initiatives (similarity 0.5)
+description: Articles about government projects and programs aimed at improving health, transport, digital, and other public services.
+subtopics  : Health Infrastructure, Transport & Safety, Digital Governance
+status     : reviewed   flags: similar_to_cluster_15
+note       : Merged with 15 (same label on purpose)
+most central titles:
+   - [Express Tribune] Assistive devices distributed
+   - [The Nation] DI Khan blood centre steps up drive to promote voluntary donation
+   - [The Nation] Digitalization, monitoring system of KP Population Dept reviewed
+   - [Express Tribune] Modern hospital opens in Chakwal
+   - [Express Tribune] Pindi to revamp health centres by year-end
+   - [The Nation] First-ever road safety theme park inaugurated at PU
+random titles:
+   - [The Nation] CTO Virk reviews traffic, security at duty points, issues directions
+   - [The Nation] District Sukkur judicial facilities upgraded under CJP’s vision
+   - [Express Tribune] Karachi police issue security alert for Friday prayers
+   - [The Nation] Commissioner Sargodha reviews Suthra Punjab Programme activities
+   - [The Nation] Commissioner reviews progress on development schemes
+   - [The Nation] Mian Amer Mahmood calls for better governance, public service delivery
+
+==== cluster 17 | 467 articles (1.9%) | sources: Express Tribune 40%, Arab News Pakistan 20%, The Nation 19% ====
+label      : Technology and AI  [manual_override]   second check: Artificial Intelligence (similarity 0.0)
+description: Articles focusing on technology companies, AI, and related policy, legal, and safety challenges.
+subtopics  : AI Governance, Big Tech Antitrust, Data & Safety
+status     : reviewed   flags: mixed_topics, unstable_label
+note       : Covers AI, Microsoft outage, Tesla recall, Meta and antitrust, not only regulation
+most central titles:
+   - [Express Tribune] Microsoft declares 'Code Red' after historic outage, internal memos show
+   - [BBC] Keep AI under human control or risk extinction, Anthropic investor warns
+   - [Express Tribune] Tesla and others begin record vehicle recall in China
+   - [Arab News Pakistan] Meta says to train AI models on public data of European users
+   - [Arab News Pakistan] US government lifts restrictions on powerful AI models, Anthropic says
+   - [BBC] Anthropic investor warns of 'human extinction' threat from AI
+random titles:
+   - [Express Tribune] Claude, ChatGPT, Grok and Microsoft email recover after disruption
+   - [Arab News Pakistan] What We Are Reading Today: Open Space by David Ariosto
+   - [Guardian] Googlebook review: Google’s new laptops are woefully underbaked
+   - [Arab News Pakistan] Meta CEO Mark Zuckerberg takes the stand in historic antitrust trial
+   - [Express Tribune] Importing China model beyond CPEC
+   - [CS Monitor] In an age of disruption, Warren Buffett practiced patience
+
+==== cluster 18 | 617 articles (2.5%) | sources: Arab News Pakistan 38%, Express Tribune 24%, The Nation 18% ====
+label      : Western Politics and Policy  [manual_override]   second check: Trump Administration Policies (similarity 0.0)
+description: Articles covering recent decisions and reforms by governments on immigration, energy, fiscal and social policies.
+subtopics  : Immigration Policy, Energy Projects, Fiscal/Budget Measures
+status     : reviewed   flags: unstable_label
+note       : Politics and policy news from US, UK, France and Colombia
+most central titles:
+   - [Arab News Pakistan] Newsom floats cutting free health care for some migrants in California
+   - [Arab News Pakistan] Trump suspends green card lottery program that let Brown University, MIT shootings suspect into US
+   - [Guardian] Slashing foreign aid could be disastrous
+   - [Arab News Pakistan] Trump moves with dizzying speed on his to-do list. But there are warning signs in his first month
+   - [Express Tribune] Americans worry about next meal as shutdown enters second month
+   - [BBC] Decision on Rosebank oil field likely to be pushed into next year
+random titles:
+   - [Arab News Pakistan] France PM edges closer to forcing budget through without a vote
+   - [Arab News Pakistan] Le Pen supporters rally in Paris, turning a protest into a populist show of force
+   - [Guardian] Future of large hydroelectric power project in Scottish Highlands in doubt
+   - [Arab News Pakistan] Colombia’s first lady rejects allegations of quake aid mismanagement
+   - [Express Tribune] UK's Starmer expels four Labour lawmakers after welfare reforms rebellion
+   - [BBC] Newspaper headlines: 'Letby doc court claim probe' and PM's 'undisclosed' Man City meetings

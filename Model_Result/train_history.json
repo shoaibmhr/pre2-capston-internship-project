@@ -1,0 +1,69 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.205,
+      "val_loss": 0.4817,
+      "val_accuracy": 0.8567,
+      "val_f1_macro": 0.8476,
+      "seconds": 121.9
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3514,
+      "val_loss": 0.4598,
+      "val_accuracy": 0.8747,
+      "val_f1_macro": 0.8678,
+      "seconds": 125.4
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2091,
+      "val_loss": 0.4059,
+      "val_accuracy": 0.8807,
+      "val_f1_macro": 0.8711,
+      "seconds": 127.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1258,
+      "val_loss": 0.3981,
+      "val_accuracy": 0.8947,
+      "val_f1_macro": 0.8879,
+      "seconds": 128.2
+    }
+  ],
+  "best_val_f1_macro": 0.8879,
+  "epochs_run": 4,
+  "seconds": 505.2,
+  "device": "cuda",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "data_dir": "Train-Test_Data",
+      "out_dir": "Model_Result"
+    },
+    "model": {
+      "name": "roberta-base",
+      "max_length": 192
+    },
+    "train": {
+      "epochs": 4,
+      "batch_size": 32,
+      "eval_batch_size": 128,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_grad_norm": 1.0,
+      "use_class_weights": true,
+      "early_stopping_patience": 2,
+      "fp16": true,
+      "num_workers": 2,
+      "save_fp16_weights": true
+    },
+    "test": {
+      "top_confusions": 10,
+      "max_misclassified_saved": 1000
+    }
+  }
+}

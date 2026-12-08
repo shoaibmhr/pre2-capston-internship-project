@@ -1,0 +1,9 @@
+2026-12-07 11:39:57,208 | INFO | HTTP Request: GET https://huggingface.co/api/models/roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-07 11:39:57,250 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base "HTTP/1.1 200 OK"
+2026-12-07 11:39:59,453 | INFO | HTTP Request: GET https://huggingface.co/api/models/roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-07 11:39:59,498 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base "HTTP/1.1 200 OK"
+2026-12-07 11:39:59,541 | INFO | HTTP Request: GET https://huggingface.co/api/models/roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-07 11:39:59,583 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-07 11:39:59,626 | INFO | HTTP Request: GET https://huggingface.co/api/models/roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-07 11:39:59,668 | INFO | HTTP Request: GET https://huggingface.co/api/models/FacebookAI/roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-07 11:40:08,650 | INFO | TEST | accuracy 0.9097 | macro-F1 0.9024 | weighted-F1 0.9096

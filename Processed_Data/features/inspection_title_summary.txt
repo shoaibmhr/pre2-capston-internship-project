@@ -1,0 +1,152 @@
+Manual inspection sample: KMeans k=15 on the selected embeddings (seeded, 8 random titles per cluster)
+
+
+=== cluster 0 | 2738 articles (10.9%) | sources: The Nation 66%, Express Tribune 24%, Arab News Pakistan 8% ===
+  [The Nation] Women agri workers demand protection of labour rights
+  [Express Tribune] Punjab, K-P police boost border security
+  [Express Tribune] Hari Singh Nalwa Corner opens at UoH
+  [Arab News Pakistan] Punjab imposes curbs ahead of Basant kite festival’s return after 18-year hiatus
+  [The Nation] Security measures tightened for Shab-e-Barat
+  [Dawn] Fourth polio case from Bannu takes countrywide tally to 12
+  [The Nation] SHRC trains police officials in Human Rights education
+  [The Nation] IGP reviews tourists’ security measures at Babusar Top, Naran
+
+=== cluster 14 | 2365 articles (9.4%) | sources: Express Tribune 77%, Arab News Pakistan 8%, The Nation 6% ===
+  [Express Tribune] Drake’s ICEMAN ice block joins 10 legendary music marketing stunts
+  [Express Tribune] Fashion Hacks That Instantly Make Your Outfit Look More Expensive
+  [Express Tribune] Andrew Garfield says billionaires should be 'scared shitless' by 'The Uprising'
+  [Express Tribune] Eminem fans express disappointment over reported Kid Rock Christian album feature
+  [Guardian] Russell Brand to appeal against conviction for rape and sexual assault
+  [The Nation] Coin portrait of late Queen draws criticism in Australia
+  [Express Tribune] Dark times under Syria's Assad family hit Arab screens
+  [The Nation] Gloria Steinem’s Legacy
+
+=== cluster 9 | 2204 articles (8.8%) | sources: Arab News Pakistan 30%, Express Tribune 28%, The Nation 19% ===
+  [Express Tribune] OpenAI quietly unveils new ChatGPT capabilities in latest update
+  [Arab News Pakistan] Measles jumps borders in North America with outbreaks in Canada, Mexico and US
+  [Arab News Pakistan] Biden launches a fundraising push to build his presidential library in Delaware
+  [Express Tribune] Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft
+  [Guardian] Will binning humanities for ‘AI, finance and fake news’ really prepare young people for real life? | Zoe Willi
+  [Guardian] Country diary: A little bit of blue – right where a legend of comedy once stood
+  [Express Tribune] Dasu project to start generation in 2027
+  [Arab News Pakistan] US senators pit Kennedy against Trump on vaccine policy. Democrats, medical groups call for his resignation
+
+=== cluster 1 | 1914 articles (7.6%) | sources: The Nation 43%, Express Tribune 33%, Arab News Pakistan 21% ===
+  [Express Tribune] KWSC raises water, sewerage charges by 7.05%
+  [Arab News Pakistan] Pakistan remittance inflows to stay resilient after IMF-backed incentive cuts, industry says
+  [The Nation] Pakistan, Rwanda to deepen ties in key sectors
+  [Express Tribune] Experts discuss Islamic economics at QAU moot
+  [The Nation] Al Baraka Bank (Pakistan) holds webinar in Sialkot
+  [Arab News Pakistan] Pakistan repays $1.43 billion debt amid stable external buffers, improved liquidity — official
+  [Express Tribune] Pakistan eyes Saudi investment in technology
+  [The Nation] RDA proposes Rs8.76bn budget for 2026-27
+
+=== cluster 7 | 1905 articles (7.6%) | sources: The Nation 51%, Express Tribune 38%, Arab News Pakistan 7% ===
+  [The Nation] Pannun predicts Khalistan independence by 2047, calls for ‘Balkanization’ of India
+  [Dawn] Enforcement of disability laws sought
+  [The Nation] Aug 5 darkest day in history of state of Jammu and Kashmir: Butt
+  [The Nation] No formal talks underway with fed govt about Imran’s release: Saif
+  [The Nation] DPM reviews progress on privatization of public sector entities
+  [Express Tribune] SHC questions disparity as tanker water flows but supply lines run dry
+  [The Nation] PM forms committee to review Telecommunication Bill
+  [The Nation] PHC CJ’s help sought for inherited property rights
+
+=== cluster 3 | 1784 articles (7.1%) | sources: The Nation 36%, Express Tribune 34%, Arab News Pakistan 25% ===
+  [Dawn] Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case
+  [Arab News Pakistan] Pastor, bride among 26 kidnapped as Nigeria reels from raids
+  [The Nation] The Silent Spread of Digital Gambling
+  [The Nation] Mir Raza case commission to seek written responses from senior police officers
+  [The Nation] ICT police arrest 22 outlaws
+  [Express Tribune] Lahore court grants five-day physical remand of four in alleged foreign women assault case
+  [Express Tribune] K-P halts salaries over ghost employees
+  [Express Tribune] Mazari among nine indicted in May 9 case
+
+=== cluster 11 | 1773 articles (7.1%) | sources: The Nation 46%, Express Tribune 27%, Arab News Pakistan 25% ===
+  [Dawn] Dar, Araghchi hold talks on sidelines of Doha Forum
+  [The Nation] Staying the Course
+  [Express Tribune] Pakistan, Russia JWG discusses terrorism threat
+  [Express Tribune] Golden Temple attack claim snubbed
+  [The Nation] Pakistan to host first SCO coordinators’ meeting today
+  [Express Tribune] PM, CDF Munir affirm 'all out support' to both sides for peace agreement
+  [The Nation] Nawaz Sharif credits civil-military leadership for boosting Pakistan’s global image
+  [The Nation] Pakistan’s F-16s arrive in Saudi Arabia for combat exercise
+
+=== cluster 4 | 1752 articles (7.0%) | sources: Arab News Pakistan 35%, The Nation 32%, Express Tribune 27% ===
+  [Arab News Pakistan] Japan’s aging atomic bomb survivors speak out against nuclear weapons
+  [The Nation] Two killed, three injured in Karachi road accident
+  [Business Recorder] US F-16 pilot in good condition after fighter downed near Iran, US military says
+  [Arab News Pakistan] Thailand launches airstrikes along border with Cambodia as tensions reignite
+  [The Nation] Thousands evacuated as Japan’s biggest fire in decades continues to burn
+  [The Nation] Couple rescued from river water
+  [Express Tribune] Marital issues pushed teacher to jump into sea with kids
+  [Arab News Pakistan] Medics say 11 wounded in Iran missile strike on Israeli village
+
+=== cluster 2 | 1555 articles (6.2%) | sources: Arab News Pakistan 59%, Express Tribune 18%, The Nation 17% ===
+  [Arab News Pakistan] Trump withdraws US from dozens of international and UN entities
+  [Express Tribune] ‘No Plan B’: Bilawal warns of fallout if US-Iran talks fail
+  [Arab News Pakistan] Russia and Ukraine step up the war on eve of peace talks
+  [Arab News Pakistan] Putin says more needs to be done to clean up Black Sea oil spill
+  [Arab News Pakistan] China’s Xi to visit Egypt from Sunday, says foreign ministry
+  [Arab News Pakistan] Iran proposes regional currency to boost trade
+  [Express Tribune] IRG tell ships passage through Strait of Hormuz 'not allowed', EU naval mission official says
+  [Express Tribune] Austria rejects US request to use its airspace for Iran-related military operations
+
+=== cluster 6 | 1506 articles (6.0%) | sources: Arab News Pakistan 91%, The Nation 5%, Express Tribune 3% ===
+  [Arab News Pakistan] Saudi Embassy in US participates in Sports Diplomacy Summit
+  [Arab News Pakistan] Manga Productions empowers Saudi voice actors with dubbing contest
+  [Arab News Pakistan] Iraqi voters weigh familiar choices as they choose a new parliament
+  [Arab News Pakistan] Turki Alalshikh announces Riyadh Season to host 2026 Ethnosport Cultural Festival
+  [Arab News Pakistan] AI, digital payments and youth fueling Saudi Arabia’s e-commerce boom
+  [Arab News Pakistan] Motor Mania GT to debut as support series for Aramco F4 Saudi Arabian Championship
+  [Arab News Pakistan] $2bn joint venture to bring iconic Atlantis, One&Only brands to Saudi Arabia
+  [Arab News Pakistan] PIF lifts US holdings to $23.8bn, exits tech and moves into chips, healthcare
+
+=== cluster 12 | 1393 articles (5.6%) | sources: Arab News Pakistan 74%, Express Tribune 13%, The Nation 10% ===
+  [Arab News Pakistan] Israeli airstrikes on Gaza kill at least 20 people, Palestinian medics say
+  [Arab News Pakistan] Syrians begin fasting during first Ramadan without Assad family rule in decades
+  [Arab News Pakistan] Palestinian NGO condemns Israeli act of ‘revenge’ after prisoner abuse video
+  [Arab News Pakistan] Lebanese president rules out normalization with Israel
+  [Arab News Pakistan] Syria authorities release detained Kurdish pastor: church official
+  [Arab News Pakistan] US senators push for improved press access in Gaza
+  [Arab News Pakistan] Troop cuts will not disrupt work with Lebanese army, says commander of UN peacekeepers
+  [Arab News Pakistan] Millions pledged to Syrian-Australian hero who stopped Bondi gunman
+
+=== cluster 5 | 1225 articles (4.9%) | sources: Arab News Pakistan 49%, Express Tribune 29%, The Nation 8% ===
+  [Arab News Pakistan] Wimbledon plan to honor Murray with statue
+  [Arab News Pakistan] Team Liquid’s Magnus Carlsen claims back-to-back chess titles at Esports World Cup
+  [Express Tribune] NBA Draft Lottery 2025 results today: Dallas Mavericks win 1st pick despite 1.8% chance
+  [Arab News Pakistan] Saudi professional esports team Falcons Vega wins UK women’s tournament Red Bull Instalock
+  [Guardian] F1 season finale, big Premier League derbies and NFL action – follow with us
+  [Arab News Pakistan] A Ronaldo international retirement could prove a blessing for Al-Nassr
+  [Arab News Pakistan] Djokovic tames Alcaraz; Sabalenka keeps Melbourne hat trick alive
+  [The Nation] Lewandowski hints at Poland farewell after World Cup playoff heartbreak
+
+=== cluster 8 | 1072 articles (4.3%) | sources: The Nation 44%, Express Tribune 32%, Arab News Pakistan 21% ===
+  [Arab News Pakistan] Pakistan win toss, bat against India in key Champions Trophy clash
+  [The Nation] A Proud Return
+  [The Nation] Bangladesh announce squad for first two T20Is against Ireland
+  [Express Tribune] HBL PSL X: Lahore Qalandars opt to bat first against struggling Multan Sultans
+  [The Nation] Abid/Muzammil, Abubakar/Nael excel in ITF Futures M-15 Leg-1
+  [Arab News Pakistan] India win toss and bowl first against England in first T20 as fit-again Shami left out
+  [The Nation] Boycott Politics
+  [The Nation] Karachi Basketball C’ship 2025 announced
+
+=== cluster 10 | 987 articles (3.9%) | sources: The Nation 50%, Express Tribune 30%, Arab News Pakistan 16% ===
+  [The Nation] Islamabad under grip of gusty winds, Met Office advises precautions
+  [The Nation] NDMA warns of heatwave, rain expected in northern regions
+  [The Nation] Residents embrace mint lemonade as summer beverage amid scorching heat
+  [The Nation] Heavy rain triggers flooding in city
+  [Arab News Pakistan] Pakistan monsoon death toll rises to 47 after six more killed in northwest
+  [The Nation] PIDE seminar calls for gender-sensitive disaster response in flood-hit areas
+  [The Nation] PMD forecasts cold, dry weather across country
+  [The Nation] Rain, thunderstorms and snowfall expected across upper parts of Pakistan from Thursday
+
+=== cluster 13 | 916 articles (3.7%) | sources: Express Tribune 34%, The Nation 30%, Arab News Pakistan 29% ===
+  [Express Tribune] US economy flirts with recession
+  [Express Tribune] Govt raises Rs1.09tr via securities
+  [Arab News Pakistan] Pakistan’s Gulf trade deficit nearly halves as energy imports plunge in July
+  [The Nation] Fuel prices may come down if global oil rates remain stable
+  [Arab News Pakistan] Western pressure to hit Asian buying of Russian oil from December, sources say
+  [Arab News Pakistan] In Dubai’s Gold Souk, bullion’s record run brings little joy for jewellers
+  [Express Tribune] Govt raises Rs498b via T-bills as yields rise
+  [Arab News Pakistan] Oil Updates — prices set to drop for a 2nd week over US-China trade war concerns

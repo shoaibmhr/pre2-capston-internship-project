@@ -1,0 +1,14 @@
+@'
+venv/
+.env
+__pycache__/
+*.pyc
+*.pt
+*.npy
+*.db
+logs/
+Model_Result/checkpoint/
+Experiments/
+*.csv
+!*_sample.csv
+'@ | Set-Content -Encoding utf8 .gitignorefacts.txt

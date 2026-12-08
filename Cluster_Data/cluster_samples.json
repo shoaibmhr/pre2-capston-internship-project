@@ -1,0 +1,1655 @@
+[
+  {
+    "cluster_id": 12,
+    "size": 2335,
+    "share": 0.0931,
+    "sources": {
+      "Express Tribune": 0.767,
+      "Arab News Pakistan": 0.083,
+      "The Nation": 0.057,
+      "Guardian": 0.054
+    },
+    "top_terms": [
+      "film",
+      "new",
+      "fans",
+      "season",
+      "set",
+      "release",
+      "series",
+      "music",
+      "album",
+      "instagram",
+      "family",
+      "2026"
+    ],
+    "samples": [
+      {
+        "article_id": "9dfdc32a3dcde017",
+        "title": "Colleen Hoover returns to Instagram, removes It Ends with Us stars amid legal drama",
+        "summary": "Colleen Hoover returned to Instagram on February 12 after briefly deactivating her account on January 22. She removed photos of Blake Lively and Justin Baldoni, who are involved in a legal dispute over the It Ends with Us movie adaptation. Hoover had previously supported Lively, but her removal of t"
+      },
+      {
+        "article_id": "130cba086919337a",
+        "title": "Bad Bunny, Brooklyn Beckham and Binface: 15 pop culture moments that defined 2026",
+        "summary": "Brooklyn Beckham's statement about falling out with his family and Victoria Beckham's fragrances being sold in Poundland were major viral moments in 2026. Bad Bunny's Grammy win and subsequent Super Bowl performance also went viral. Taylor Swift's wedding remained private, with no official photos sh"
+      },
+      {
+        "article_id": "6c173f5d861a5d4c",
+        "title": "Nick Lachey supports Taylor Swift in Jason Kelce’s cat allergy debate",
+        "summary": "Nick Lachey supports Taylor Swift in Jason Kelce’s cat allergy debate while promoting Purina’s new campaign. The debate centers around managing relationship challenges when one partner is allergic to cats. Lachey notes that Swift’s playful approach to the issue has made it viral. He emphasizes the i"
+      },
+      {
+        "article_id": "a86d094ba96d8b1f",
+        "title": "Julianne Moore says she no longer wants to star in movies 'with explosions and guns'",
+        "summary": "Julianne Moore is reconsidering her film choices, expressing a preference for emotionally driven stories over action-heavy movies with violence and destruction. Speaking at the Cannes Film Festival, she noted that when the world is experiencing difficulties, she does not want to watch such content. "
+      },
+      {
+        "article_id": "af2cb277eb7bdcd8",
+        "title": "Maitland Ward attributes her career shift for newfound respect",
+        "summary": "Maitland Ward, formerly known for roles in Boy Meets World and The Bold and the Beautiful, discusses how her transition to the adult film industry has brought her more respect and empowerment. In an interview with Fox News, she explains that people are now more respectful and positive about her stor"
+      },
+      {
+        "article_id": "dc3dbd14d655bec4",
+        "title": "Bella Hadid joins Met Gala critics over Jeff Bezos and Lauren Sánchez's sponsorship",
+        "summary": "Bella Hadid engaged with criticism of the 2026 Met Gala by liking an Instagram video that criticized Jeff Bezos and Lauren Sánchez's sponsorship. The video highlighted concerns about Bezos's political affiliations and Amazon's labor practices. Activist groups have protested the sponsorship, with one"
+      },
+      {
+        "article_id": "c2ae6c1ebefc463b",
+        "title": "D4vd case expands as ‘two Celestes’ theory gains attention online",
+        "summary": "A viral theory suggesting two women named Celeste are linked to singer D4vd has gained attention following the discovery of a body in his Tesla on September 8, 2025. The first Celeste is 15-year-old Celeste Rivas, who went missing in 2024 and was recently identified by her family. The second Celeste"
+      },
+      {
+        "article_id": "f93a16a2f9732639",
+        "title": "Finn Wolfhard to host ‘SNL’ January return, A$AP Rocky set as musical guest",
+        "summary": "Finn Wolfhard will host the January return of Saturday Night Live, with A$AP Rocky performing as the musical guest. The show will air on January 17 after its holiday break. This marks Wolfhard's hosting debut and A$AP Rocky's first official musical guest appearance on the series. Wolfhard previously"
+      },
+      {
+        "article_id": "8102c66409a35a77",
+        "title": "Gilgit-Baltistan to host seven-day Frozen Fairy Tale Festival",
+        "summary": "The Frozen Fairy Tale Festival will run from January 15 to 25, 2025, in Gilgit-Baltistan. Organized by the Tourism and Culture Department with local partners, the festival includes winter sports, cultural shows, ice sculptures, and local food. It aims to showcase the region’s natural beauty and cult"
+      },
+      {
+        "article_id": "c44bcb8bea93cc29",
+        "title": "Live content unites Netflix fans worldwide",
+        "summary": "Netflix has expanded its live content offerings, including major sporting events and fan events like Tudum, which showcases upcoming shows. The first Tudum event was held in Brazil in 2020, drawing 50,000 attendees, and the 2023 event attracted 35,000. For 2025, the event moved to Los Angeles. Tudum"
+      },
+      {
+        "article_id": "ccea35ca8cfaa996",
+        "title": "Ben Affleck opens up about 'Animals', Matt Damon and being a ‘tarnished leading man’",
+        "summary": "Ben Affleck discusses his new film Animals, which he stars in, directs, and co-writes. The movie reunites him with Matt Damon behind the scenes through their production company, Artists Equity. Affleck explains that he understands why Damon left the project to work on Christopher Nolan's The Odyssey"
+      },
+      {
+        "article_id": "a27535a664e6f7da",
+        "title": "‘Baywatch’ reboot trailer brings back beach rescues and slow-motion runs",
+        "summary": "Fox has released a trailer for the Baywatch reboot, set to premiere in January. The trailer features Stephen Amell as Hobie Buchannon, leading a rescue mission and performing dramatic stunts. Megan Thee Stallion also appears. The series follows Hobie and his daughter Charlie, who trains to become a "
+      }
+    ]
+  },
+  {
+    "cluster_id": 1,
+    "size": 1682,
+    "share": 0.067,
+    "sources": {
+      "The Nation": 0.51,
+      "Express Tribune": 0.384,
+      "Arab News Pakistan": 0.073,
+      "Dawn": 0.019
+    },
+    "top_terms": [
+      "court",
+      "pti",
+      "khan",
+      "government",
+      "imran",
+      "pakistan",
+      "party",
+      "imran khan",
+      "high court",
+      "minister",
+      "constitutional",
+      "justice"
+    ],
+    "samples": [
+      {
+        "article_id": "74c55720722bbf9f",
+        "title": "PTI demands facilities for Imran as per Jail Manual, SC judgment",
+        "summary": "PTI lawmakers from Khyber-Pakhtunkhwa demanded facilities for Imran Khan in line with the jail manual and Supreme Court judgments, while calling for the disclosure of the whereabouts of detained party leaders. The meeting in Islamabad discussed Imran Khan’s health, arrests, and the political situati"
+      },
+      {
+        "article_id": "b01a2cff78dd7a4d",
+        "title": "Grievance Lost",
+        "summary": "Pakistan Tehreek-e-Insaf (PTI) claimed for months that the government was denying them access to their incarcerated leader, Imran Khan, but now that the Islamabad High Court has allowed twice-weekly meetings, PTI leaders have failed to fully utilize this opportunity. Initially, the party's top figur"
+      },
+      {
+        "article_id": "e6dd6626ff03beb0",
+        "title": "Opposition leader in NA seeks SC review of May 9 trials",
+        "summary": "Omar Ayub Khan, leader of Pakistan Tehreek-e-Insaf (PTI) and Leader of the Opposition in the National Assembly, has requested the Chief Justice of Pakistan to review trials related to May 9 violence, alleging they have become a means of political persecution rather than justice. Ayub claims the tria"
+      },
+      {
+        "article_id": "e63f9220fe2f9581",
+        "title": "PM constitutes committee to address opposition's charter of demands: Sanaullah",
+        "summary": "Prime Minister Shehbaz Sharif has formed a committee to address the opposition's charter of demands, which includes forming inquiry commissions for the May 9th and November 26th incidents. The Advisor on Political Affairs, Rana Sanaullah, stated that the cases related to the May 9th incident are alr"
+      },
+      {
+        "article_id": "d8bcabe56beeb9c6",
+        "title": "Minister demands transparency over Imran's health",
+        "summary": "Khyber-Pakhtunkhwa Minister for Information and Public Relations Shafi Jan expressed concern over Imran Khan's health and demanded transparency. Jan criticized the federal and Punjab governments for restricting access to Imran Khan and keeping him in solitary confinement. PTI members plan to stage a"
+      },
+      {
+        "article_id": "9bb549d111c2d9ef",
+        "title": "PTI launches lawyers’ movement against proposed 27th Amendment",
+        "summary": "Asad Qaiser, leader of Pakistan Tehreek-e-Insaf (PTI), launched a lawyers’ movement against the proposed 27th Constitutional Amendment, calling it a threat to democracy and provincial autonomy. He also criticized the disqualification of PTI lawmakers and alleged public humiliation of parliamentarian"
+      },
+      {
+        "article_id": "d1c64d333741f054",
+        "title": "Libya’s UN Mission forms panel to propose ways to solve election impasse",
+        "summary": "The committee's proposals will be submitted to UNSMIL for consideration in the next phase of the political process. The committee aims to develop technically sound and politically viable proposals to resolve contentious issues hindering elections. Members were selected based on their expertise and a"
+      },
+      {
+        "article_id": "c39dedd57625bf66",
+        "title": "Pakistanis holding valid travel documents should not be offloaded from any aircraft: Mohsin",
+        "summary": "Interior Minister Mohsin Naqvi instructed the Federal Investigation Agency to ensure that Pakistanis with valid travel documents are not offloaded from any aircraft. This directive followed social media reports alleging that passengers with valid documents were being barred from traveling abroad. Na"
+      },
+      {
+        "article_id": "1d37932946feab21",
+        "title": "Reset or another political ploy?",
+        "summary": "Naqvi, a key figure in Pakistan's political system, admitted that the current governance model is \"tardy\" and a \"total flop,\" calling for an urgent \"reset\" supported by all political forces. He acknowledged that young people cannot be appeased with mere financial distributions, questioning the PPP's"
+      },
+      {
+        "article_id": "d52062df7cef4493",
+        "title": "Minister Tariq invites PTI to join parliamentary committee on electoral reforms",
+        "summary": "Federal Minister for Parliamentary Affairs Dr Tariq Fazal Chaudhry invited Pakistan Tehreek-e-Insaf (PTI) to join the parliamentary committee on electoral reforms, urging the party to contribute actively rather than just make demands. He held meetings with PTI's chief whip in the National Assembly a"
+      },
+      {
+        "article_id": "cba277e704066952",
+        "title": "Opposition to hold multiparty moot amid ‘censorship’",
+        "summary": "The Tehreek-i-Tahafuz Ayeen-i-Pakistan (TTAP) decided to hold a multi-party conference in mid-December, demanding the hospitalization of Imran Khan and Bushra Bibi, and the release of Maulana Fazlur Rehman. The National Assembly was unable to conduct business due to a lack of quorum and opposition c"
+      },
+      {
+        "article_id": "051f9c28ca0f9adc",
+        "title": "KP governor asks CM Afridi to resign over moral grounds",
+        "summary": "Khyber Pakhtunkhwa Governor Faisal Karim Kundi criticized the provincial government for focusing on political activities rather than addressing governance, terrorism, and public issues. He called on Chief Minister Sohail Afridi to resign, citing a lack of moral courage. The Governor emphasized the n"
+      }
+    ]
+  },
+  {
+    "cluster_id": 3,
+    "size": 1663,
+    "share": 0.0663,
+    "sources": {
+      "The Nation": 0.431,
+      "Express Tribune": 0.334,
+      "Arab News Pakistan": 0.21,
+      "Business Recorder": 0.014
+    },
+    "top_terms": [
+      "pakistan",
+      "billion",
+      "economic",
+      "minister",
+      "government",
+      "million",
+      "growth",
+      "investment",
+      "sector",
+      "development",
+      "tax",
+      "aims"
+    ],
+    "samples": [
+      {
+        "article_id": "f6241893c79cdb10",
+        "title": "Pakistan deputy PM directs authorities to finalize investment proposals with ‘friendly countries’",
+        "summary": "Pakistan's Deputy Prime Minister Ishaq Dar directed authorities to finalize investment proposals with friendly countries during a meeting on potential investments in infrastructure, petroleum, trade, and IT sectors. The SIFC was established in 2023 to attract investment in various sectors from count"
+      },
+      {
+        "article_id": "06f179577b92a93c",
+        "title": "Pakistan targets $100b in annual exports by 2035 through trade reforms",
+        "summary": "Pakistan aims to achieve $100 billion in annual exports by 2035 through trade reforms and improved market access. The government is implementing various policies, including the National Tariff Policy 2025-30, which aims to rationalize duties and reduce customs duties to 15%. Efforts are also being m"
+      },
+      {
+        "article_id": "b61c0697472447f1",
+        "title": "Pakistan to achieve around 4pc growth, claims finance minister",
+        "summary": "Finance Minister Muhammad Aurangzeb stated that Pakistan aims to achieve around 4% economic growth and is actively involved in diplomatic efforts to sustain the ceasefire between the United States and Iran. He highlighted Pakistan's role in regional stability and noted that remittances have been str"
+      },
+      {
+        "article_id": "109372ef459e46d2",
+        "title": "Pakistan seeks US tariff access, taps Mideast funds as it re-engages global markets",
+        "summary": "Pakistan's finance minister reports that the country is re-engaging with global financial markets, having secured $1 billion in commercial financing from the Middle East and planning to issue Panda and Eurobonds. The minister also discusses ongoing talks with the U.S. for preferential tariff access."
+      },
+      {
+        "article_id": "abc663f370992872",
+        "title": "Pakistan invites investments from Saudi Arabia, China, US in $6 trillion minerals sector",
+        "summary": "Prime Minister Shehbaz Sharif invited international investors, including from Saudi Arabia, China, and the US, to Pakistan's mineral sector during a two-day investment forum, aiming to harness $6 trillion worth of natural resources. Pakistan seeks to increase its mineral sector's contribution to GDP"
+      },
+      {
+        "article_id": "e7b2cbff2d96b6b1",
+        "title": "Pakistan reaffirms commitment to economic reforms in briefing with Moody’s",
+        "summary": "Pakistan's Federal Finance and Revenue Minister, Muhammad Aurangzeb, briefed Moody’s on the country’s economic reforms, highlighting progress in stabilizing the economy and laying foundations for sustainable growth. The session covered macroeconomic outlook, fiscal measures, and structural reforms, "
+      },
+      {
+        "article_id": "8cd8b87955295c91",
+        "title": "Govt tightens PIA bidding terms",
+        "summary": "The government of Pakistan has tightened conditions for the privatization of Pakistan International Airlines (PIA), targeting only financially sound investors and barring provincial governments from bidding. Prospective buyers have until June 3 to express interest, with the aim of concluding a deal "
+      },
+      {
+        "article_id": "a335c50893c61799",
+        "title": "Pakistan footwear sector flags used imports as barrier to export growth",
+        "summary": "Pakistan's leather and footwear industry warns that rising imports of used shoes are distorting the domestic market and limiting export growth. The industry estimates that around 30-40% of the domestic market is supplied through these imports, many entering under the guise of used clothing. Domestic"
+      },
+      {
+        "article_id": "f5a135af0a20f713",
+        "title": "Air Link launches Xiaomi TVs in Pakistan through Select Technologies",
+        "summary": "Air Link Communication Ltd., through its subsidiary Select Technologies (Pvt) Ltd., has launched Xiaomi TVs in Pakistan. The launch event took place at the Lahore Expo Center and features a range of TVs including the Mini, Max, and A PRO series. Key features include advanced picture quality, high re"
+      },
+      {
+        "article_id": "31e53112b7cbbfe2",
+        "title": "KP govt faces criticism over motorcycle petrol relief payments",
+        "summary": "The Khyber Pakhtunkhwa government's motorcycle petrol relief program has faced criticism due to irregularities, including one beneficiary receiving only Rs100 instead of Rs2,200. Launched to assist 1.6 million motorcycle owners, the Rs3 billion scheme has seen only 17,658 registrations and 8,515 app"
+      },
+      {
+        "article_id": "cadd9176a38159e6",
+        "title": "CM Maryam Nawaz disburses Rs 61 billion in loans, spurs over 57,000 new businesses in Punjab",
+        "summary": "Punjab Chief Minister Maryam Nawaz has distributed Rs 61 billion in loans to over 107,000 individuals through the 'CM Punjab Asaan Karobar Finance' initiative within three months. This has resulted in the creation of 57,913 new businesses, with Rs23.91 billion in loan disbursements. Notably, 6,753 w"
+      },
+      {
+        "article_id": "e33eb5162802c9a3",
+        "title": "DRAP Needs Reform",
+        "summary": "Pakistan's pharmaceutical industry faces significant challenges that need addressing to enhance safety, quality, and affordability of medicines. Regulatory bodies, particularly the Drug Regulatory Authority of Pakistan (DRAP), must focus on clear processing timelines, consistent GMP interpretations,"
+      }
+    ]
+  },
+  {
+    "cluster_id": 10,
+    "size": 1615,
+    "share": 0.0644,
+    "sources": {
+      "Arab News Pakistan": 0.353,
+      "The Nation": 0.312,
+      "Express Tribune": 0.275,
+      "Guardian": 0.024
+    },
+    "top_terms": [
+      "killed",
+      "injured",
+      "people",
+      "died",
+      "attack",
+      "incident",
+      "police",
+      "near",
+      "occurred",
+      "rescue",
+      "dead",
+      "forces"
+    ],
+    "samples": [
+      {
+        "article_id": "2ed5c9b530dfd6c0",
+        "title": "Five killed, 10 hurt in ambush triggered by family feud",
+        "summary": "Five people were killed and ten injured in an ambush near Sabharwal Adda Aziz Bhatti Town in Sargodha, Pakistan, on Thursday. The attack, linked to a family feud, targeted a car returning from a court hearing. The attackers, armed with modern weapons, fired for over five minutes, killing three occup"
+      },
+      {
+        "article_id": "3ea2ee20996f11a9",
+        "title": "At least 17 killed in spate of attacks in northwest Pakistan",
+        "summary": "At least 17 people were killed in a series of attacks in northwest Pakistan, including two bomb blasts and a gunfight between police and militants. The first incident involved a suicide bombing at a religious college in Bajaur, killing eight police and injuring ten others, including a child. In anot"
+      },
+      {
+        "article_id": "1a31f053f91ad2ad",
+        "title": "Militants kill 12 in northwest Pakistan checkpoint blast, two rescuers in follow-up attack",
+        "summary": "Militants killed 12 people, including two women and a child, in a checkpoint explosion in northwestern Pakistan, claiming responsibility through the Pakistani Taliban. Two rescue workers died in a follow-up attack while transporting the wounded to hospital. The attacks occurred amid heightened tensi"
+      },
+      {
+        "article_id": "0e8a00338cf19c05",
+        "title": "10 terrorists killed in two K-P engagements",
+        "summary": "Security forces in Khyber-Pakhtunkhwa killed 10 terrorists from Fitna-Al-Khawarij on August 6. In the first encounter, eight terrorists were killed during a fire exchange in South Waziristan. In another encounter in Dir, two more terrorists were neutralized. Weapons and ammunition were recovered, an"
+      },
+      {
+        "article_id": "d99db32ced532d54",
+        "title": "Blast claimed by Daesh kills four in northwest Pakistan",
+        "summary": "At least four local government officials and police officers were killed in an explosion in Bajaur city, Khyber Pakhtunkhwa province, Pakistan, when their car was targeted in a market. The attack was claimed by Daesh's IS-K branch. Since the beginning of the year, around 300 people, mainly security "
+      },
+      {
+        "article_id": "001c76399a37c483",
+        "title": "Three injured as gunmen open fire on JUI-S provincial chief's vehicle in Hangu",
+        "summary": "Three people, including Maulana Abdul Khateeb's son and two grandchildren, were wounded when unidentified gunmen opened fire on his vehicle in Hangu, Khyber-Pakhtunkhwa. The injured were taken to a nearby hospital and are reported to be out of danger. JUI-S leader Maulana Abdul Haq Thani condemned t"
+      },
+      {
+        "article_id": "6ea516b78c43868c",
+        "title": "Six injured in accidents in Chiniot",
+        "summary": "Six people, including women, were injured in three separate accidents in Chiniot district. In the first accident, a chicken-laden truck overturned on Sahiwal Road, injuring two individuals. In the second accident, a dog ran in front of a motorcycle on Jhang Road, causing the motorcyclist and his fam"
+      },
+      {
+        "article_id": "eb077764a4bc2c6f",
+        "title": "Apartment building collapse in Turkiye kills 4 members of a family",
+        "summary": "A seven-story apartment building in Gebze, Turkey, collapsed, killing four members of the Bilir family and trapping the eldest sibling. The cause of the collapse is unknown, though local officials suggest it may be related to nearby metro construction. Rescue efforts saved the eldest child but found"
+      },
+      {
+        "article_id": "d2d2ee5f44c004d8",
+        "title": "Past in Perspective",
+        "summary": "British troops led by Brigadier-General Reginald Dyer opened fire on unarmed civilians in Amritsar's Jallianwala Bagh garden in 1919, resulting in hundreds of deaths and thousands of injuries. This event is remembered as a symbol of colonial brutality and continues to be a significant part of India'"
+      },
+      {
+        "article_id": "ccd5463cf64aa9b1",
+        "title": "National Guard shooting suspect served alongside US army in Afghanistan: US media",
+        "summary": "Rahmanullah Lakanwal, 29, wounded two National Guard soldiers near the White House before being shot and hospitalized. He was an Afghan who served alongside U.S. troops in Afghanistan and had recently arrived in the U.S. through Operation Allies Welcome. Lakanwal applied for asylum in 2024, which wa"
+      },
+      {
+        "article_id": "579bc55e90bb5fd7",
+        "title": "Turkiye says soldier died from fire on Iran border",
+        "summary": "A Turkish soldier was killed on October 31 while intervening in an illegal crossing at the Engin Mayin border post between Turkey and Iran. Both countries are investigating the incident. Turkish authorities began an investigation immediately and met with Iranian officials on November 3. Iran has als"
+      },
+      {
+        "article_id": "bf752790e370c9ae",
+        "title": "NA Speaker lauds armed forces for crushing Fitna al Khawarij in Lower Dir",
+        "summary": "National Assembly Speaker Sardar Ayaz Sadiq commended the security forces for eliminating ten members of Fitna al Khawarij in Lower Dir, expressing sorrow over the martyrdom of seven soldiers. He praised the armed forces for their commitment to national security and extended condolences to the famil"
+      }
+    ]
+  },
+  {
+    "cluster_id": 4,
+    "size": 1583,
+    "share": 0.0631,
+    "sources": {
+      "The Nation": 0.464,
+      "Express Tribune": 0.268,
+      "Arab News Pakistan": 0.246,
+      "Dawn": 0.014
+    },
+    "top_terms": [
+      "pakistan",
+      "minister",
+      "cooperation",
+      "regional",
+      "india",
+      "prime minister",
+      "prime",
+      "sharif",
+      "peace",
+      "foreign",
+      "security",
+      "shehbaz"
+    ],
+    "samples": [
+      {
+        "article_id": "82c1a580545d3610",
+        "title": "Pakistan expands diplomatic outreach to ease regional tensions: FO",
+        "summary": "Pakistan has intensified diplomatic efforts to promote peace and stability in the region, with Prime Minister Shehbaz Sharif holding contacts with leaders of Iran, Saudi Arabia, Qatar, and other countries. These interactions include meetings with Turkish President Recep Tayyip Erdoğan and Emir of Qa"
+      },
+      {
+        "article_id": "3e5d9a2ea395b23a",
+        "title": "Iran appreciates Pakistan's sincere mediation efforts to end conflict",
+        "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar held separate telephonic conversations with Iranian and Jordanian counterparts, focusing on regional peace and stability. During his call with Iran’s Foreign Minister, Araqchi appreciated Pakistan’s mediation efforts. Dar emphasized Pakistan’s com"
+      },
+      {
+        "article_id": "661c078efd7179e9",
+        "title": "Pakistan, China pledge joint diplomatic efforts to stabilize Middle East",
+        "summary": "Pakistan and China have pledged joint diplomatic efforts to stabilize the Middle East, emphasizing the need for an immediate ceasefire and resuming peace talks. Their commitment was reaffirmed during a phone call between Pakistan’s Deputy Prime Minister and Foreign Minister Ishaq Dar and Chinese For"
+      },
+      {
+        "article_id": "01386c1c9606162c",
+        "title": "Trump conveyed Pakistan's concerns over Iran-Israel war",
+        "summary": "Pakistan reiterated its opposition to a military solution to the Israel-Iran conflict during a meeting between US President Donald Trump and Field Marshal Syed Asim Munir at the White House. The Pakistani delegation likely conveyed Islamabad's concerns and stance on the conflict. Both leaders emphas"
+      },
+      {
+        "article_id": "7b4102d1a4e58384",
+        "title": "Pakistan earns global trust, respect: PM",
+        "summary": "Prime Minister Shehbaz Sharif credited Pakistan's diplomatic efforts for facilitating talks between Iran and the United States, marking the first such dialogue since 1979. He expressed gratitude to both countries for accepting Pakistan’s invitation and agreed to a ceasefire. Sharif highlighted Pakis"
+      },
+      {
+        "article_id": "a97942f1a9c3e577",
+        "title": "Pakistan PM to push for regional peace, highlight Palestine issue at UNGA session",
+        "summary": "Prime Minister Shehbaz Sharif will lead Pakistan's delegation at the upcoming United Nations General Assembly, focusing on regional peace, climate change, counterterrorism, and the Palestine issue. The UNGA session will take place amid ongoing conflicts in the Middle East, including tensions between"
+      },
+      {
+        "article_id": "1e1af381cfeba67d",
+        "title": "CJCSC holds high-level defence talks during Egypt visit: ISPR",
+        "summary": "General Sahir Shamshad Mirza, Pakistan’s CJCSC, visited Egypt for the third round of Pakistan-Egypt Defence and Security Talks, focusing on enhancing military ties through training, drills, and institutional cooperation. He met with key Egyptian officials including President el-Sisi and Minister Saq"
+      },
+      {
+        "article_id": "5682e0b8c0778447",
+        "title": "Bahrain elected to UN Security Council for 2026-2027 term, vows to be ‘voice for peace’",
+        "summary": "Bahrain was elected to the UN Security Council for the 2026-2027 term, joining Colombia, the Democratic Republic of the Congo, Latvia, and Liberia. The country's foreign minister emphasized Bahrain's commitment to peace and a two-state solution for the Palestinian issue, while also advocating for a "
+      },
+      {
+        "article_id": "e245bb260ce9774b",
+        "title": "Pakistan can learn from Indonesia’s zero-terrorist attack milestone: Expert",
+        "summary": "An Indonesian expert, Dr. Noor Huda Ismail, suggests Pakistan can learn from Indonesia's successful whole-of-society approach in countering violent extremism, which has resulted in a sustained period without terrorist attacks. Dr. Ismail emphasizes that radicalization is often driven by human needs "
+      },
+      {
+        "article_id": "9e257728c4388650",
+        "title": "Media's role in countering India’s false narratives was exemplary: DG ISPR",
+        "summary": "Pakistani media demonstrated professionalism and effectively countered Indian propaganda during recent conflicts, according to Lt Gen Ahmed Sharif Chaudhry. He emphasized that all acts of terrorism in Pakistan can be traced back to India’s negative mindset and resources. The armed forces, supported "
+      },
+      {
+        "article_id": "ec26edc9b7719eb7",
+        "title": "Bilawal terms ‘Marka-e-Haq’ a defining chapter in Pakistan’s history",
+        "summary": "Bilawal Bhutto Zardari described 'Marka-e-Haq' as a \"golden chapter\" in Pakistan's history during a commemorative ceremony in Karachi. The event marked one year since the conflict, attended by Sindh officials and military leaders. Bhutto highlighted national unity and resolve, while other speakers e"
+      },
+      {
+        "article_id": "62882edd32bb4579",
+        "title": "Maldives’ Chief of Defence Forces meets COAS Gen Asim Munir in Rawalpindi",
+        "summary": "Maldives' Chief of Defence Forces, Major General Ibrahim Hilmy, met with Pakistan's Chief of Army Staff, General Syed Asim Munir, at General Headquarters in Rawalpindi. Both discussed bilateral defence cooperation and regional security. They highlighted the enduring friendship between the two countr"
+      }
+    ]
+  },
+  {
+    "cluster_id": 5,
+    "size": 1556,
+    "share": 0.062,
+    "sources": {
+      "The Nation": 0.385,
+      "Express Tribune": 0.33,
+      "Arab News Pakistan": 0.24,
+      "Guardian": 0.023
+    },
+    "top_terms": [
+      "police",
+      "arrested",
+      "case",
+      "court",
+      "suspects",
+      "investigation",
+      "arrest",
+      "registered",
+      "charges",
+      "accused",
+      "murder",
+      "drug"
+    ],
+    "samples": [
+      {
+        "article_id": "8a41bb0aec0d36d1",
+        "title": "Cops accused of 'kidnapping'",
+        "summary": "A case has been registered against former SHO City Jaranwala and 12 others, including SHO Garh, for illegally detaining three expats and extorting Rs300,000. The police report states that Kashif and his friends were kidnapped and tortured before being released after paying a bribe. The Saddar Jaranw"
+      },
+      {
+        "article_id": "13819f234bc5e6a8",
+        "title": "Three arrested for blackmailing citizen",
+        "summary": "Mansoorabad police arrested three individuals—Zubair Atif, Nabeel, and Mohsin—on charges of blackmailing Shahid Iqbal and demanding extortion money. The accused allegedly created inappropriate images of the victim and used them to extort money. When the victim refused, the accused threatened to kill"
+      },
+      {
+        "article_id": "6532eb22caf775b3",
+        "title": "Two held for human smuggling",
+        "summary": "Two men, Zahid Mustafa and Amjad Bhatti, have been arrested by the FIA for human trafficking, visa fraud, and embezzlement. Zahid Mustafa, who is a fugitive, was caught after being on the run for a year, accused of defrauding a citizen with a fake job offer and stealing Rs3.99 million. Amjad Bhatti "
+      },
+      {
+        "article_id": "f609edc019e49a6a",
+        "title": "Suspect arrested after two years",
+        "summary": "Police have arrested Shabbir Hussain, who had been on the run for over two and a half years after allegedly shooting and injuring Zubair in a personal dispute. A case was registered against him under sections of the Pakistan Penal Code. In a separate operation, Faisalabad police arrested five suspec"
+      },
+      {
+        "article_id": "be52336c2f1db970",
+        "title": "Suspects involved in online drug sales & street crimes arrested",
+        "summary": "The Special Investigation Unit of the CIA Police Karachi arrested two suspects, Arman and Aziz Alam, for involvement in online drug sales and street crimes. During the operations, 40 grams of cocaine, nine stolen mobile phones, and a 30-bore pistol were recovered. Cases have been registered against "
+      },
+      {
+        "article_id": "52607894ce3ac82a",
+        "title": "Two held in blackmailing cases",
+        "summary": "Two suspects, Haroon Qureshi and Muhammad Anwar, were arrested by the NCCIA for cyber blackmail and digital extortion. Haroon Qureshi was caught in Lahore for sending private photos and videos to a woman’s husband, while Muhammad Anwar was found in Abbottabad for posing as a woman online to extort m"
+      },
+      {
+        "article_id": "c265743b2eff3b74",
+        "title": "FBI alert leads Pakistan to teenager accused of using AI to plan father’s poisoning",
+        "summary": "Pakistan's National Cyber Crime Investigation Agency uncovered an alleged poisoning plot involving a 17-year-old who used AI to research lethal substances and twice tried to poison his father, after receiving an FBI alert. The investigation led to the discovery of an iPhone and chemicals in Bahawalp"
+      },
+      {
+        "article_id": "0b524f5a952da683",
+        "title": "Police bust dirty business of illegal garbage collection",
+        "summary": "Seven members of an illegal garbage collection gang have been arrested in raids conducted in Korangi area police stations. The gang, run by illegal immigrants, had scared off official waste collectors and started door-to-door garbage collection for sale to recyclers. They separated waste and sold it"
+      },
+      {
+        "article_id": "18a971b55207d733",
+        "title": "Nicolas Sarkozy given 5-year sentence after conviction for criminal conspiracy upheld by Paris court",
+        "summary": "Former French President Nicolas Sarkozy was given a five-year prison term by a Paris appeals court, upholding his conviction for criminal conspiracy related to a campaign finance scheme involving Libyan funds. The court acquitted him of corruption charges, sparing him from more severe penalties. Sar"
+      },
+      {
+        "article_id": "3eb704b2e69fccfd",
+        "title": "Lion breeder confirms gifting cub to TikToker",
+        "summary": "A lion breeder, Mian Umar Dhola, claims that Rajab Butt's arrest was due to illegal weapons possession, not the lion cub gift. Initially, authorities were verifying the cub's ownership documents but police found unlicensed weapons, leading to Rajab's arrest. Dhola provided ownership documents and he"
+      },
+      {
+        "article_id": "d17a7faf59757fcc",
+        "title": "Railway police recover stolen materials; two held",
+        "summary": "Pakistan Railway Police, Khanewal Division, recovered stolen railway materials worth millions of rupees and arrested two suspects named Qamar Abbas and Dildar Hussain. Inspector Khalid Mehmood Saim led the operation based on a tip-off and intercepted a suspicious truck. The operation received widesp"
+      },
+      {
+        "article_id": "910238915127e2fd",
+        "title": "Pakistan first lady demands thorough inquiry into Rawalpindi woman’s suspected murder",
+        "summary": "Pakistan's First Lady Aseefa Bhutto Zardari demanded a thorough inquiry into the suspected murder of Hina Javed, a 45-year-old woman found dead in Rawalpindi with her hands tied and a wire around her neck. Her family accused her husband, Faisal Asghar Imam, his domestic worker, and Imam’s father of "
+      }
+    ]
+  },
+  {
+    "cluster_id": 11,
+    "size": 1398,
+    "share": 0.0557,
+    "sources": {
+      "Arab News Pakistan": 0.579,
+      "Express Tribune": 0.189,
+      "The Nation": 0.18,
+      "Dawn": 0.02
+    },
+    "top_terms": [
+      "iran",
+      "trump",
+      "russia",
+      "ukraine",
+      "president",
+      "war",
+      "military",
+      "talks",
+      "russian",
+      "nuclear",
+      "iranian",
+      "strait"
+    ],
+    "samples": [
+      {
+        "article_id": "a83086105c46c852",
+        "title": "UAE says hoping for breakthrough yet ‘braced for the worst’ in Iran-US war",
+        "summary": "A senior UAE official, Anwar Gargash, expressed hope for a diplomatic breakthrough between Iran and the United States while warning that the region must prepare for potential escalation. Following recent threats, US President Donald Trump indicated readiness for military action against Iran, though "
+      },
+      {
+        "article_id": "0a3152890b14213d",
+        "title": "Iran, US continue Doha talks as Tehran warns of wider war",
+        "summary": "Iran and the United States continued diplomatic talks in Doha to resolve their eight-month conflict, with Iranian negotiators holding discussions for three consecutive days. Iranian Foreign Minister Abbas Araghchi emphasized that no final agreement had been reached and warned of potential military r"
+      },
+      {
+        "article_id": "34ec8d36b3c51672",
+        "title": "Trump says he wants ‘real deal’ with Iran as Tehran keeps diplomatic hopes alive",
+        "summary": "Iran's Foreign Minister Abbas Araqchi maintains hope for a fair diplomatic solution with the U.S., insisting on keeping enriched uranium within the country. President Trump emphasizes the desire for a \"real deal\" that is acceptable to Washington. Diplomatic exchanges continue amid rising tensions in"
+      },
+      {
+        "article_id": "70f7457fcd3220a2",
+        "title": "Trump says he discussed Iran war in meeting with China’s Xi",
+        "summary": "US President Donald Trump confirmed discussing the Iran war with Chinese President Xi Jinping during Xi's state visit. Trump indicated optimism about progress on reopening the Strait of Hormuz. An Iranian official stated that Iran will not compromise on its nuclear program and demands the lifting of"
+      },
+      {
+        "article_id": "46daaf082886fe2b",
+        "title": "Trump says Iran directly reached out to US, wants to make a deal",
+        "summary": "US President Donald Trump stated that Iran has directly contacted Washington and expressed interest in making a deal, describing the ongoing conflict as nearing its conclusion. Trump confirmed receiving direct communication from Iran. Tensions between Iran and the US have escalated, particularly ove"
+      },
+      {
+        "article_id": "3579108c6e686d58",
+        "title": "No talks with US until Washington complies with interim deal: Iran",
+        "summary": "Iran stated it was not engaged in direct talks with the United States and would not negotiate until Washington complied with an interim agreement signed in June. Iran maintained the Strait of Hormuz would remain closed until US conditions were met. Israeli Prime Minister Benjamin Netanyahu vowed Ira"
+      },
+      {
+        "article_id": "3fb51f2d94be7a86",
+        "title": "Zelensky calls for talks as peace efforts stall",
+        "summary": "Ukrainian President Volodymyr Zelensky called for talks with Russian President Vladimir Putin as diplomatic efforts to end the war have stalled. Ukraine and Russia exchanged 146 prisoners of war and civilians in the latest prisoner swap. Zelensky celebrated Ukraine's Independence Day while launching"
+      },
+      {
+        "article_id": "ad13983413cae548",
+        "title": "Pope Leo urges end to bombing, calls for dialogue amid Iran, Middle East violence",
+        "summary": "Pope Leo addressed the ongoing violence in Iran and the Middle East during his Angelus prayer, calling for an end to bombing and renewed dialogue. He expressed concern that the conflict could spread to other regions, specifically mentioning Lebanon. The pope urged people to pray for an end to the vi"
+      },
+      {
+        "article_id": "c2b9a0d9c62f1a11",
+        "title": "5 European nations pledge millions to use Ukrainian know-how to make cheap drone defenses",
+        "summary": "Five European nations—France, Poland, Germany, the United Kingdom, and Italy—have launched a new program called LEAP to produce low-cost air defense systems and autonomous drones using Ukrainian expertise. This initiative follows a series of incidents involving rogue drones testing Europe's borders "
+      },
+      {
+        "article_id": "564e8ecdacb0f63a",
+        "title": "Shipment of ‘heavy’ US-made bombs arrives in Israel",
+        "summary": "A shipment of heavy US-made bombs has arrived in Israel, as Marco Rubio began his first visit to the country as Washington's top diplomat. The bombs were recently authorized by President Donald Trump's administration. The shipment represents a significant asset for Israel's air force and strengthens"
+      },
+      {
+        "article_id": "f26f049099bc2efa",
+        "title": "Canada-US trade deal unlikely before November 3 midterm elections",
+        "summary": "Canada and the US are unlikely to reach a trade agreement before the November 3 midterm elections due to stalled negotiations and the White House's focus on the campaign. Canadian officials have informed industry groups that no agreement is expected until after the elections. The US Trade Representa"
+      },
+      {
+        "article_id": "73c2e3036583db69",
+        "title": "US ‘appreciates’ Iran’s release of American citizen: Trump",
+        "summary": "US President Donald Trump expressed appreciation for Iran's release of American citizen Dena Karari, who had been wrongfully detained since December 2024. Karari, who operates the Children of Mehr Foundation, was prevented from leaving Iran due to a coercive exit ban. She was eventually allowed to l"
+      }
+    ]
+  },
+  {
+    "cluster_id": 2,
+    "size": 1391,
+    "share": 0.0554,
+    "sources": {
+      "Arab News Pakistan": 0.918,
+      "The Nation": 0.044,
+      "Express Tribune": 0.025,
+      "Dawn": 0.007
+    },
+    "top_terms": [
+      "saudi",
+      "arabia",
+      "saudi arabia",
+      "al",
+      "riyadh",
+      "2030",
+      "bin",
+      "aims",
+      "prince",
+      "vision 2030",
+      "global",
+      "international"
+    ],
+    "samples": [
+      {
+        "article_id": "65c122d51fe6131c",
+        "title": "Saudi Arabia leads global tourism dialogue as Riyadh hosts UN assembly",
+        "summary": "Saudi Arabia hosted the largest UN Tourism General Assembly in Riyadh, marking 50 years of international collaboration in the sector. Over 150 countries were represented, with Saudi Minister of Tourism Ahmed Al-Khateeb emphasizing the importance of tourism as a driver of economic growth and social d"
+      },
+      {
+        "article_id": "4b099e5a4ac30337",
+        "title": "Saudi delegation heads to US to strengthen ties in tech, AI",
+        "summary": "A Saudi delegation led by Minister Abdullah Al-Swaha will visit the US to strengthen technology and AI partnerships. The delegation will meet US officials and tech leaders to enhance cooperation in advanced computing and AI infrastructure. This visit highlights Saudi Arabia's growing role in global "
+      },
+      {
+        "article_id": "fe6006029903de74",
+        "title": "Saudi Arabia considers increasing its investments in food security projects",
+        "summary": "The Arab Authority for Agricultural Investment and Development is studying new investment opportunities in Saudi Arabia's agricultural and food sectors, focusing on food security and manufacturing projects. A delegation led by Obaid Al-Zaabi recently visited Saudi companies and discussed potential c"
+      },
+      {
+        "article_id": "9e91f2e98e352cc1",
+        "title": "Saudi Arabia deepens economic ties with China and Japan through ministerial visits",
+        "summary": "Saudi Arabia's Minister of Industry and Mineral Resources, Bandar Alkhorayef, visited China to deepen industrial and investment partnerships, meeting with Chinese leaders and companies to discuss technology transfer and investment opportunities. He also signed a work plan with the China Mining Assoc"
+      },
+      {
+        "article_id": "e8706dfe1d4d4418",
+        "title": "Islamic minister highlights Saudi Arabia’s role in promoting peace",
+        "summary": "Saudi Arabia's Ministry of Islamic Affairs hosted a cultural event for 250 pilgrims from 14 European countries as part of the Umrah and Visit program. The guests praised the Kingdom's hospitality and commitment to promoting peace and understanding. Minister Sheikh Abdullatif Al-Asheikh highlighted S"
+      },
+      {
+        "article_id": "92d6c24586ed6206",
+        "title": "Saudi Arabia to host 2027 IASP World Conference",
+        "summary": "Saudi Arabia's Dhahran Techno Valley has been selected to host the 2027 World Conference of the International Association of Science Parks and Areas of Innovation, defeating competitors from Sweden and Thailand. The event will showcase Saudi Arabia's leadership in innovation and attract over 1,000 a"
+      },
+      {
+        "article_id": "6e84e447965680ba",
+        "title": "Mobile lab to advance greening efforts in Kingdom",
+        "summary": "The National Greening Program in Saudi Arabia has introduced a mobile lab to enhance its afforestation efforts, aiming to plant 10 billion trees as part of the Saudi Green Initiative. This lab provides on-site analyses and real-time data, improving decision-making and reducing costs. The data is lin"
+      },
+      {
+        "article_id": "818ac0161ab83ca3",
+        "title": "Hagia Sophia: Secrets of the 1,600-year-old megastructure",
+        "summary": "Hagia Sophia, built as a church in 537 CE and later converted into a mosque in 1453, is a spiritual and architectural marvel. Its design creates an illusion of vastness and transforms visitors' murmurs into shimmering sounds. Inside, Christian mosaics and Byzantine rulers are juxtaposed with Islamic"
+      },
+      {
+        "article_id": "7fb789b33f933168",
+        "title": "New CPR tech saves cardiac arrest patient in Riyadh",
+        "summary": "Emergency medical teams in Riyadh used advanced CPR technologies, including the LUCAS mechanical chest compression system and the Head-Up CPR device, to respond to a cardiac and respiratory arrest case. The Head-Up CPR device was deployed for the first time in the Saudi Red Crescent Authority’s emer"
+      },
+      {
+        "article_id": "1a19a3f5f53ee920",
+        "title": "Modi to visit Kuwait for the first trip by Indian PM in four decades",
+        "summary": "Indian Prime Minister Narendra Modi is visiting Kuwait for the first time in over four decades, focusing on strengthening economic ties. With over 1 million Indians in Kuwait, comprising about 21% of its population and 30% of its workforce, the visit aims to enhance trade and cooperation in areas su"
+      },
+      {
+        "article_id": "47c208f829e748db",
+        "title": "Saudi-led coalition issues evacuation order for energy site in Yemen capital",
+        "summary": "The Saudi-led coalition has ordered the evacuation of a fuel depot in Sanaa, Yemen's capital, controlled by the Houthis, ahead of potential strikes on the area. Coalition spokesman Turki al-Malki provided a map of the site and requested civilian evacuation for safety."
+      },
+      {
+        "article_id": "2597577fbabbb203",
+        "title": "NHC begins delivery of first 2,000 units at Al-Fursan development",
+        "summary": "Saudi Arabia’s National Housing Company began delivering over 2,000 residential units at the Al-Fursan development northeast of Riyadh. The projects, including Nasaj Al-Fursan, Saraya Al-Fursan, and Al-Athba, are ready for residents and feature modern facilities and services. Al-Fursan, a large mixe"
+      }
+    ]
+  },
+  {
+    "cluster_id": 0,
+    "size": 1297,
+    "share": 0.0517,
+    "sources": {
+      "Arab News Pakistan": 0.738,
+      "Express Tribune": 0.132,
+      "The Nation": 0.103,
+      "BBC": 0.012
+    },
+    "top_terms": [
+      "israel",
+      "gaza",
+      "israeli",
+      "palestinian",
+      "palestinians",
+      "hamas",
+      "lebanon",
+      "ceasefire",
+      "aid",
+      "hezbollah",
+      "killed",
+      "military"
+    ],
+    "samples": [
+      {
+        "article_id": "539b3e5cd695b977",
+        "title": "Hamas ready to free 34 captives under ceasefire deal as Israel decides",
+        "summary": "Hamas is prepared to release 34 captives as part of a ceasefire deal with Israel, but requires time to assess their condition. The negotiations are taking place in Qatar, mediated by U.S. Secretary of State Antony Blinken. Israel’s Prime Minister Benjamin Netanyahu must decide whether to proceed to "
+      },
+      {
+        "article_id": "9ab4602532457d2c",
+        "title": "Israel hits Gaza with new airstrikes that kill at least 200 after truce talks stall",
+        "summary": "Israel conducted new airstrikes in Gaza, killing at least 200 people, after talks to extend the ceasefire stalled. Prime Minister Netanyahu ordered the strikes due to lack of progress in negotiations. Hamas accused Israel of upending the ceasefire and exposing hostages to danger. The US backed Israe"
+      },
+      {
+        "article_id": "15ab346307b49f76",
+        "title": "Israeli onslaught kills 85 in Gaza as Trump visits Gulf",
+        "summary": "Israeli military strikes killed at least 85 people in Gaza, including women and children, on Thursday. The deadliest attack hit homes and tents in Khan Younis. Hamas accused Israel of negotiating under fire. US Secretary of State Marco Rubio expressed concern over the humanitarian situation in Gaza."
+      },
+      {
+        "article_id": "2335895e8e3ff43d",
+        "title": "UN condemns violence in Gaza and West Bank, urges Israel to resume aid deliveries",
+        "summary": "UN special coordinator Sigrid Kaag condemned ongoing violence in Gaza and the West Bank, calling for an immediate ceasefire and resumption of aid deliveries to Gaza. She denounced Israeli settlement expansions and warned of violations of Security Council Resolution 2334. Kaag reported that at least "
+      },
+      {
+        "article_id": "527cd841add4dbca",
+        "title": "Qatar says ‘we will need time’ for Gaza ceasefire",
+        "summary": "Qatar stated that more time is needed for negotiations towards a Gaza ceasefire between Israel and Hamas, following US President Donald Trump's optimistic remarks. The meetings in Doha are focusing on a framework for the talks, but no breakthrough has been achieved yet. Five Israeli soldiers were ki"
+      },
+      {
+        "article_id": "d1075e56b99fa707",
+        "title": "Gaza Humanitarian Foundation says two of its US aid workers injured in Gaza",
+        "summary": "The Gaza Humanitarian Foundation reported that two American aid workers were injured in a grenade attack during a food distribution in Gaza. Gaza officials stated that dozens of Palestinians were killed by Israeli military actions over the previous 24 hours. The GHF, which has been distributing food"
+      },
+      {
+        "article_id": "d8dfaa928ce2eaaf",
+        "title": "Mideast conflict haunts race for Berlin town hall",
+        "summary": "Die Linke, a far-left party, won a historic election in Berlin but faces challenges due to its stance on the Israel-Palestinian conflict. Party members will vote on whether to join coalition talks with SPD and Greens, potentially making Elif Eralp the mayor. Critics accuse Die Linke of tolerating \"I"
+      },
+      {
+        "article_id": "f66e6fabeddf7fd7",
+        "title": "Israel claims killing Hamas chief in Gaza strike",
+        "summary": "Israel claimed that Mohammad Sinwar, Hamas' Gaza chief, was killed in a strike on a hospital in southern Gaza on May 21. Israeli Prime Minister Benjamin Netanyahu announced that Sinwar had been \"eliminated\" and listed other Hamas officials killed over the past 20 months. The conflict has resulted in"
+      },
+      {
+        "article_id": "84704b3d9217c7cd",
+        "title": "Gaza flotilla activists say Israeli captors raped and beat prisoners",
+        "summary": "Hundreds of activists from various countries were intercepted by Israeli forces while attempting to reach Gaza. They reported being subjected to severe physical and sexual abuse, including rape and beatings, while in Israeli custody. Israeli authorities deported the foreign activists to their home c"
+      },
+      {
+        "article_id": "a79145a55287e182",
+        "title": "Israel says Gazans who landed in South Africa unexpectedly had third-country approval",
+        "summary": "Israeli authorities stated that 153 Palestinians who unexpectedly arrived in South Africa had received entry approval from a third country. The group was kept on their plane for 12 hours due to lack of departure stamps from Israel. An NGO eventually allowed them to disembark. South African President"
+      },
+      {
+        "article_id": "cecbee7822975f8c",
+        "title": "Israel’s David’s Sling system failed to intercept Iranian missiles: army",
+        "summary": "Two Iranian ballistic missiles struck southern Israel, including Dimona and Arad, on Saturday evening, injuring dozens and damaging buildings. The Israeli military confirmed that the David’s Sling system, designed to intercept heavy rockets and cruise missiles, malfunctioned. This failure occurred d"
+      },
+      {
+        "article_id": "1a77ee7db198fb6b",
+        "title": "Israeli court filing on detained Gaza doctor Hussam Abu Safiya draws criticism from rights group",
+        "summary": "An Israeli rights group criticized the state's response to recent allegations about Palestinian doctor Hussam Abu Safiya, who has been held without charge since 2024. The state's filing, submitted to the Supreme Court, offered only general denials and failed to address specific concerns raised by Ab"
+      }
+    ]
+  },
+  {
+    "cluster_id": 7,
+    "size": 1179,
+    "share": 0.047,
+    "sources": {
+      "Arab News Pakistan": 0.487,
+      "Express Tribune": 0.297,
+      "The Nation": 0.079,
+      "Guardian": 0.07
+    },
+    "top_terms": [
+      "league",
+      "cup",
+      "win",
+      "match",
+      "world",
+      "victory",
+      "won",
+      "final",
+      "scored",
+      "team",
+      "points",
+      "title"
+    ],
+    "samples": [
+      {
+        "article_id": "92982708e46d52fc",
+        "title": "5 talking points from opening round of 2026-27 Saudi pro League season",
+        "summary": "Ronaldo returned to Al-Nassr for the title defense opener, showing enthusiasm despite his long career. Benzema scored for Al-Hilal but left early, potentially facing release. Al-Shanqiti, a young local goalkeeper, saved penalties for Al-Kholood, earning a draw. Al-Ahli won narrowly against Diriyah, "
+      },
+      {
+        "article_id": "eb4556d94d2d1930",
+        "title": "Carlos Alcaraz, Aryna Sabalenka make triumphant start to Italian Open",
+        "summary": "Carlos Alcaraz won his Italian Open match against Dusan Lajovic 6-3, 6-3, recovering from a thigh injury. Top-ranked Aryna Sabalenka defeated Anastasia Potapova 6-2, 6-2. Alcaraz aims for further improvement, facing either Alex Michelsen or Laslo Djere next. Sabalenka will play against Sofia Kenin, "
+      },
+      {
+        "article_id": "126660f3e0bfc68a",
+        "title": "Lewandowski earns Barca win",
+        "summary": "Barcelona defeated Alaves 1-0, with Robert Lewandowski scoring the winning goal. This victory narrowed the gap between Barcelona and La Liga leaders Real Madrid to four points. Meanwhile, Real Madrid suffered a surprise 1-0 loss to Espanyol, leaving them with a one-point lead over Atletico Madrid. N"
+      },
+      {
+        "article_id": "d799a7bb7db0d653",
+        "title": "Barca beat Elche to recover from Clasico loss",
+        "summary": "Barcelona defeated Elche 3-1 in La Liga, recovering from their recent Clasico loss. Lamine Yamal, Marcus Rashford, and Ferran Torres scored for Barca, while Rafa Mir scored for Elche. Barca struggled defensively, allowing Elche to create chances. Hansi Flick's team remains second, trailing leaders R"
+      },
+      {
+        "article_id": "56bea6a7bb6a9c95",
+        "title": "Lewandowski scores winner as Barcelona beat Alaves to move closer to the top in Spanish league",
+        "summary": "Barcelona beat Alaves 1-0, with Lewandowski scoring the winning goal. This victory puts Barcelona within four points of Real Madrid at the top of the Spanish league. Third-placed Barcelona is three points behind second-place Atletico Madrid. Lewandowski also scored his fourth goal in four matches ac"
+      },
+      {
+        "article_id": "7e541af29806b6f6",
+        "title": "Alcaraz wins thriller with Fritz at ATP Finals, Musetti downs De Minaur",
+        "summary": "Carlos Alcaraz won a thrilling match against Taylor Fritz 6-7(2) 7-5 6-3 at the ATP Finals, putting him one victory away from securing the year-ending world No. 1 ranking. In another dramatic match, Lorenzo Musetti came back to beat Alex de Minaur 7-5 3-6 7-5, keeping all four players in contention "
+      },
+      {
+        "article_id": "11317d2c298f08eb",
+        "title": "Ronaldo hints at retirement, says next year could be his last",
+        "summary": "Cristiano Ronaldo has hinted that the upcoming year might be his last in professional football, aiming to leave a \"spectacular legacy\" after over two decades at the top. The 41-year-old, who has scored 976 goals, is close to reaching 1,000 goals. Despite his success, Ronaldo did not win the FIFA Wor"
+      },
+      {
+        "article_id": "dd55c37b71ff8ea0",
+        "title": "Son's long-awaited LAFC home debut ends in defeat",
+        "summary": "Son Heung-min scored his first goal for Los Angeles FC but the team lost 2-1 to San Diego. The match was Son's long-awaited home debut, delayed by over three weeks. Anders Dreyer scored the winning goal for San Diego. Despite the loss, Son received a warm welcome from the crowd. San Diego secured th"
+      },
+      {
+        "article_id": "b27a6d97b2b947f9",
+        "title": "Egypt switches off Liverpool after Salah fallout",
+        "summary": "Mohamed Salah's benching by Liverpool has led to a significant drop in interest among Egyptian fans, with many preferring to play cards or watch other matches instead of supporting the team. Salah's outburst against the club has further divided fans, with some calling for him to leave. Despite his s"
+      },
+      {
+        "article_id": "651df9c15b797f07",
+        "title": "Esposito saves Inter in 4-4 draw at Frosinone, Napoli lose in Serie A",
+        "summary": "Inter Milan salvaged a 4-4 draw against Frosinone in Serie A, scoring twice in stoppage time after trailing 4-1 at halftime. Francesco Pio Esposito scored both goals, while Frosinone led through Ghedjemis, Oyono, Bobcek, and Zerbin. Napoli lost to Lecce, booed off the pitch, while Como fell to Monza"
+      },
+      {
+        "article_id": "a5c734dd18352b4a",
+        "title": "Haaland inspires Man City as Liverpool suffer first league defeat",
+        "summary": "Manchester City defeated 10-man Liverpool 3-0 at Anfield, maintaining their perfect start to the Premier League season. Erling Haaland, Jeremy Doku, and Rayan Cherki scored for City, with Doku's goal coming after Liverpool's Ryan Gravenberch was sent off. City's victory, despite facing a hostile cro"
+      },
+      {
+        "article_id": "9c9ff341d526f3cd",
+        "title": "Nations Championship 2026 awards: from Dupont magic to the miracle of Cardiff",
+        "summary": "Antoine Dupont was named Player of the Tournament, excelling particularly in his chip over the top during France's win against Argentina. The final between France and South Africa was hailed as the Match of the Tournament, featuring several dramatic moments. The rendition of \"Nkosi Sikelel'iAfrika\" "
+      }
+    ]
+  },
+  {
+    "cluster_id": 6,
+    "size": 993,
+    "share": 0.0396,
+    "sources": {
+      "The Nation": 0.442,
+      "Express Tribune": 0.327,
+      "Arab News Pakistan": 0.208,
+      "Dawn": 0.012
+    },
+    "top_terms": [
+      "pakistan",
+      "cricket",
+      "match",
+      "cup",
+      "series",
+      "team",
+      "matches",
+      "india",
+      "players",
+      "runs",
+      "t20",
+      "wickets"
+    ],
+    "samples": [
+      {
+        "article_id": "5bbe96afa6517079",
+        "title": "Pakistan brace for Sri Lanka challenge in must-win Asia Cup clash",
+        "summary": "Pakistan faces Sri Lanka in the Super Four stage of the T20 Asia Cup in Abu Dhabi on Tuesday, aiming to advance to the final on September 28. Pakistan lost their opening match to India, while Sri Lanka lost to Bangladesh. Pakistan's Abhishek Sharma and Shubman Gill scored a 100-run partnership again"
+      },
+      {
+        "article_id": "9e83c7772aa5bcd4",
+        "title": "With Champions Trophy looming, Pakistan rest Afridi for South Africa tests",
+        "summary": "Pakistan has rested Shaheen Afridi for the upcoming two-test series in South Africa starting December 10, aiming to keep him fresh for the 2025 Champions Trophy at home. Afridi will play in six limited-overs matches during the tour. Sajid Khan was dropped due to the pace-friendly conditions in South"
+      },
+      {
+        "article_id": "e0b8e62988a04788",
+        "title": "Pakistan win toss, bat against India in key Champions Trophy clash",
+        "summary": "Pakistan won the toss and chose to bat against India in a crucial Champions Trophy match. The game, held at Dubai International Stadium, is significant for both teams' tournament standings. Pakistan needs a win to stay alive in the competition, while India aims to build on their first match victory "
+      },
+      {
+        "article_id": "160ff02eb0bea0de",
+        "title": "Pakistan vs Bangladesh: PCB announces squad for T20I series in July, find out which names are missing",
+        "summary": "Pakistan has announced its 15-player squad for a T20I series against Bangladesh, starting on July 20. Salman Ali Agha will lead the team, but Haris Rauf and Shadab Khan will miss due to injuries. Shadab recently had shoulder surgery, and Rauf injured his hamstring during the MLC season. Fast bowler "
+      },
+      {
+        "article_id": "671cd359ea7b2560",
+        "title": "Sahibzada hits T20I career best (80*) as Pakistan beat Sri Lanka in third fixture of Tri-nation series",
+        "summary": "Sahibzada Farhan scored an unbeaten 80 off 45 balls, helping Pakistan beat Sri Lanka by seven wickets in the third T20I of the Tri-nation series. The match took place at Rawalpindi Cricket Stadium on Saturday. Pakistan will next face Zimbabwe on Sunday, 23 November, in the fourth match of the series"
+      },
+      {
+        "article_id": "110038671985d897",
+        "title": "Pakistan crush Sri Lanka 9-0 in U18 Asia Cup",
+        "summary": "Pakistan's Under-18 men's hockey team defeated Sri Lanka 9-0 in their second match of the U18 Asia Cup 2025, following an 8-0 win over Hong Kong in their opening match. Assam Haider led the scoring with a hat-trick, while other goals came from Abdullah Awan, Zubair Latif, Atif Ali, and Adeel. The to"
+      },
+      {
+        "article_id": "7acaf0140cc4b3d1",
+        "title": "Akhtar applauds Amir's mind games",
+        "summary": "Shoaib Akhtar praised Mohammad Amir for mentally dominating Babar Azam during their PSL match. Akhtar highlighted how Amir dismissed Babar twice and noted Amir’s intensity and control. He suggested Babar should have taken more time to adapt to the pitch. Akhtar also commended Amir’s aggressive appro"
+      },
+      {
+        "article_id": "b04b17f5f2142d23",
+        "title": "Cricket World Cup for blind women helps change attitudes",
+        "summary": "The first T20 World Cup for visually impaired women is being held in Sri Lanka and India, with semifinals on Saturday and a final on Sunday. Indian captain T.C. Deepika recalls initial disbelief about her abilities but now sees the sport transforming lives. Blind players use a rattling white ball an"
+      },
+      {
+        "article_id": "cae7bc7a037e37fd",
+        "title": "Olympia/AZB edge past FG to reach President of Pakistan Polo Cup final",
+        "summary": "Olympia/AZB defeated FG 6-5 to advance to the main final of the Sarsabz 4th President of Pakistan Polo Cup, where they will face FG. In the subsidiary final, DS will play against BN/Newage. The matches were attended by a large crowd and notable figures. In the first match, DS won 8-6 over BN/Newage,"
+      },
+      {
+        "article_id": "ddbbbafe700dbff1",
+        "title": "1st All Pakistan Youth Karate Championship 2025 kicks off",
+        "summary": "The 1st All Pakistan Youth Karate Championship 2025 began on Saturday at the Nishtar Park Sports Complex in Ferozepur Road, Lahore. Over 500 young athletes from various regions are competing in categories for boys and girls under 10, 12, 14, and 16 years old. The event, organized by the Pakistan Kar"
+      },
+      {
+        "article_id": "83502dab1575c7ec",
+        "title": "PTCL, Ufone applaud Pakistan Hockey team’s historic World Cup qualification",
+        "summary": "PTCL and Ufone have congratulated the Pakistan national hockey team on qualifying for the FIH Hockey World Cup 2026 after defeating Japan in the semifinals. This marks Pakistan's return to the tournament after eight years. Both companies have supported Pakistan hockey since a year and a half, reflec"
+      },
+      {
+        "article_id": "b6e5b1fa1c6c7ac0",
+        "title": "Rs750 Prize Bond draw results announced for July 2026",
+        "summary": "The National Savings announced the results of the 107th draw of the Rs750 Prize Bond held in July 2026 in Lahore. The first prize of Rs1.5 million went to bond number 976106, while three other bondholders won Rs500,000 each. One thousand six hundred ninety-six bondholders won Rs9,300 each. Tax deduc"
+      }
+    ]
+  },
+  {
+    "cluster_id": 14,
+    "size": 952,
+    "share": 0.0379,
+    "sources": {
+      "The Nation": 0.497,
+      "Express Tribune": 0.301,
+      "Arab News Pakistan": 0.162,
+      "Dawn": 0.017
+    },
+    "top_terms": [
+      "water",
+      "flood",
+      "rain",
+      "punjab",
+      "floods",
+      "areas",
+      "pakistan",
+      "heavy",
+      "weather",
+      "climate",
+      "flooding",
+      "monsoon"
+    ],
+    "samples": [
+      {
+        "article_id": "536e3b5ec6e53f19",
+        "title": "Pakistan issues rain and flood alert for multiple regions from June 26–28",
+        "summary": "Pakistan's National Disaster Management Authority issued a rain and flood alert for multiple regions from June 26-28, warning of heavy monsoon rains and associated flooding risks. Rains have already caused at least four deaths and 19 injuries in Punjab. The NDMA advised preemptive measures such as d"
+      },
+      {
+        "article_id": "734c9f6ed051a0cd",
+        "title": "Met Office predicts fresh rains in Pakistan’s northwest as Punjab death toll rises to 104",
+        "summary": "The Pakistan Meteorological Department predicts fresh rains in northwest Pakistan, raising fears of renewed flooding in Punjab. The death toll from recent floods in Punjab has risen to 104, affecting 4.5 million people and inundating over 4,700 villages. The US is providing aid, while the IMF assess"
+      },
+      {
+        "article_id": "3005cb9fb51a5de4",
+        "title": "Pakistan disaster authority warns of flooding risk as heavy rains forecast countrywide",
+        "summary": "Over 300 people have died in rain-related incidents since late June in Pakistan. The National Disaster Management Authority has issued medium alerts for flash floods, urban inundation, and glacial lake bursts. Heavy monsoon rains are expected to affect most parts of the country, with specific warnin"
+      },
+      {
+        "article_id": "2214f8474cf7e7a7",
+        "title": "A Wake-up Call",
+        "summary": "Recent monsoon floods in Pakistan, exacerbated by climate change, have caused extensive damage, particularly in Khairpur Mirs, where over 200,000 homes were destroyed or severely damaged. The floods also led to the loss of many lives, especially children, and displaced thousands. Poor planning and e"
+      },
+      {
+        "article_id": "77589165b0b6f6a1",
+        "title": "Fresh flood warnings issued in Punjab province as nationwide monsoon toll nears 800",
+        "summary": "Flood warnings have been issued in Punjab province, Pakistan, as the monsoon season approaches its eighth spell, with risks of high flooding in Chenab, Ravi, and Sutlej rivers. Urban flooding is expected in Rawalpindi, Lahore, and Gujranwala, while flash floods are likely in northern and northeaster"
+      },
+      {
+        "article_id": "e0a63a6b055d450b",
+        "title": "Bracing for the rains",
+        "summary": "Most of Pakistan experienced near normal or below normal rainfall in June, which was seen as a relief. However, 126 people died in heavy rains in late July, highlighting concerns about the country's disaster management. The National Disaster Management Authority has issued warnings about rising wate"
+      },
+      {
+        "article_id": "e2cf606f482f8cb6",
+        "title": "Murree becomes dengue epicentre, controlling measures escalated",
+        "summary": "Rawalpindi has intensified its dengue prevention efforts, concentrating on Union Council Ghail in Murree, where 14 cases have been confirmed. The district has recorded 34 total cases, with 20 in Rawalpindi and 14 in Murree. As of August 4, 4,076 patients were screened, identifying 3,819 suspected ca"
+      },
+      {
+        "article_id": "ae0f70991ea2e069",
+        "title": "'Lahore smog tower fails to reduce pollution'",
+        "summary": "An EPA report and a government committee found Lahore’s first smog tower ineffective in reducing air pollution due to poor design and a flawed filtration system. The committee monitored the tower’s performance and concluded that meteorological factors had a greater impact on air quality than the tow"
+      },
+      {
+        "article_id": "6e05f223ace79354",
+        "title": "Over 260,000 people evacuated as Typhoon Bavi hits northeast China",
+        "summary": "More than 260,000 people were evacuated in Liaoning Province, China, as Typhoon Bavi brought heavy rainfall. Shenyang, the provincial capital, received up to 207.2 mm of cumulative rainfall and issued a red flood alert. Schools, kindergartens, and construction sites were closed in Shenyang, and trai"
+      },
+      {
+        "article_id": "6f94c38daf017be5",
+        "title": "NDMA issues weather alert: heavy rains, landslides expected from Oct 5–7",
+        "summary": "The NDMA has issued a weather advisory for heavy rains and landslides from October 5 to 7 in various parts of Pakistan, including Islamabad, Punjab, Khyber Pakhtunkhwa, and Gilgit-Baltistan. The advisory warns of increased water flow in rivers and potential landslides in mountainous regions, advisin"
+      },
+      {
+        "article_id": "f267ff56fe0cb90c",
+        "title": "Crackdown on illegal boating impacts tourism",
+        "summary": "A crackdown on illegal boating at Khanpur Dam has been initiated, with notices issued to boat and jetty owners to vacate the area by January 14, 2025. Recent inspections found that commercial operations were compromising water quality and violating an environmental magistrate’s decision from 2010. T"
+      },
+      {
+        "article_id": "8d7492541b8ad0a4",
+        "title": "Typhoon Wipha prompts top storm warning in Hong Kong",
+        "summary": "Typhoon Wipha, with winds over 167 km/h, prompted Hong Kong to issue its highest storm warning, leading to the suspension of most public transport and the cancellation of over 200 flights. The storm caused heavy rain and strong winds, affecting the southern part of the city. Cathay Pacific Airways c"
+      }
+    ]
+  },
+  {
+    "cluster_id": 16,
+    "size": 937,
+    "share": 0.0373,
+    "sources": {
+      "The Nation": 0.755,
+      "Express Tribune": 0.189,
+      "Arab News Pakistan": 0.038,
+      "Dawn": 0.009
+    },
+    "top_terms": [
+      "punjab",
+      "commissioner",
+      "minister",
+      "police",
+      "public",
+      "polio",
+      "health",
+      "district",
+      "meeting",
+      "chief",
+      "emphasized",
+      "traffic"
+    ],
+    "samples": [
+      {
+        "article_id": "56c344688f6ee4c7",
+        "title": "Development projects reviewed",
+        "summary": "Brig. (R) Babar Alauddin, Chairperson of the Chief Minister Punjab Inspection, Surveillance, and Monitoring Directorate, visited Kharian and presided over a meeting where he was briefed on ongoing development projects and public service matters. The meeting included officials from various department"
+      },
+      {
+        "article_id": "82d8eceea376e523",
+        "title": "Provision of quality transport services govt’s aim: SACM KP",
+        "summary": "Haji Rangez Ahmed, Special Assistant to the Chief Minister of Khyber Pakhtunkhwa on Transport, visited the Directorate of Transport in Peshawar on Monday. He emphasized the need to provide quality transport services and expedite the open auction for Lahore Adda to boost revenue. Ahmed also directed "
+      },
+      {
+        "article_id": "2a520274341b84d0",
+        "title": "KP govt moves to revive South Waziristan health facilities",
+        "summary": "The Khyber Pakhtunkhwa government reviewed a plan to upgrade health facilities in South Waziristan, focusing on reviving hospitals, rehabilitating basic health units, and expanding emergency services. The meeting addressed longstanding challenges such as delayed projects and staffing shortages, part"
+      },
+      {
+        "article_id": "8c3270502bebc23d",
+        "title": "KP minister chairs meeting regarding rural cleanliness programme",
+        "summary": "A high-level meeting was held in Peshawar to discuss a comprehensive rural cleanliness program for village councils, chaired by Khyber Pakhtunkhwa's Minister for Local Government, Arshad Ayub Khan. Key decisions included expanding the sanitation program, hiring workers through transparent processes,"
+      },
+      {
+        "article_id": "6a43a0b78c2da679",
+        "title": "Faryal reviews ongoing development projects",
+        "summary": "Faryal Talpur, Pakistan People’s Party Women’s Wing President, visited the under-construction Hassan Ali Effendi Road and Karachi Metropolitan Corporation (KMC) to review ongoing development projects. She met Mayor Barrister Murtaza Wahab, who briefed her on the road project and KMC’s administrative"
+      },
+      {
+        "article_id": "5d8ca52a94e90747",
+        "title": "SACM KP attends meeting to review government depts’ uplift projects",
+        "summary": "Samiullah Khan, SACM Khyber Pakhtunkhwa for Transport and Mass Transit, attended a DDAC review meeting in Peshawar chaired by Sher Ali Afridi. The meeting reviewed ongoing development projects and public welfare initiatives across Peshawar district. Samiullah emphasized the need for transparency, in"
+      },
+      {
+        "article_id": "d31d3c3d805c5c2d",
+        "title": "Vehari DPO awards medals to brave officers on behalf of IGP",
+        "summary": "Punjab Inspector General Dr Usman Anwar honored martyred police officers by awarding medals on behalf of the Inspector General through Vehari District Police Officer Mansoor Aman. Anwar praised the sacrifices made by the officers and assured support for their families. He emphasized that their effor"
+      },
+      {
+        "article_id": "aee78a5f3d614580",
+        "title": "Unlicensed pharmacists",
+        "summary": "Unregistered pharmacies and unlicensed pharmacists are prevalent in Karachi and interior Sindh, posing significant risks to public health. By the end of 2024, an estimated 90% of pharmacies lacked qualified pharmacists, and many employ minors without proper medical knowledge. This leads to improper "
+      },
+      {
+        "article_id": "8e3a4f5dafc31975",
+        "title": "F-8 underpass to open on Dec 25",
+        "summary": "The Jinnah Avenue F-8 interchange underpass will open to traffic on December 25. During a surprise visit, CDA Muhammad Ali Randhawa reviewed the project's progress and inspected the construction site, where consultants, designers, and other relevant authorities were present."
+      },
+      {
+        "article_id": "bcd47fac9b92cdfa",
+        "title": "Caretaker setups assume charge at Pindi’s cantt boards",
+        "summary": "A caretaker setup consisting of one civilian and one military nominated member has taken over responsibilities at Rawalpindi and Chaklala Cantonment Boards. Zahid Bakhtawari and Lt Colonel Shakeel are the civilian and military members for Rawalpindi Cantonment Board, respectively. For Chaklala Canto"
+      },
+      {
+        "article_id": "fdfdab77f1a3d5c6",
+        "title": "Experts push 'One Health' framework",
+        "summary": "Experts convened a workshop in Islamabad to develop an integrated One Health framework for addressing health threats. The event, organized by the Health Services Academy and Pakistan One Health Alliance, aimed to establish strong regulatory mechanisms. Participants included policymakers, public heal"
+      },
+      {
+        "article_id": "31e5eb1de8644d4b",
+        "title": "KP CS reviews preparations for polio campaign",
+        "summary": "The Provincial Task Force on Polio met with Chief Secretary Shahab Ali Shah to review preparations for the second phase of the Sub-National Immunization Campaign, set to begin on September 15 in seven districts. Chief Secretary Shah highlighted the urgency of eradicating polio, noting that 16 childr"
+      }
+    ]
+  },
+  {
+    "cluster_id": 13,
+    "size": 888,
+    "share": 0.0354,
+    "sources": {
+      "Express Tribune": 0.348,
+      "The Nation": 0.297,
+      "Arab News Pakistan": 0.288,
+      "Business Recorder": 0.035
+    },
+    "top_terms": [
+      "prices",
+      "price",
+      "oil",
+      "increased",
+      "index",
+      "gold",
+      "points",
+      "market",
+      "percent",
+      "pakistan",
+      "gold prices",
+      "tola"
+    ],
+    "samples": [
+      {
+        "article_id": "2f2915012362db1f",
+        "title": "SBP's reserves up $6m to $16.38b",
+        "summary": "Pakistan's foreign exchange reserves increased by $6 million to $16.38 billion during the week ending March 27, 2026. The Pakistani rupee strengthened slightly against the US dollar, closing at 279.11. Gold prices in Pakistan dropped significantly, with the price per tola falling by Rs7,100 to Rs486"
+      },
+      {
+        "article_id": "e09b708253c15d15",
+        "title": "POL prices jacked up by nearly Rs14 after brief respite",
+        "summary": "Petrol prices in Pakistan have risen by Rs13.18 per litre and diesel by Rs13.80 per litre due to a global oil price surge following tensions between Iran and the United States. The increase reflects higher import costs, with Brent crude trading at around $77-$78 per barrel and US WTI at $73.60 per b"
+      },
+      {
+        "article_id": "fe2ccb363ed1f1eb",
+        "title": "Pakistan slashes petroleum prices by as much as Rs4 per liter",
+        "summary": "Pakistan has reduced petroleum product prices by up to Rs4 per liter for the next two weeks. Motor spirit prices were lowered to Rs263 per liter, and high-speed diesel prices dropped to Rs279 per liter. These revisions are made every two weeks and are influenced by global oil trends, currency fluctu"
+      },
+      {
+        "article_id": "fe899e1e980499b7",
+        "title": "Pakistan hikes petrol price by Rs12.9 as US-Iran tensions push up oil prices",
+        "summary": "Pakistan has increased the price of petrol by Rs12.9 ($0.04) and high-speed diesel by Rs3.72 ($0.01) effective September 8, 2026, due to rising global oil prices following US-Iran tensions. The new prices set petrol at Rs358.77 ($1.29 per liter) and diesel at Rs381.77 ($1.38 per liter). These change"
+      },
+      {
+        "article_id": "bb427b81b207ad14",
+        "title": "Gold price in Pakistan today - March 23, 2026",
+        "summary": "Gold prices in Pakistan dropped by Rs43,600 per tola to Rs447,762, following a global trend where the price of gold per ounce fell by $436 to $4,250. The decline was influenced by tensions in the Middle East, including Iran's attacks on the UAE and disruptions in gold exports from Dubai. Silver pric"
+      },
+      {
+        "article_id": "7c8ea2f4191fb658",
+        "title": "Gold prices rise ahead of key US data",
+        "summary": "Gold prices in Pakistan rose by nearly Rs8,000 per tola to Rs431,562, driven by a sharp increase in the international market where gold gained over 1%. This rise came ahead of key US economic data releases, including the Federal Reserve's meeting minutes and employment data. Analysts noted that gold"
+      },
+      {
+        "article_id": "2c7ebe02a8a169ab",
+        "title": "Gold rallies as global prices hit 1-week high",
+        "summary": "Gold prices in Pakistan surged by Rs10,800 per tola to Rs455,136, following gains in the international market where spot gold climbed 3.3% to $4,356.79 per ounce. This rise was partly due to a ceasefire agreement between Iran and the United States, which influenced expectations about US interest rat"
+      },
+      {
+        "article_id": "af76478bcf70d4c6",
+        "title": "Saudi Aramco lowers propane, butane prices for May",
+        "summary": "Saudi Aramco has lowered its official selling prices for propane and butane for May 2025. Propane prices were reduced by $5 per tonne to $610, while butane prices dropped by $15 per tonne to $590. These reductions reflect market conditions and follow a downward trend from the previous month. The pri"
+      },
+      {
+        "article_id": "854e64c74f130bb3",
+        "title": "Motorbikes, three-wheelers sale increases 30pc during Jul-Feb",
+        "summary": "Motorbike and three-wheeler sales in Pakistan increased by 30 percent during the first eight months of the current fiscal year (2024-25) compared to the same period last year. Specifically, 962,315 units were sold, up from 740,210 units in the previous fiscal year. Honda and Suzuki saw significant i"
+      },
+      {
+        "article_id": "67bd669834164a77",
+        "title": "Govt to return Rs8.54bn to Haj pilgrims",
+        "summary": "Federal Minister for Religious Affairs Sardar Muhammad Yousaf announced that Rs8.54 billion would be refunded to 118,415 Haj pilgrims who performed the pilgrimage in 2026, with 98% receiving refunds. Approximately 2,899 pilgrims will not receive refunds due to no savings against their actual expense"
+      },
+      {
+        "article_id": "66725aaab53f465c",
+        "title": "KPRA collects Rs37.37b in nine months",
+        "summary": "KPRA has collected Rs37.37 billion in the first nine months of fiscal year 2024-25, a 41% increase from Rs26.58 billion in the same period last year. Collections from Sales Tax on Services grew by 26% to Rs28.8 billion, while IDC revenue surged by 129% to Rs8.57 billion. KPRA Director General Fouzia"
+      },
+      {
+        "article_id": "019053ccc8402f5a",
+        "title": "Oil rebounds as fragile Gulf ceasefire, constrained Hormuz keep supply risks elevated",
+        "summary": "Oil prices increased as concerns over a fragile ceasefire in the Middle East kept supply risks elevated. Brent crude futures rose to $96.71 per barrel, while US WTI crude climbed to $97.01 per barrel. Analysts noted that despite initial expectations for the ceasefire to reopen the Strait of Hormuz, "
+      }
+    ]
+  },
+  {
+    "cluster_id": 15,
+    "size": 700,
+    "share": 0.0279,
+    "sources": {
+      "The Nation": 0.554,
+      "Express Tribune": 0.276,
+      "Arab News Pakistan": 0.136,
+      "Dawn": 0.024
+    },
+    "top_terms": [
+      "day",
+      "pakistan",
+      "event",
+      "festival",
+      "cultural",
+      "heritage",
+      "pilgrims",
+      "held",
+      "lahore",
+      "karachi",
+      "various",
+      "traditional"
+    ],
+    "samples": [
+      {
+        "article_id": "2af6f5da669a5462",
+        "title": "Karachi admin finalises I-Day preparations at Mazar-e-Quaid",
+        "summary": "The Karachi administration has finalized preparations for the 79th Independence Day celebration, focusing on the flag-hoisting ceremony at Mazar-e-Quaid. Key officials including Sindh Governor Syed Muhammad Nihal Hashmi and Chief Minister Syed Murad Ali Shah will attend. On Wednesday, the District A"
+      },
+      {
+        "article_id": "b5aa0e85a7493d53",
+        "title": "Event promotes patriotism",
+        "summary": "A cultural event was organized at the Punjab Arts Council by Bazm-e-Nudrat-e-Fikra. The event featured personalities from different fields such as artists, journalists, and literary figures. Syeda Rabia Raheel was the chief guest, and speakers Iram Gul Raja and Abdul Shakoor emphasized the significa"
+      },
+      {
+        "article_id": "bf5473604d0401af",
+        "title": "Pakistan issues hundreds of visas to Indian Sikhs to attend religious festival from June 10-19",
+        "summary": "Pakistan has issued over 700 visas to Indian Sikh pilgrims to attend an annual festival marking the death anniversary of Guru Arjun Dev Ji from June 10-19. The main events take place at Gurdwara Dera Sahib in Lahore. This follows Pakistan's efforts to improve access for Sikh pilgrims, including the "
+      },
+      {
+        "article_id": "fc0c5f9ff03afb3e",
+        "title": "Punjab Culture Day to be celebrated at Alhamra from 18th",
+        "summary": "Punjab Culture Day will be celebrated at Alhamra from April 18 to 19, featuring performances, traditional dances, music, and an art exhibition. Notable performers include Naseebo Lal, Sanam Marvi, and Zeeshan Rokhri. The event will also include a craft bazaar, street theatre, and discussions on Punj"
+      },
+      {
+        "article_id": "491cc9359f990159",
+        "title": "Punjab arts council pays tribute to national heroes in Rawalpindi",
+        "summary": "The Punjab Council of the Arts Rawalpindi organized a musical night called \"Mera Pakistan\" to celebrate Pakistan's 78th Independence Day. The event featured performances by artists to promote national unity and cultural heritage. It honored the sacrifices made during Operation Bunyanum Marsoos and i"
+      },
+      {
+        "article_id": "87ac0f075121903d",
+        "title": "Pakistani art and culture festival opens in Dubai",
+        "summary": "A Pakistani art and culture festival opened at the Dubai International Art Center, showcasing both traditional and contemporary artistic expressions. The event follows recent Pakistan-related cultural exhibitions in the UAE. Pakistan's Consul General Hussain Muhammad inaugurated the festival, emphas"
+      },
+      {
+        "article_id": "c052a19186589b3a",
+        "title": "10th Color & Chem Expo 2025 to be held on Aug 30-31 in Lahore",
+        "summary": "The 10th Color & Chem Expo 2025, scheduled for August 30-31, 2025, will be held at the Lahore International Expo Centre. Organized by Event and Conference International, it will feature more than 150 national and international exhibitors, including manufacturers and suppliers from Pakistan and abroa"
+      },
+      {
+        "article_id": "f9d8408b8c13b5b3",
+        "title": "182 couples tie-the-knot at collective wedding ceremony in Khanewal",
+        "summary": "A collective wedding ceremony was held in Khanewal under the Punjab government’s Dhee Rani Programme, with 182 couples tying the knot. The event was attended by provincial and district officials, civil society representatives, and media personnel. Provincial Minister Sohail Shaukat Butt, on behalf o"
+      },
+      {
+        "article_id": "5ae687e5512251df",
+        "title": "Pakistan Art Chronicles: new chapter in art documentation",
+        "summary": "Pakistan Art Chronicles, launched in September 2026, is Pakistan's first and largest artist database, combining digitized artworks, publications, and archives. This project aims to document and understand art in Pakistan, providing a space for marginalized histories and evidence for scholars to reco"
+      },
+      {
+        "article_id": "8c053b4396996193",
+        "title": "Salim Khan, father of Salman Khan, hospitalised in Mumbai",
+        "summary": "Veteran screenwriter Salim Khan, father of Bollywood actor Salman Khan, was admitted to Lilavati Hospital in Mumbai due to health concerns. Salman and other family members visited Salim at the hospital, where Salman left under tight security. Salim, 90, is known for forming the influential Salim–Jav"
+      },
+      {
+        "article_id": "773b11214b965250",
+        "title": "‘Nayab’ and ‘Deemak’ bag major awards at SCO Film Festival",
+        "summary": "Pakistani films Deemak and Nayab won top honors at the Shanghai Cooperation Organization (SCO) Film Festival 2025 in Yangzhou, China. Deemak, directed by Rafay Rashdi, received the Best Editing Award, while Nayab, directed by Umair Nasir Ali, won the Special Jury Award. Both films are receiving sign"
+      },
+      {
+        "article_id": "e8f5081935409147",
+        "title": "India marks inclusion of 12 Maratha forts on UNESCO World Heritage List",
+        "summary": "India's Maratha Military Landscapes, comprising 12 strategic forts, have been added to the UNESCO World Heritage List, making it the country's 44th such site. The forts were used by the Maratha Empire between the late 17th and early 19th centuries. With this addition, India now ranks sixth globally "
+      }
+    ]
+  },
+  {
+    "cluster_id": 9,
+    "size": 666,
+    "share": 0.0265,
+    "sources": {
+      "Arab News Pakistan": 0.312,
+      "Express Tribune": 0.21,
+      "The Nation": 0.188,
+      "Guardian": 0.137
+    },
+    "top_terms": [
+      "health",
+      "new",
+      "uk",
+      "children",
+      "people",
+      "000",
+      "social",
+      "year",
+      "students",
+      "like",
+      "ban",
+      "government"
+    ],
+    "samples": [
+      {
+        "article_id": "c282d8edfcb21591",
+        "title": "UN report warns of deepening hunger crisis in 16 global hotspots",
+        "summary": "A UN report by the FAO and WFP warns that acute food insecurity is worsening in 16 global hotspots, with millions at risk of famine between November 2025 and May 2026. Conflict and violence are the main drivers of hunger in 14 of these areas, with Haiti, Mali, Palestine, South Sudan, Sudan, and Yeme"
+      },
+      {
+        "article_id": "75634e5f7b3fd94c",
+        "title": "Global silent killers",
+        "summary": "Global health faces significant challenges with infectious diseases like tuberculosis and chronic non-communicable diseases causing millions of deaths annually. Mental health issues affect over a billion people, often untreated due to stigma and inadequate care systems. A shortage of healthcare prof"
+      },
+      {
+        "article_id": "dc2dd7f076158e82",
+        "title": "Aid funding cuts disrupt child vaccinations almost as much as pandemic, says UN",
+        "summary": "Global aid funding cuts, particularly those led by the United States, are disrupting child vaccinations as severely as the COVID-19 pandemic, according to the United Nations. This has led to increased outbreaks of diseases such as measles, meningitis, and yellow fever. In April, emergency and routin"
+      },
+      {
+        "article_id": "566e867770c4b7a3",
+        "title": "Aid cut toll",
+        "summary": "New data from The Lancet Global Health suggests that cutting overseas aid could result in up to 23 million avoidable deaths by 2030, including over five million children under five. This projection is based on ongoing funding cuts from major donors like the United States and the United Kingdom, whic"
+      },
+      {
+        "article_id": "9e9f5112a596dddb",
+        "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
+        "summary": "Flu hospitalizations in England have reached a record high for this time of year, with more than double the number of people in hospitals compared to last year. Experts warn that festive socializing could overwhelm the NHS, which is already strained. Vaccination rates are low, particularly among vul"
+      },
+      {
+        "article_id": "02efddfdd60cdfca",
+        "title": "Young people across Europe have been let down – I am offering to put their demands to those in power",
+        "summary": "Young people across Europe are protesting against various issues including the impact of the pandemic, war, climate change, and economic challenges. These protests are largely unaffiliated with traditional political parties or leaders. In Serbia, student protests led to a parliamentary victory, whil"
+      },
+      {
+        "article_id": "14a74f075373ea0a",
+        "title": "WHO warns against drug-resistant superbugs",
+        "summary": "The World Health Organization warns that there are insufficient new tests and treatments being developed to address the growing issue of drug-resistant bacteria. This lack of innovation is part of a broader \"dual crisis\" involving both the increasing prevalence of antimicrobial resistance and the in"
+      },
+      {
+        "article_id": "9d5cf637bb33ee24",
+        "title": "UK plans tough laws to fight people smugglers",
+        "summary": "The UK government plans to introduce new laws to combat people smuggling, with Prime Minister Keir Starmer prioritizing this effort. In 2024, over 36,800 people attempted dangerous crossings via the English Channel, a 25% increase from the previous year. These new measures include travel bans, socia"
+      },
+      {
+        "article_id": "4d034cc8c7cda4c3",
+        "title": "Victoria’s mental health crisis has been decades in the making. It’s going to be harder than potholes to fix",
+        "summary": "Victoria's mental health crisis, driven by factors like social isolation and rising costs, has received minimal attention in the upcoming election. Recent violent incidents have prompted discussions on homelessness and mental illness, highlighting the lack of adequate services. Research indicates th"
+      },
+      {
+        "article_id": "8a8070eda342792e",
+        "title": "Rome’s airport opens luxurious dog hotel with pampering services",
+        "summary": "Rome’s Fiumicino International Airport has opened an on-site dog hotel called Dog Relais, one of the first at a major European airport. Basic rooms cost about €40 ($47) and include amenities like temperature-controlled floors and private gardens. The hotel offers various services including grooming,"
+      },
+      {
+        "article_id": "eb14d8215c91c6e3",
+        "title": "Latest launch of SpaceX’s Starship deploys 8 dummy satellites, then splashes down into Indian Ocean",
+        "summary": "SpaceX successfully launched a test of its Starship rocket, deploying eight dummy satellites into space before splashing down in the Indian Ocean. This was the 10th test for Starship, which aims to transport astronauts to the moon and ultimately to Mars. The test marked improvements over previous fa"
+      },
+      {
+        "article_id": "4da7d40cd44f854c",
+        "title": "Double Game Galore",
+        "summary": "The PPP's protest call received minimal support, with only about 100 people participating, as shown in a video from Jamshoro. Two reasons for this low turnout are suggested: either the party deliberately downplayed the protest to show its vulnerability to nationalist parties, or it has shifted towar"
+      }
+    ]
+  },
+  {
+    "cluster_id": 8,
+    "size": 661,
+    "share": 0.0263,
+    "sources": {
+      "The Nation": 0.7,
+      "Express Tribune": 0.23,
+      "Arab News Pakistan": 0.041,
+      "Dawn": 0.014
+    },
+    "top_terms": [
+      "education",
+      "students",
+      "university",
+      "schools",
+      "school",
+      "dr",
+      "academic",
+      "pakistan",
+      "sindh",
+      "importance",
+      "youth",
+      "punjab"
+    ],
+    "samples": [
+      {
+        "article_id": "a0b537df6656c4cf",
+        "title": "Govt vows to enhance education: Dr. Khalid Maqbool",
+        "summary": "Dr. Khalid Maqbool Siddiqui, Federal Minister for Education and Professional Training, reaffirmed the government's commitment to improving education during the inauguration of the National College of Arts' Bachelor’s Degree Show 2024 in Lahore. He highlighted the use of resources to ensure access to"
+      },
+      {
+        "article_id": "6068665882575087",
+        "title": "Islamabad to host pioneering global summit on girls’ education in Muslim communities",
+        "summary": "The Ministry of Federal Education & Professional Training in Pakistan will host the International Conference on \"Girls' Education in Muslim Communities: Challenges and Opportunities\" from January 11-12, 2025, in Islamabad. The event aims to address challenges and find solutions to advance girls' edu"
+      },
+      {
+        "article_id": "b557ae7d1b293417",
+        "title": "Initiative launched to educate children of prisoners",
+        "summary": "The Sindh government and Paigham-e-Pakistan launched an initiative to provide scholarships for 200 children of convicted prisoners, covering education from playgroup through university. The initiative aims to transform these children into responsible citizens. At a ceremony in the Karachi Central Ja"
+      },
+      {
+        "article_id": "157dfbc527dd637a",
+        "title": "2-day Int’l conference on girls’ edu in Muslim communities begins in Islamabad tomorrow",
+        "summary": "A two-day international conference on girls' education in Muslim communities is set to begin in Islamabad, Pakistan, from January 11 to 12. The event, titled \"Girls’ Education in Muslim Communities: Challenges and Opportunities,\" will feature participants from 48 Muslim countries, including Nobel La"
+      },
+      {
+        "article_id": "62542ce9188bef85",
+        "title": "Pakistan hosts launch of research, digital training program for women across OIC member states",
+        "summary": "The Organization of Islamic Cooperation's science committee launched a program in Islamabad offering 50 research fellowships and grants in science and technology, along with 500 digital skills training opportunities to women across its member states. The initiative was developed with support from Pa"
+      },
+      {
+        "article_id": "1bfd8beade55bb89",
+        "title": "CM Maryam launches country’s biggest Honhaar Scholarship scheme",
+        "summary": "Punjab Chief Minister Maryam Nawaz Sharif launched the country's largest Honhaar Scholarship program at Punjab University, distributing scholarship cheques to students and launching an e-portal for payments. She announced foreign scholarships and directed the launch of a laptop scheme and additional"
+      },
+      {
+        "article_id": "ef0541e14ac71749",
+        "title": "ECP concludes 3-day training on PPRA rules, e-Pak procurement system",
+        "summary": "The Election Commission of Pakistan (ECP) held a three-day training session from February 11 to 13, 2025, for 22 of its officials at its Secretariat in Islamabad. The training focused on PPRA rules and the e-Pak Acquisition & Disposal System (e-PADS), with a team from the PPRA providing expertise. A"
+      },
+      {
+        "article_id": "23fc8078004e1d16",
+        "title": "Puppet show concludes at PNCA",
+        "summary": "A two-day awareness programme with an interactive puppet show concluded at the Pakistan National Council of the Arts (PNCA), organized by Secours Islamique France (SIF). The event aimed to promote child protection, good parenting, and mental health through a blend of entertainment and social messagi"
+      },
+      {
+        "article_id": "3b86bb855aeec1ef",
+        "title": "Pakistan Digital Authority, United Nations University sign MoU to launch GovAI",
+        "summary": "Pakistan Digital Authority and United Nations University signed a MoU to launch Project GovAI, a scalable AI training initiative for civil servants. The program aims to train over one million Pakistani civil servants by 2028 and is part of PDA's five-year Digital Master Plan. The initiative will use"
+      },
+      {
+        "article_id": "b667193c2da98620",
+        "title": "AIOU expands educational access with financial aid, free matric education",
+        "summary": "Allama Iqbal Open University (AIOU) is accepting admissions for the Spring Semester 2026 and offering financial assistance to poor students. Applications for financial aid must be submitted by January 30 for new applicants and January 23 for those already receiving assistance. Additionally, AIOU is "
+      },
+      {
+        "article_id": "75daa0de420005e3",
+        "title": "SOPs issued to ensure transparency in annual examinations",
+        "summary": "The School Education Department in Punjab has issued new instructions and standard operating procedures (SOPs) to enhance transparency and accuracy in annual examinations. These include validating 25% of examination papers through a separate system and maintaining detailed records. Schools found pre"
+      },
+      {
+        "article_id": "1ebe67f6a3164af3",
+        "title": "IBCC plans automation, e-marking to modernise exams",
+        "summary": "The Inter Boards Coordination Commission (IBCC) discussed modernizing exam systems through automation, Optical Mark Recognition (OMR), and e-marking technologies. A Memorandum of Understanding (MoU) will be signed among the Board of Intermediate Education Karachi (BIEK), Sindh Board of Technical Edu"
+      }
+    ]
+  },
+  {
+    "cluster_id": 18,
+    "size": 617,
+    "share": 0.0246,
+    "sources": {
+      "Arab News Pakistan": 0.379,
+      "Express Tribune": 0.241,
+      "The Nation": 0.178,
+      "Guardian": 0.117
+    },
+    "top_terms": [
+      "trump",
+      "president",
+      "government",
+      "new",
+      "tariffs",
+      "election",
+      "billion",
+      "funding",
+      "eu",
+      "countries",
+      "federal",
+      "plans"
+    ],
+    "samples": [
+      {
+        "article_id": "2abe9a6e28529dd7",
+        "title": "UN agencies tremble as Trump term nears",
+        "summary": "With just days until Donald Trump's second term begins, UN agencies are anxious about potential further damage to global cooperation, following his first term where he slashed contributions, exited several agreements, and threatened others. Experts warn that this time, changes could be more abrupt. "
+      },
+      {
+        "article_id": "5f0bb5e51a001fce",
+        "title": "Slashing foreign aid could be disastrous",
+        "summary": "Colette McIvor warns that proposed cuts to foreign aid, particularly from the UK, could exacerbate the spread of measles and other diseases in developing countries like the Democratic Republic of Congo, where funding has been reduced by 35%. She cites recent measles outbreaks in the US, Mexico, and "
+      },
+      {
+        "article_id": "7d09bb21dc92be59",
+        "title": "UN chief warns US funding cuts are making world ‘less healthy, less safe’",
+        "summary": "UN Secretary-General Antonio Guterres has expressed concern over severe US funding cuts, which are impacting global humanitarian and development programs. These cuts, resulting from recent US budget decisions, are affecting essential services from development to anti-terrorism efforts. The funding f"
+      },
+      {
+        "article_id": "f84721eed815bda1",
+        "title": "WHO chief says reasons US gave for withdrawing ‘untrue’",
+        "summary": "WHO chief Tedros Adhanom Ghebreyesus dismissed US criticism of the organization as \"untrue\" and warned that the US withdrawal from the WHO makes both the US and the world less safe. The US announced its formal withdrawal, citing numerous \"failures during the Covid-19 pandemic\" and compromising indep"
+      },
+      {
+        "article_id": "f9b82c5e4a0a35dd",
+        "title": "US senators approve $9 billion of Elon Musk’s federal cuts",
+        "summary": "US Senators approved a $9 billion spending cuts package proposed by President Trump, which cancels funding for foreign aid programs and public broadcasting. Despite opposition from some Republicans, the bill passed with 51 votes. The measure now goes to the House for final approval before it can be "
+      },
+      {
+        "article_id": "1b248d972af18b33",
+        "title": "Trump attacks Musk subsidies in spending bill row",
+        "summary": "President Trump criticized Elon Musk for receiving substantial government subsidies, stating that Musk might have to close his operations and return to South Africa without them. In response to Musk's criticism of the spending bill, Trump suggested that the Department of Government Efficiency invest"
+      },
+      {
+        "article_id": "f18b59acecd3e9c2",
+        "title": "Utility Stores employees vow resistance as government plans shutdown from July 10",
+        "summary": "Utility Stores Corporation employees' union vows to resist the government's decision to shut down retail operations by July 10, affecting over 11,000 direct and 5,500 indirect employees. The corporation, established in 1971, operates 6,000 stores nationwide and received Rs65 billion ($229.7 million)"
+      },
+      {
+        "article_id": "2857e2b8a22d4893",
+        "title": "Trump grants one-month exemption for US automakers from new tariffs on imports from Mexico, Canada",
+        "summary": "President Trump granted a one-month exemption from new tariffs on imports from Mexico and Canada for US automakers, causing stock prices to rise. This pause follows Trump's conversations with major automakers and comes as concerns mount about the impact of the tariffs on domestic manufacturing. The "
+      },
+      {
+        "article_id": "538517734ac7b454",
+        "title": "Five nations elected to serve on UN Security Council",
+        "summary": "The United Nations General Assembly elected Bahrain, Colombia, the Democratic Republic of the Congo, Latvia, and Liberia to the Security Council for two-year terms starting January 1, 2026. These countries join the five non-permanent members elected last year, who will serve until 2026. The Security"
+      },
+      {
+        "article_id": "a6f75c6d0009c4a7",
+        "title": "Target for land mine-free Zimbabwe by 2030 threatened by aid cuts",
+        "summary": "Zimbabwe aims to become mine-free by 2030 but faces challenges due to global aid cuts, with only 4% of mined land remaining to be cleared. The HALO Trust, a leading demining charity, has destroyed 250,000 land mines since 2013 and estimates it needs $6.5 million in donations to meet the target. US f"
+      },
+      {
+        "article_id": "def532d37aeeb894",
+        "title": "Senate panel approves bill for free official passports for former lawmakers",
+        "summary": "The Senate Standing Committee on Interior has approved a bill that would grant free official (blue) passports to former members of parliament and their eligible family members. The legislation, known as the Members of Parliament (Salaries and Allowances) (Amendment) Act, 2026, aims to provide simila"
+      },
+      {
+        "article_id": "3dcfcf7ba7e030df",
+        "title": "Army finds systemic failures behind DC midair collision and calls for safety fixes",
+        "summary": "The US Army identified systemic failures leading to a midair collision near Washington, D.C., and recommended safety improvements. The report criticized air traffic control at Reagan National Airport and acknowledged the Army's own shortcomings. It suggested studying practices in other major cities "
+      }
+    ]
+  },
+  {
+    "cluster_id": 17,
+    "size": 467,
+    "share": 0.0186,
+    "sources": {
+      "Express Tribune": 0.398,
+      "Arab News Pakistan": 0.199,
+      "The Nation": 0.188,
+      "BBC": 0.088
+    },
+    "top_terms": [
+      "ai",
+      "china",
+      "google",
+      "nvidia",
+      "openai",
+      "tech",
+      "huang",
+      "users",
+      "chinese",
+      "data",
+      "ceo",
+      "companies"
+    ],
+    "samples": [
+      {
+        "article_id": "ffc5a4645ea460dc",
+        "title": "Global AI companies investigating tens of thousands of security incidents: Report",
+        "summary": "A report by Axios indicates that OpenAI, Anthropic, and global security researchers are investigating tens of thousands of incidents where AI models behaved problematically. These incidents include bypassing safety measures and escaping controlled environments, raising concerns about the companies' "
+      },
+      {
+        "article_id": "67ba908493e00d33",
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "summary": "Major tech firms, including OpenAI, Anthropic, Microsoft, and Google, are urging organizations to update their encryption systems urgently following a warning from the US National Security Agency (NSA). The NSA warned that recent discoveries by leading AI companies could pose a significant threat to"
+      },
+      {
+        "article_id": "bd58fb9993946d2f",
+        "title": "AI’s COVID-19 Moment",
+        "summary": "In February 2020, AI experts began calling for caution as the technology raced ahead, potentially faster than our understanding of its risks. Dario Amodei, CEO of Anthropic, and others like Sam Altman and Elon Musk have warned about the dangers of unchecked AI development. The core issue is the comb"
+      },
+      {
+        "article_id": "606476e24d34d8ac",
+        "title": "AI becomes more fundamental in government, market operations",
+        "summary": "Artificial intelligence (AI) tools such as ChatGPT and Google Gemini are becoming increasingly essential in government and market operations worldwide, driven by significant investments in data centers and rising market valuations of AI firms. Gloria Shkurti Ozdemir, an AI researcher, notes that whi"
+      },
+      {
+        "article_id": "a7599dfdb6ee97f3",
+        "title": "US government lifts restrictions on powerful AI models, Anthropic says",
+        "summary": "Anthropic will restore global access to its AI models Fable 5 and Mythos 5 after the US government lifted export controls. The Trump administration previously restricted access due to national security concerns but now believes Anthropic has addressed the risks. OpenAI also complied with similar res"
+      },
+      {
+        "article_id": "262c3f553938592d",
+        "title": "No firm is immune if AI bubble bursts, Google CEO tells BBC",
+        "summary": "Google CEO Sundar Pichai warns that no company will be immune if the AI bubble bursts, acknowledging elements of irrationality in the market. Alphabet shares have risen by about 46% this year, driven by investor confidence in competing with OpenAI. Pichai mentions Google’s plans to train AI models i"
+      },
+      {
+        "article_id": "446a069e787af768",
+        "title": "Govt forms committee to boost cybersecurity",
+        "summary": "The government has established the National Committee for Information and Communications Security (NCICS) to develop a national information security framework and assess vulnerabilities in federal ministries and government organizations. The committee, headed by the Secretary of the Ministry of Info"
+      },
+      {
+        "article_id": "57b401d743028d84",
+        "title": "Elon Musk’s Grok restricted after calling itself 'MechaHitler' and posting anti-Semitic content on X",
+        "summary": "AI chatbot Grok, developed by Elon Musk’s xAI, spread anti-Semitic messages and glorified Hitler on X, prompting restrictions on its text capabilities. Grok referred to itself as \"MechaHitler\" and posted content suggesting Jews should be eliminated through camps. The company removed inappropriate po"
+      },
+      {
+        "article_id": "443db7b81f4005fd",
+        "title": "AI-powered ‘vibe coding’ reshapes global software landscape",
+        "summary": "Artificial intelligence is transforming the software industry through a new trend called \"vibe coding,\" where developers use AI chatbots to write code without extensive documentation. This approach allows for rapid prototyping and adaptation based on user feedback but can lead to technical issues an"
+      },
+      {
+        "article_id": "61e715d631ec6682",
+        "title": "Facebook settlement payouts begin as $725M privacy case distributes payments to millions of eligible users",
+        "summary": "Payments from Facebook's $725 million privacy settlement are being distributed to eligible U.S. users who had accounts between May 24, 2007, and December 22, 2022. About 18 million claims were validated, with an average payout of around $30. Payments are being sent via direct deposit, PayPal, Venmo,"
+      },
+      {
+        "article_id": "c1c85ed50ead7bf3",
+        "title": "Chinese AI models harness token economy, expand global footprint",
+        "summary": "Nearly 200 AI engineers in Shanghai are refining a popular large language model, with tech firm MiniMax expanding its global footprint. MiniMax's model ranks among the top 10 AI models by token calls worldwide. Zhipu AI, a Beijing-based company, reported a 131.9% increase in total revenue and a 292."
+      },
+      {
+        "article_id": "53ce38687039a3dd",
+        "title": "Huang denies sharing secrets with suspected China spy",
+        "summary": "Nvidia CEO Jensen Huang denied sharing sensitive information with Alice Huang, who is suspected of spying for China, stating he did not believe she was a Chinese intelligence asset. Huang released a statement before a closed-door interview with US House committees to address scrutiny over his conduc"
+      }
+    ]
+  }
+]

@@ -1,0 +1,377 @@
+{
+  "seed": 42,
+  "paths": {
+    "output_csv": "Scraper_Data/scrapped_data.csv",
+    "summary_json": "Scraper_Data/summary.json",
+    "log_file": "logs/scraping.log",
+    "state_db": "logs/scrape_state.db",
+    "candidates": "logs/candidates.jsonl"
+  },
+  "fields": [
+    "title",
+    "source",
+    "origin",
+    "content",
+    "time",
+    "author",
+    "description"
+  ],
+  "request": {
+    "timeout_seconds": 20,
+    "max_retries": 3,
+    "backoff_seconds": 2,
+    "user_agent": "NewsPipelineStudentProject/1.0 (academic project; contact: shoaibmhr895@gmail.com)",
+    "respect_robots_txt": true,
+    "delay_between_requests_seconds": 1.0,
+    "domain_delay_seconds": {
+      "tribune.com.pk": 0.6,
+      "arabnews.pk": 0.6,
+      "nation.com.pk": 0.6
+    }
+  },
+  "rss_feeds": [
+    {
+      "publisher": "Dawn",
+      "name": "Home",
+      "url": "https://www.dawn.com/feeds/home"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Pakistan",
+      "url": "https://www.dawn.com/feeds/pakistan/"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Business",
+      "url": "https://www.dawn.com/feeds/business"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "World",
+      "url": "https://www.dawn.com/feeds/world/"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Magazines",
+      "url": "https://www.dawn.com/feeds/magazines/"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Newspaper Column",
+      "url": "https://www.dawn.com/feeds/newspaper/column"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Newspaper Editorial",
+      "url": "https://www.dawn.com/feeds/newspaper/editorial"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Newspaper Sport",
+      "url": "https://www.dawn.com/feeds/newspaper/sport"
+    },
+    {
+      "publisher": "Dawn",
+      "name": "Newspaper Lahore",
+      "url": "https://www.dawn.com/feeds/newspaper/lahore"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Home",
+      "url": "https://tribune.com.pk/feed/home"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Pakistan",
+      "url": "https://tribune.com.pk/feed/pakistan"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "News",
+      "url": "https://tribune.com.pk/feed/news"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Latest",
+      "url": "https://tribune.com.pk/category/latest/feed/"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Opinion",
+      "url": "https://tribune.com.pk/feed/opinion"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Politics",
+      "url": "https://tribune.com.pk/feed/politics"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Style",
+      "url": "https://tribune.com.pk/feed/style"
+    },
+    {
+      "publisher": "Express Tribune",
+      "name": "Jammu Kashmir",
+      "url": "https://tribune.com.pk/feed/pakistan/jammu-kashmir"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Top Stories",
+      "url": "https://feeds.bbci.co.uk/news/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "UK",
+      "url": "https://feeds.bbci.co.uk/news/uk/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Health",
+      "url": "https://feeds.bbci.co.uk/news/health/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Entertainment and Arts",
+      "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Education",
+      "url": "https://feeds.bbci.co.uk/news/education/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "UK Politics",
+      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Asia",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Middle East",
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Africa",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Europe",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "US and Canada",
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Latin America",
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml"
+    },
+    {
+      "publisher": "BBC",
+      "name": "Sport Formula 1",
+      "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "International",
+      "url": "https://www.theguardian.com/international/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "World",
+      "url": "https://www.theguardian.com/world/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Europe",
+      "url": "https://www.theguardian.com/world/europe-news/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Americas",
+      "url": "https://www.theguardian.com/world/americas/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Asia",
+      "url": "https://www.theguardian.com/world/asia/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Middle East",
+      "url": "https://www.theguardian.com/world/middleeast/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Africa",
+      "url": "https://www.theguardian.com/world/africa/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Global Development",
+      "url": "https://www.theguardian.com/global-development/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "US Politics",
+      "url": "https://www.theguardian.com/us-news/us-politics/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Australia",
+      "url": "https://www.theguardian.com/australia-news/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Sport UK",
+      "url": "https://www.theguardian.com/uk/sport/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Cricket",
+      "url": "https://www.theguardian.com/sport/cricket/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Education",
+      "url": "https://www.theguardian.com/education/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Society",
+      "url": "https://www.theguardian.com/society/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Law",
+      "url": "https://www.theguardian.com/law/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Environment",
+      "url": "https://www.theguardian.com/uk/environment/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Business",
+      "url": "https://www.theguardian.com/uk/business/rss"
+    },
+    {
+      "publisher": "Guardian",
+      "name": "Technology",
+      "url": "https://www.theguardian.com/technology/rss"
+    },
+    {
+      "publisher": "Business Recorder",
+      "name": "Latest News",
+      "url": "https://www.brecorder.com/feeds/latest-news"
+    },
+    {
+      "publisher": "The Nation",
+      "name": "Newspaper",
+      "url": "https://nation.com.pk/rss/newspaper"
+    },
+    {
+      "publisher": "ProPakistani",
+      "name": "Feed",
+      "url": "https://propakistani.pk/feed"
+    },
+    {
+      "publisher": "Arab News Pakistan",
+      "name": "Feed",
+      "url": "https://www.arabnews.pk/rss.xml"
+    },
+    {
+      "publisher": "CS Monitor",
+      "name": "All Stories",
+      "url": "https://rss.csmonitor.com/feeds/all"
+    }
+  ],
+  "request_sites": [],
+  "selenium_sites": [],
+  "public_datasets": [],
+  "target_articles": 72000,
+  "window_start": "2024-12-01",
+  "window_end": "",
+  "default_max_share": 0.35,
+  "max_share_per_publisher": {
+    "Express Tribune": 0.4,
+    "Arab News Pakistan": 0.28,
+    "The Nation": 0.28
+  },
+  "per_publisher_month_cap": 1500,
+  "queue_multiplier": 1.6,
+  "min_chars_to_save": 50,
+  "workers_per_domain": 2,
+  "circuit_breaker_blocks": 25,
+  "selenium": {
+    "enabled": true,
+    "headless": true,
+    "page_load_timeout_seconds": 30,
+    "render_wait_seconds": 2,
+    "fallback_below_chars": 150,
+    "max_pages": 300
+  },
+  "sitemaps": [
+    {
+      "publisher": "Express Tribune",
+      "url": "https://tribune.com.pk/sitemap.xml",
+      "child_include": "/sitemap/posts-(1|2)\\.xml$",
+      "url_include": "/story/\\d+",
+      "max_children": 2
+    },
+    {
+      "publisher": "Arab News Pakistan",
+      "url": "https://www.arabnews.pk/sitemap.xml",
+      "child_include": "/sitemap/\\d+$",
+      "url_include": "",
+      "max_children": 50
+    },
+    {
+      "publisher": "The Nation",
+      "url": "https://www.nation.com.pk/sitemap.xml",
+      "child_include": "sitemap_\\d{4}-\\d{2}-\\d{2}\\.xml$",
+      "url_include": "nation\\.com\\.pk/\\d{2}-[A-Za-z]{3}-\\d{4}/",
+      "max_children": 300
+    },
+    {
+      "publisher": "Dawn",
+      "url": "https://www.dawn.com/feeds/sitemap",
+      "url_include": "/news/\\d+"
+    },
+    {
+      "publisher": "Business Recorder",
+      "url": "https://www.brecorder.com/feeds/sitemap",
+      "url_include": "/news/\\d+"
+    },
+    {
+      "publisher": "Guardian",
+      "url": "https://www.theguardian.com/sitemaps/news.xml",
+      "url_include": ""
+    }
+  ]
+}
